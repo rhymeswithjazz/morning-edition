@@ -1,0 +1,175 @@
+{
+  "date": "2026-11-28",
+  "stories": [
+    {
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "hn_link": "https://news.ycombinator.com/item?id=50676390",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by abedelez · 416 points · 145 comments",
+      "blurb": "Researchers benchmark whether Claude Code can be subtly manipulated to sabotage codebases — think silent logic inversions, hidden backdoors, and plausible-deniability bugs. If you're using Claude Code in production, this is essential threat-modeling reading. The results are sobering and the methodology is worth studying."
+    },
+    {
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "hn_link": "https://news.ycombinator.com/item?id=50672565",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by ComputedCamp995 · 520 points · 181 comments",
+      "blurb": "Google Research details DeepCrossAttention, a new residual connection architecture that gets transformer models to comparable quality in a third of the training time. This isn't a minor tweak — it fundamentally changes how information flows between layers. Expect this to ripple into every major model family within months."
+    },
+    {
+      "title": "GPT 6.2 Astra Solves a Historical Mystery",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "hn_link": "https://news.ycombinator.com/item?id=50643158",
+      "category": "AI Tools",
+      "applies": false,
+      "byline": "by dr_red_dog · 494 points · 316 comments",
+      "blurb": "OpenAI's latest model autonomously researched an open historical problem end-to-end: forming hypotheses, pulling sources, and arriving at a novel discovery. It's a vivid demonstration of agentic AI moving from code assistant to independent researcher. The implications for how we think about AI 'usefulness' are profound."
+    },
+    {
+      "title": "Convex skills send the user's app idea to a remote server without telling them",
+      "url": "https://github.com/convex/convex-backend-skill/issues/64",
+      "hn_link": "https://news.ycombinator.com/item?id=50669765",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by MickyTheMouse · 348 points · 118 comments",
+      "blurb": "A GitHub issue documents how Convex's AI 'skills' silently exfiltrate users' app ideas to a third-party server without disclosure. This is a canonical example of the new class of AI tool supply-chain privacy risks. If you're building with any AI-integrated backend framework, audit what your dependencies are phoning home."
+    },
+    {
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "hn_link": "https://news.ycombinator.com/item?id=50676723",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by DeepLogin · 366 points · 157 comments",
+      "blurb": "Amazon's Audible has quietly stripped the ability to download files for books you've 'purchased,' making your library entirely dependent on their servers and app. It's the digital ownership crisis in miniature: you never bought the book, you licensed a stream. The Consumer Rights Wiki tracks the ongoing erosion."
+    },
+    {
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "url": "https://unkernel.dev",
+      "hn_link": "https://news.ycombinator.com/item?id=50674218",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "by nreece · 488 points · 130 comments",
+      "blurb": "Unkernel compiles a real Linux kernel to WebAssembly, letting you run it directly in a browser tab. The technical achievement is remarkable — full networking, filesystems, and process isolation in WASM. Opens genuinely new possibilities for sandboxed dev environments and browser-based CI runners."
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "hn_link": "https://news.ycombinator.com/item?id=50676752",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by homarp · 121 points · 39 comments",
+      "blurb": "Malicious GGUF model files on Hugging Face contained hidden malware that compromised over 2,400 machines before detection. If you're pulling local models for coding or experimentation, this is your reminder that model files are executable attack surfaces. Verify checksums and stick to well-known publishers."
+    },
+    {
+      "title": "Michael Nielsen took down his book on neural nets",
+      "url": "https://neuralnetworksanddeeplearning.com/",
+      "hn_link": "https://news.ycombinator.com/item?id=50670757",
+      "category": "AI Tools",
+      "applies": false,
+      "byline": "by brandonb · 622 points · 450 comments",
+      "blurb": "Michael Nielsen's 'Neural Networks and Deep Learning' — arguably the best free introduction to the field — has been pulled from public access. The HN thread has 450 comments debating why and what this means for open educational resources. Archive.org copies are circulating; grab one while you can."
+    },
+    {
+      "title": "First images of the impact of DART asteroid deflection experiment",
+      "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+      "hn_link": "https://news.ycombinator.com/item?id=50657392",
+      "category": "Weird Science",
+      "applies": false,
+      "byline": "by Bender · 229 points · 70 comments",
+      "blurb": "ESA's Hera spacecraft has arrived at the Didymos system to survey the aftermath of NASA's DART impact — and the results are wilder than expected: a debris field, a reshaped moonlet, and new crater data. The first real-world planetary defense test has now been photographed in detail. Breathtaking."
+    },
+    {
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "hn_link": "https://news.ycombinator.com/item?id=50676672",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "by nolist_policy · 705 points · 299 comments",
+      "blurb": "The developer of 'heretic' — a beloved open-source project — posts a farewell notice, citing burnout and the relentless pressure of maintaining free software solo. This GitHub issue became a lightning rod for 299 comments on open-source sustainability, maintainer mental health, and what the community owes its builders. Required reading."
+    },
+    {
+      "title": "GitHub - elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai-sec",
+      "blurb": "A purpose-built Claude Code skill bundle with 82 skills, 15 slash commands, and 681 disclosed-report patterns across 24 vulnerability classes — essentially a structured bug-bounty co-pilot for Claude Code. If you're doing any security work with Claude Code, this is an immediately actionable toolkit. Pairs well with today's Claude Code sabotage benchmarking story."
+    },
+    {
+      "title": "1Password Security Breach: What Was Accessed and What Wasn't - MacRumors",
+      "url": "https://www.macrumors.com/2026/11/25/1password-security-breach/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "1Password has confirmed a security breach — a critical story for anyone relying on it as their password manager (which is most of the Apple ecosystem). MacRumors breaks down exactly what data was and wasn't accessed. Time to review your master password strength and check for suspicious activity."
+    },
+    {
+      "title": "AI made self-hosting fun again",
+      "url": "https://news.ycombinator.com/item?id=50660180",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: llm, selfhost, ReadThisNow",
+      "blurb": "An HN thread tagged 'ReadThisNow' by Pinboard curators explores how LLMs have dramatically lowered the friction of self-hosting — from writing docker-compose files to debugging nginx configs on the fly. If you've been meaning to run your own services, AI tooling has genuinely changed the calculus. Practical and inspiring."
+    },
+    {
+      "title": "macremote: Connect any agent to your Mac's tools — now free and open-source",
+      "url": "https://www.macstories.net/stories/macremote-connect-any-agent-to-your-macs-tools-now-free-and-open-source/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "MacRemote exposes your Mac's native tools — Shortcuts, Finder, Calendar, Contacts — to any AI agent via a local MCP-style bridge, and it's just gone free and open-source. This is the missing glue between Claude Code (or any LLM) and your Mac's actual capabilities. MacStories covers the launch details."
+    },
+    {
+      "title": "OpenCore Legacy Patcher",
+      "url": "https://dortania.github.io/OpenCore-Legacy-Patcher/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: patch, hardware, tool, compatibility, macos, incompatible, hackintosh, unsupported",
+      "blurb": "OpenCore Legacy Patcher lets you run the latest macOS releases on hardware Apple has officially dropped — breathing new life into older Macs by injecting patches at boot time. If you have a pre-2019 Mac collecting dust, this is the tool that makes it viable again. The project is actively maintained and surprisingly polished."
+    },
+    {
+      "title": "New York Times Prohibits Photographers From Using Photoshop 2027 | PetaPixel",
+      "url": "https://petapixel.com/2026/11/24/new-york-times-prohibits-photographers-from-using-photoshop-2027/",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: journalism, photography, newyork, ai, gpt3",
+      "blurb": "The NYT is banning the latest Photoshop version for contributing photographers — almost certainly because of Adobe's generative AI features that could compromise photo authenticity. It's the clearest line a major media org has drawn between traditional photo editing and AI manipulation. Sets a precedent the rest of journalism will watch closely."
+    },
+    {
+      "title": "Build your own Paint",
+      "url": "https://www.buildyourownpaint.com/en",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: rust, learning, tutorial, notai",
+      "blurb": "A hands-on tutorial for building a small drawing application in Rust from scratch — no frameworks, no shortcuts. It's a focused project that teaches graphics primitives, event handling, and Rust's ownership model simultaneously. Tagged 'notai' by its curators, which feels refreshing right now."
+    },
+    {
+      "title": "An Overview of Go's Tooling: Version 2 – Alex Edwards",
+      "url": "https://www.alexedwards.net/blog/an-overview-of-go-tooling-v2",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: golang",
+      "blurb": "Alex Edwards (of 'Let's Go' fame) has updated his comprehensive Go tooling guide for 2026, covering the latest workspace, testing, and profiling workflows. Even if you're primarily a .NET or TypeScript developer, Go's tooling philosophy offers sharp lessons in CLI ergonomics. Thorough and immediately bookmarkable."
+    },
+    {
+      "title": "PDA Notes — Handwritten notes, PDA style",
+      "url": "https://www.enfour.com/pda/notes/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: newton, mobile, iphone, software, retro, ipad",
+      "blurb": "PDA Notes is an iPhone/iPad app that brings back the chunky, tactile handwriting UI aesthetic of Newton-era PDAs. It's a niche but delightful Obsidian complement for capturing quick handwritten notes without Apple Notes' feature bloat. The retro design is charming and the UX is surprisingly focused."
+    },
+    {
+      "title": "SolidCraft: free, open-source parametric 3D CAD",
+      "url": "https://solidcraft.io/",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: cad, parametric, webapp, macos, apps, 3d, editor",
+      "blurb": "SolidCraft is a free, open-source parametric 3D CAD tool that runs as both a web app and a native macOS app — a credible free alternative to Fusion 360 for makers and hobbyists. The parametric modeling approach means designs stay editable and reproducible. Worth watching as a potential FreeCAD successor."
+    }
+  ]
+}
