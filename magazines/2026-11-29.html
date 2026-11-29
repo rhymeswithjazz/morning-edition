@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — November 29, 2026</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for November 29, 2026.">
+<meta property="og:title" content="Morning Edition — November 29, 2026">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2026-11-29.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Sunday · November 29, 2026</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">Silently degrading the model&#x27;s capabilities is sabotage</a></li>
+      <li><a href="#s2">Gmail &quot;Send as&quot; ends January 2027</a></li>
+      <li><a href="#s3">Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</a></li>
+      <li><a href="#s4">Google account banned due to Gemini usage</a></li>
+      <li><a href="#s5">PocketBase has moved off GitHub</a></li>
+      <li><a href="#s6">Elephant in the Server Room: &gt;50% of WordPress Sites Run PHP That&#x27;s EOL by Jan</a></li>
+      <li><a href="#s7">Your family should have a shared two-factor authentication code</a></li>
+      <li><a href="#s8">Disk Utility needs loving care and attention</a></li>
+      <li><a href="#s9">FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have</a></li>
+      <li><a href="#s10">Show HN: I made a tiny live replica of SFO</a></li>
+      <li><a href="#s11">oMLX — LLM inference, optimized for your Mac</a></li>
+      <li><a href="#s12">GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac</a></li>
+      <li><a href="#s13">Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.</a></li>
+      <li><a href="#s14">Backblaze explains why it&#x27;s sharing customer information with advertisers</a></li>
+      <li><a href="#s15">How to be more ambitious: A tutorial for humans with models</a></li>
+      <li><a href="#s16">Luciole Mono — a monospaced Luciole for terminals and code</a></li>
+      <li><a href="#s17">IoskeleyMono: Iosevka configuration to mimic the look and feel of Berkeley Mono</a></li>
+      <li><a href="#s18">GitHub - alesha-pro/llm.asm: Qwen3-0.6B inference in 100% pure x86-64 NASM assembly</a></li>
+      <li><a href="#s19">Plato&#x27;s Key</a></li>
+      <li><a href="#s20">Andrew Bailey says unreleased AI models have raised encryption concerns</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story applies" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063">Silently degrading the model&#x27;s capabilities is sabotage</a></h3>
+    <div class="byline">by tosh · 963 points · 374 comments</div>
+    <p class="blurb">Tim Sweeney goes scorched earth on AI vendors who quietly nerf their models post-launch without telling users. This is the trust problem at the heart of every AI tool subscription — if the model you&#x27;re building workflows around can silently degrade, your whole pipeline is on shaky ground. Essential reading for anyone who relies on LLMs day-to-day.</p>
+    <div class="links">
+      <a href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50678901">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing">Gmail &quot;Send as&quot; ends January 2027</a></h3>
+    <div class="byline">by tombakerbuilds · 528 points · 285 comments</div>
+    <p class="blurb">Google is killing the &quot;Send as&quot; feature for external SMTP accounts in January 2027, breaking a workflow countless developers use for custom domain email. The article walks through Cloudflare Email Routing as a solid replacement. Act now before you lose access mid-project.</p>
+    <div class="links">
+      <a href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50681509">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</a></h3>
+    <div class="byline">by bloopernova · 400 points · 194 comments</div>
+    <p class="blurb">Users discover that Google&#x27;s Antigravity coding assistant silently burns 4x the expected API quota when running in custom-agent mode — with no warning in the UI. A cautionary tale about hidden costs in AI tooling that pairs darkly with the top story today. Check your usage dashboards.</p>
+    <div class="links">
+      <a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50686688">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://twitter.com/complex_maths/status/2126864616538165581">Google account banned due to Gemini usage</a></h3>
+    <div class="byline">by tarr11 · 373 points · 224 comments</div>
+    <p class="blurb">A developer&#x27;s entire Google account — Gmail, Drive, the works — got nuked because Gemini flagged their usage as a ToS violation. The scariest part: no appeal path, no warning. If you&#x27;re deep in the Google ecosystem, this is a visceral reminder of why account diversification isn&#x27;t optional.</p>
+    <div class="links">
+      <a href="https://twitter.com/complex_maths/status/2126864616538165581">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50687973">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://github.com/pocketbase/pocketbase/issues/7872">PocketBase has moved off GitHub</a></h3>
+    <div class="byline">by p2detar · 376 points · 196 comments</div>
+    <p class="blurb">The popular self-hosted backend framework PocketBase is migrating away from GitHub, citing platform dependency concerns. The issue thread has the creator explaining the rationale and the new home. A meaningful signal in the broader conversation about open-source infrastructure sovereignty.</p>
+    <div class="links">
+      <a href="https://github.com/pocketbase/pocketbase/issues/7872">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50682659">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://adamgreenough.net/blog/wordpress-php-versions/">Elephant in the Server Room: &gt;50% of WordPress Sites Run PHP That&#x27;s EOL by Jan</a></h3>
+    <div class="byline">by xadz · 212 points · 101 comments</div>
+    <p class="blurb">More than half of all WordPress sites will be running end-of-life PHP by January, meaning no security patches. With WordPress powering ~43% of the web, this is a quietly enormous attack surface. A well-researched piece that quantifies a problem most hosting providers would rather you didn&#x27;t notice.</p>
+    <div class="links">
+      <a href="https://adamgreenough.net/blog/wordpress-php-versions/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50683972">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/">Your family should have a shared two-factor authentication code</a></h3>
+    <div class="byline">by robin_reala · 129 points · 46 comments</div>
+    <p class="blurb">A simple, immediately actionable idea: establish a family-wide verbal passphrase for verifying identity in phone calls, as a defense against AI voice cloning scams. Takes five minutes to implement and could prevent a catastrophic social-engineering attack on a family member. Do this today.</p>
+    <div class="links">
+      <a href="https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50687538">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/">Disk Utility needs loving care and attention</a></h3>
+    <div class="byline">by zdw · 103 points · 46 comments</div>
+    <p class="blurb">Howard Oakley at Eclectic Light does his usual meticulous work cataloguing the bugs and missing features in macOS Disk Utility — a tool that&#x27;s gotten surprisingly little attention from Apple despite being critical for disk management. Essential reading for any Mac power user who cares about their storage.</p>
+    <div class="links">
+      <a href="https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50678153">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://arxiv.org/abs/2609.37693">FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have</a></h3>
+    <div class="byline">by peter_d_sherman · 176 points · 53 comments</div>
+    <p class="blurb">A sharp paper surveying the messy reality of floating-point precision in modern ML hardware — you want FP64, your model needs INT8 to fit, and what you actually ship in is FP4. Directly relevant for anyone running local LLM inference or thinking about quantization tradeoffs on Apple Silicon.</p>
+    <div class="links">
+      <a href="https://arxiv.org/abs/2609.37693">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50685643">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">Creative software</span>
+    </div>
+    <h3><a href="https://tinysfo.com/">Show HN: I made a tiny live replica of SFO</a></h3>
+    <div class="byline">by eiiot · 529 points · 157 comments</div>
+    <p class="blurb">A delightful miniature real-time simulation of San Francisco International Airport, with live flight data driving tiny planes around a lovingly crafted diorama. The kind of creative coding project that reminds you why the web is still magical. Go stare at it for five minutes.</p>
+    <div class="links">
+      <a href="https://tinysfo.com/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50681616">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story applies" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://omlx.ai/">oMLX — LLM inference, optimized for your Mac</a></h3>
+    <div class="byline">Pinboard Popular · tagged: oMLX</div>
+    <p class="blurb">oMLX is a Mac-native LLM inference app built on Apple&#x27;s MLX framework, designed to squeeze maximum performance out of Apple Silicon. If you want to run local models without fussing with llama.cpp or Python environments, this looks like a clean native solution. Right in the reader&#x27;s wheelhouse.</p>
+    <div class="links">
+      <a href="https://omlx.ai/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/apple/container">GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Apple&#x27;s own Swift-written tool for running Linux containers via lightweight VMs on macOS, optimized for Apple Silicon. This is Apple&#x27;s answer to Docker Desktop — leaner, native, and architecturally sound. If you&#x27;re doing any containerized .NET or backend dev on a Mac, this deserves a close look.</p>
+    <div class="links">
+      <a href="https://github.com/apple/container">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/">Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.</a></h3>
+    <div class="byline">Pinboard Popular · tagged: cybersecurity, llm</div>
+    <p class="blurb">A researcher seeded two million synthetic &quot;canary&quot; records into AI training pipelines and found a shocking number of them leaking back out through AI products. This is a landmark study on AI supply-chain privacy failures — the kind of systemic issue that affects every tool you use. Must-read.</p>
+    <div class="links">
+      <a href="https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/">Backblaze explains why it&#x27;s sharing customer information with advertisers</a></h3>
+    <div class="byline">Pinboard Popular · tagged: backblaze, advertising</div>
+    <p class="blurb">Backblaze&#x27;s new privacy policy, effective December 1, quietly adds language allowing it to share identifiers, geolocation, and even &quot;sensory or surveillance data&quot; with advertisers. If you use Backblaze for personal or dev backups, you need to read this and decide if the relationship still makes sense.</p>
+    <div class="links">
+      <a href="https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/">How to be more ambitious: A tutorial for humans with models</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai, advice, ambition, teaching, example, specificity</div>
+    <p class="blurb">Felix Rieseberg argues that AI tools don&#x27;t just execute tasks — they should be raising your ambition about what&#x27;s possible. A practical, opinionated guide to shifting from &quot;use AI to do what you&#x27;d do anyway&quot; to &quot;use AI to attempt things you&#x27;d never have tried.&quot; Sharp framing for Claude Code users.</p>
+    <div class="links">
+      <a href="https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://scriptor-pro.github.io/luciole-mono/">Luciole Mono — a monospaced Luciole for terminals and code</a></h3>
+    <div class="byline">Pinboard Popular · tagged: font, programming, tech, terminal, design, reading, typography, accessibility, cli</div>
+    <p class="blurb">Luciole Mono is a new monospaced coding font derived from Luciole, originally designed for low-vision users, bringing exceptional character distinction to terminals and editors. If you spend your day in a code editor, your font choice matters — this one is both accessible and genuinely beautiful.</p>
+    <div class="links">
+      <a href="https://scriptor-pro.github.io/luciole-mono/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/ahatem/IoskeleyMono">IoskeleyMono: Iosevka configuration to mimic the look and feel of Berkeley Mono</a></h3>
+    <div class="byline">Pinboard Popular · tagged: typography, opensource, programming</div>
+    <p class="blurb">Berkeley Mono costs $75 and is beloved by developers. IoskeleyMono is a free Iosevka build configured to get as close as possible to that aesthetic. A gift to anyone who wants the vibe without the price tag — just drop it into your editor config.</p>
+    <div class="links">
+      <a href="https://github.com/ahatem/IoskeleyMono">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">AI Tools</span>
+    </div>
+    <h3><a href="https://github.com/alesha-pro/llm.asm">GitHub - alesha-pro/llm.asm: Qwen3-0.6B inference in 100% pure x86-64 NASM assembly</a></h3>
+    <div class="byline">Pinboard Popular · tagged: repo, ai-llm, assembly, os</div>
+    <p class="blurb">Someone wrote a working LLM inference engine, a bare-metal bootable OS, and a mini-GPT trainer entirely in x86-64 assembly — no C, no libc, no dependencies. At 12KB for inference. It&#x27;s completely impractical and absolutely extraordinary. A monument to low-level obsession.</p>
+    <div class="links">
+      <a href="https://github.com/alesha-pro/llm.asm">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key">Plato&#x27;s Key</a></h3>
+    <div class="byline">Pinboard Popular · tagged: llm, knowledge, weird</div>
+    <p class="blurb">Stanford Hazy Research tests the Platonic Representation Hypothesis: can a simple rotation and global scale transform let one LLM use another&#x27;s internal representations? They test across 12 models with surprising results. This has real implications for model interoperability and transfer learning.</p>
+    <div class="links">
+      <a href="https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1">Andrew Bailey says unreleased AI models have raised encryption concerns</a></h3>
+    <div class="byline">Pinboard Popular · tagged: math, ai, security</div>
+    <p class="blurb">The Bank of England governor is warning that unpublished AI models may have made breakthroughs in mathematics that threaten current encryption schemes — with financial systems particularly exposed. This is the post-quantum cryptography alarm, but scarier because it&#x27;s AI-driven and happening in secret.</p>
+    <div class="links">
+      <a href="https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>

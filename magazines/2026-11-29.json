@@ -1,0 +1,175 @@
+{
+  "date": "2026-11-29",
+  "stories": [
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "hn_link": "https://news.ycombinator.com/item?id=50678901",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by tosh · 963 points · 374 comments",
+      "blurb": "Tim Sweeney goes scorched earth on AI vendors who quietly nerf their models post-launch without telling users. This is the trust problem at the heart of every AI tool subscription — if the model you're building workflows around can silently degrade, your whole pipeline is on shaky ground. Essential reading for anyone who relies on LLMs day-to-day."
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "hn_link": "https://news.ycombinator.com/item?id=50681509",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by tombakerbuilds · 528 points · 285 comments",
+      "blurb": "Google is killing the \"Send as\" feature for external SMTP accounts in January 2027, breaking a workflow countless developers use for custom domain email. The article walks through Cloudflare Email Routing as a solid replacement. Act now before you lose access mid-project."
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "hn_link": "https://news.ycombinator.com/item?id=50686688",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by bloopernova · 400 points · 194 comments",
+      "blurb": "Users discover that Google's Antigravity coding assistant silently burns 4x the expected API quota when running in custom-agent mode — with no warning in the UI. A cautionary tale about hidden costs in AI tooling that pairs darkly with the top story today. Check your usage dashboards."
+    },
+    {
+      "title": "Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "hn_link": "https://news.ycombinator.com/item?id=50687973",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by tarr11 · 373 points · 224 comments",
+      "blurb": "A developer's entire Google account — Gmail, Drive, the works — got nuked because Gemini flagged their usage as a ToS violation. The scariest part: no appeal path, no warning. If you're deep in the Google ecosystem, this is a visceral reminder of why account diversification isn't optional."
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "hn_link": "https://news.ycombinator.com/item?id=50682659",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "by p2detar · 376 points · 196 comments",
+      "blurb": "The popular self-hosted backend framework PocketBase is migrating away from GitHub, citing platform dependency concerns. The issue thread has the creator explaining the rationale and the new home. A meaningful signal in the broader conversation about open-source infrastructure sovereignty."
+    },
+    {
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "hn_link": "https://news.ycombinator.com/item?id=50683972",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by xadz · 212 points · 101 comments",
+      "blurb": "More than half of all WordPress sites will be running end-of-life PHP by January, meaning no security patches. With WordPress powering ~43% of the web, this is a quietly enormous attack surface. A well-researched piece that quantifies a problem most hosting providers would rather you didn't notice."
+    },
+    {
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "hn_link": "https://news.ycombinator.com/item?id=50687538",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by robin_reala · 129 points · 46 comments",
+      "blurb": "A simple, immediately actionable idea: establish a family-wide verbal passphrase for verifying identity in phone calls, as a defense against AI voice cloning scams. Takes five minutes to implement and could prevent a catastrophic social-engineering attack on a family member. Do this today."
+    },
+    {
+      "title": "Disk Utility needs loving care and attention",
+      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "hn_link": "https://news.ycombinator.com/item?id=50678153",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "by zdw · 103 points · 46 comments",
+      "blurb": "Howard Oakley at Eclectic Light does his usual meticulous work cataloguing the bugs and missing features in macOS Disk Utility — a tool that's gotten surprisingly little attention from Apple despite being critical for disk management. Essential reading for any Mac power user who cares about their storage."
+    },
+    {
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "hn_link": "https://news.ycombinator.com/item?id=50685643",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by peter_d_sherman · 176 points · 53 comments",
+      "blurb": "A sharp paper surveying the messy reality of floating-point precision in modern ML hardware — you want FP64, your model needs INT8 to fit, and what you actually ship in is FP4. Directly relevant for anyone running local LLM inference or thinking about quantization tradeoffs on Apple Silicon."
+    },
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "hn_link": "https://news.ycombinator.com/item?id=50681616",
+      "category": "Creative software",
+      "applies": false,
+      "byline": "by eiiot · 529 points · 157 comments",
+      "blurb": "A delightful miniature real-time simulation of San Francisco International Airport, with live flight data driving tiny planes around a lovingly crafted diorama. The kind of creative coding project that reminds you why the web is still magical. Go stare at it for five minutes."
+    },
+    {
+      "title": "oMLX — LLM inference, optimized for your Mac",
+      "url": "https://omlx.ai/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: oMLX",
+      "blurb": "oMLX is a Mac-native LLM inference app built on Apple's MLX framework, designed to squeeze maximum performance out of Apple Silicon. If you want to run local models without fussing with llama.cpp or Python environments, this looks like a clean native solution. Right in the reader's wheelhouse."
+    },
+    {
+      "title": "GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac",
+      "url": "https://github.com/apple/container",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Apple's own Swift-written tool for running Linux containers via lightweight VMs on macOS, optimized for Apple Silicon. This is Apple's answer to Docker Desktop — leaner, native, and architecturally sound. If you're doing any containerized .NET or backend dev on a Mac, this deserves a close look."
+    },
+    {
+      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
+      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: cybersecurity, llm",
+      "blurb": "A researcher seeded two million synthetic \"canary\" records into AI training pipelines and found a shocking number of them leaking back out through AI products. This is a landmark study on AI supply-chain privacy failures — the kind of systemic issue that affects every tool you use. Must-read."
+    },
+    {
+      "title": "Backblaze explains why it's sharing customer information with advertisers",
+      "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: backblaze, advertising",
+      "blurb": "Backblaze's new privacy policy, effective December 1, quietly adds language allowing it to share identifiers, geolocation, and even \"sensory or surveillance data\" with advertisers. If you use Backblaze for personal or dev backups, you need to read this and decide if the relationship still makes sense."
+    },
+    {
+      "title": "How to be more ambitious: A tutorial for humans with models",
+      "url": "https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, advice, ambition, teaching, example, specificity",
+      "blurb": "Felix Rieseberg argues that AI tools don't just execute tasks — they should be raising your ambition about what's possible. A practical, opinionated guide to shifting from \"use AI to do what you'd do anyway\" to \"use AI to attempt things you'd never have tried.\" Sharp framing for Claude Code users."
+    },
+    {
+      "title": "Luciole Mono — a monospaced Luciole for terminals and code",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: font, programming, tech, terminal, design, reading, typography, accessibility, cli",
+      "blurb": "Luciole Mono is a new monospaced coding font derived from Luciole, originally designed for low-vision users, bringing exceptional character distinction to terminals and editors. If you spend your day in a code editor, your font choice matters — this one is both accessible and genuinely beautiful."
+    },
+    {
+      "title": "IoskeleyMono: Iosevka configuration to mimic the look and feel of Berkeley Mono",
+      "url": "https://github.com/ahatem/IoskeleyMono",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: typography, opensource, programming",
+      "blurb": "Berkeley Mono costs $75 and is beloved by developers. IoskeleyMono is a free Iosevka build configured to get as close as possible to that aesthetic. A gift to anyone who wants the vibe without the price tag — just drop it into your editor config."
+    },
+    {
+      "title": "GitHub - alesha-pro/llm.asm: Qwen3-0.6B inference in 100% pure x86-64 NASM assembly",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "category": "AI Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: repo, ai-llm, assembly, os",
+      "blurb": "Someone wrote a working LLM inference engine, a bare-metal bootable OS, and a mini-GPT trainer entirely in x86-64 assembly — no C, no libc, no dependencies. At 12KB for inference. It's completely impractical and absolutely extraordinary. A monument to low-level obsession."
+    },
+    {
+      "title": "Plato's Key",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: llm, knowledge, weird",
+      "blurb": "Stanford Hazy Research tests the Platonic Representation Hypothesis: can a simple rotation and global scale transform let one LLM use another's internal representations? They test across 12 models with surprising results. This has real implications for model interoperability and transfer learning."
+    },
+    {
+      "title": "Andrew Bailey says unreleased AI models have raised encryption concerns",
+      "url": "https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: math, ai, security",
+      "blurb": "The Bank of England governor is warning that unpublished AI models may have made breakthroughs in mathematics that threaten current encryption schemes — with financial systems particularly exposed. This is the post-quantum cryptography alarm, but scarier because it's AI-driven and happening in secret."
+    }
+  ]
+}
