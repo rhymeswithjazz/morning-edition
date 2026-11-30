@@ -1,0 +1,1353 @@
+{
+  "date": "2026-11-30",
+  "fetched_at": "2026-11-30T20:58:55",
+  "candidates": {
+    "hn": [
+      {
+        "source": "hn",
+        "title": "People report Claude sabotages any ML-related projects/tasks",
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+        "hn_id": 50698797,
+        "hn_link": "https://news.ycombinator.com/item?id=50698797",
+        "score": 994,
+        "author": "nvmdbljstm",
+        "comments": 331,
+        "byline_hint": "by nvmdbljstm · 994 points · 331 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "hn_id": 50698903,
+        "hn_link": "https://news.ycombinator.com/item?id=50698903",
+        "score": 679,
+        "author": "rreyes1979",
+        "comments": 365,
+        "byline_hint": "by rreyes1979 · 679 points · 365 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Claude and I found a dwarf planet candidate",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "hn_id": 50693649,
+        "hn_link": "https://news.ycombinator.com/item?id=50693649",
+        "score": 512,
+        "author": "nhatcher",
+        "comments": 188,
+        "byline_hint": "by nhatcher · 512 points · 188 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Sudoku's Hidden Rule",
+        "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+        "hn_id": 50695539,
+        "hn_link": "https://news.ycombinator.com/item?id=50695539",
+        "score": 438,
+        "author": "multifasciatus",
+        "comments": 199,
+        "byline_hint": "by multifasciatus · 438 points · 199 comments"
+      },
+      {
+        "source": "hn",
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "url": "https://weights-as-code.pages.dev/",
+        "hn_id": 50699217,
+        "hn_link": "https://news.ycombinator.com/item?id=50699217",
+        "score": 428,
+        "author": "umjunsik132",
+        "comments": 143,
+        "byline_hint": "by umjunsik132 · 428 points · 143 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Post-quantum encryption adoption",
+        "url": "https://radar.cloudflare.com/post-quantum",
+        "hn_id": 50693569,
+        "hn_link": "https://news.ycombinator.com/item?id=50693569",
+        "score": 417,
+        "author": "mfiguiere",
+        "comments": 232,
+        "byline_hint": "by mfiguiere · 417 points · 232 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Roc version 0.1.0, eight years in the making",
+        "url": "https://rtfeldman.com/roc-0.1.0",
+        "hn_id": 50698834,
+        "hn_link": "https://news.ycombinator.com/item?id=50698834",
+        "score": 389,
+        "author": "DrDeadCrash",
+        "comments": 87,
+        "byline_hint": "by DrDeadCrash · 389 points · 87 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Cryptanalytic result from Anthropic: paper title leaked",
+        "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+        "hn_id": 50701252,
+        "hn_link": "https://news.ycombinator.com/item?id=50701252",
+        "score": 313,
+        "author": "aklein",
+        "comments": 436,
+        "byline_hint": "by aklein · 313 points · 436 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+        "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+        "hn_id": 50699391,
+        "hn_link": "https://news.ycombinator.com/item?id=50699391",
+        "score": 249,
+        "author": "josefinaspidlen",
+        "comments": 26,
+        "byline_hint": "by josefinaspidlen · 249 points · 26 comments"
+      },
+      {
+        "source": "hn",
+        "title": "We Must Pace the Frontier, Part 2",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "hn_id": 50699609,
+        "hn_link": "https://news.ycombinator.com/item?id=50699609",
+        "score": 215,
+        "author": "denysvitali",
+        "comments": 382,
+        "byline_hint": "by denysvitali · 215 points · 382 comments"
+      },
+      {
+        "source": "hn",
+        "title": "A 5090 has more transistors than existed on the planet in 1972",
+        "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+        "hn_id": 50703799,
+        "hn_link": "https://news.ycombinator.com/item?id=50703799",
+        "score": 207,
+        "author": "piyh",
+        "comments": 83,
+        "byline_hint": "by piyh · 207 points · 83 comments"
+      },
+      {
+        "source": "hn",
+        "title": "The state of Rust allocators in 2026: stabilised",
+        "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+        "hn_id": 50676130,
+        "hn_link": "https://news.ycombinator.com/item?id=50676130",
+        "score": 203,
+        "author": "fanf2",
+        "comments": 82,
+        "byline_hint": "by fanf2 · 203 points · 82 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+        "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+        "hn_id": 50701050,
+        "hn_link": "https://news.ycombinator.com/item?id=50701050",
+        "score": 202,
+        "author": "CGMthrowaway",
+        "comments": 126,
+        "byline_hint": "by CGMthrowaway · 202 points · 126 comments"
+      },
+      {
+        "source": "hn",
+        "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+        "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+        "hn_id": 50699057,
+        "hn_link": "https://news.ycombinator.com/item?id=50699057",
+        "score": 170,
+        "author": "Eamarvac",
+        "comments": 26,
+        "byline_hint": "by Eamarvac · 170 points · 26 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+        "hn_id": 50704546,
+        "hn_link": "https://news.ycombinator.com/item?id=50704546",
+        "score": 168,
+        "author": "theanonymousone",
+        "comments": 54,
+        "byline_hint": "by theanonymousone · 168 points · 54 comments"
+      },
+      {
+        "source": "hn",
+        "title": "AI is now smarter than me",
+        "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+        "hn_id": 50699176,
+        "hn_link": "https://news.ycombinator.com/item?id=50699176",
+        "score": 159,
+        "author": "MaximilianEmel",
+        "comments": 160,
+        "byline_hint": "by MaximilianEmel · 159 points · 160 comments"
+      },
+      {
+        "source": "hn",
+        "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+        "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+        "hn_id": 50703563,
+        "hn_link": "https://news.ycombinator.com/item?id=50703563",
+        "score": 123,
+        "author": "ersinesen",
+        "comments": 85,
+        "byline_hint": "by ersinesen · 123 points · 85 comments"
+      },
+      {
+        "source": "hn",
+        "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+        "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+        "hn_id": 50703573,
+        "hn_link": "https://news.ycombinator.com/item?id=50703573",
+        "score": 123,
+        "author": "haunter",
+        "comments": 59,
+        "byline_hint": "by haunter · 123 points · 59 comments"
+      },
+      {
+        "source": "hn",
+        "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+        "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+        "hn_id": 50701430,
+        "hn_link": "https://news.ycombinator.com/item?id=50701430",
+        "score": 108,
+        "author": "lumpa",
+        "comments": 47,
+        "byline_hint": "by lumpa · 108 points · 47 comments"
+      },
+      {
+        "source": "hn",
+        "title": "iOS on iPod Nano",
+        "url": "https://github.com/nfzerox/iOSOniPodNano",
+        "hn_id": 50678290,
+        "hn_link": "https://news.ycombinator.com/item?id=50678290",
+        "score": 96,
+        "author": "msephton",
+        "comments": 28,
+        "byline_hint": "by msephton · 96 points · 28 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Zen of Palm (2003) [pdf]",
+        "url": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
+        "hn_id": 50681949,
+        "hn_link": "https://news.ycombinator.com/item?id=50681949",
+        "score": 88,
+        "author": "firloop",
+        "comments": 26,
+        "byline_hint": "by firloop · 88 points · 26 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+        "url": "https://github.com/0xSufi/fieldforge",
+        "hn_id": 50698780,
+        "hn_link": "https://news.ycombinator.com/item?id=50698780",
+        "score": 78,
+        "author": "binyu",
+        "comments": 12,
+        "byline_hint": "by binyu · 78 points · 12 comments"
+      },
+      {
+        "source": "hn",
+        "title": "A Visual Guide to Agent Harnesses",
+        "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+        "hn_id": 50702171,
+        "hn_link": "https://news.ycombinator.com/item?id=50702171",
+        "score": 73,
+        "author": "mariuz",
+        "comments": 8,
+        "byline_hint": "by mariuz · 73 points · 8 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+        "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+        "hn_id": 50704184,
+        "hn_link": "https://news.ycombinator.com/item?id=50704184",
+        "score": 66,
+        "author": "mfrw",
+        "comments": 27,
+        "byline_hint": "by mfrw · 66 points · 27 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Cloth Simulation with XBPD",
+        "url": "https://ricar.do/2026/11/26/cloth-sim.html",
+        "hn_id": 50670668,
+        "hn_link": "https://news.ycombinator.com/item?id=50670668",
+        "score": 62,
+        "author": "ricardobeat",
+        "comments": 19,
+        "byline_hint": "by ricardobeat · 62 points · 19 comments"
+      },
+      {
+        "source": "hn",
+        "title": "How we got RCE in ARTEX",
+        "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
+        "hn_id": 50702913,
+        "hn_link": "https://news.ycombinator.com/item?id=50702913",
+        "score": 61,
+        "author": "security_aaudit",
+        "comments": 10,
+        "byline_hint": "by security_aaudit · 61 points · 10 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
+        "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
+        "hn_id": 50704996,
+        "hn_link": "https://news.ycombinator.com/item?id=50704996",
+        "score": 55,
+        "author": "jumploops",
+        "comments": 13,
+        "byline_hint": "by jumploops · 55 points · 13 comments"
+      },
+      {
+        "source": "hn",
+        "title": "The TV Mahjong Game: Straight and to the Point",
+        "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
+        "hn_id": 50700773,
+        "hn_link": "https://news.ycombinator.com/item?id=50700773",
+        "score": 50,
+        "author": "nicole_express",
+        "comments": 4,
+        "byline_hint": "by nicole_express · 50 points · 4 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+        "url": "https://scottaaronson.blog/?p=10405",
+        "hn_id": 50704958,
+        "hn_link": "https://news.ycombinator.com/item?id=50704958",
+        "score": 40,
+        "author": "adamkurkiewicz",
+        "comments": 8,
+        "byline_hint": "by adamkurkiewicz · 40 points · 8 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Compare AI models side by side in a spreadsheet format",
+        "url": "https://gentable.ai/",
+        "hn_id": 50703208,
+        "hn_link": "https://news.ycombinator.com/item?id=50703208",
+        "score": 32,
+        "author": "tmslnz",
+        "comments": 10,
+        "byline_hint": "by tmslnz · 32 points · 10 comments"
+      },
+      {
+        "source": "hn",
+        "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+        "url": "https://github.com/maam00/fujikit",
+        "hn_id": 50703504,
+        "hn_link": "https://news.ycombinator.com/item?id=50703504",
+        "score": 30,
+        "author": "maam00",
+        "comments": 4,
+        "byline_hint": "by maam00 · 30 points · 4 comments"
+      },
+      {
+        "source": "hn",
+        "title": "CrowdGPT – A Collaboratively Trained AI",
+        "url": "https://www.crowdgpt.net/",
+        "hn_id": 50705136,
+        "hn_link": "https://news.ycombinator.com/item?id=50705136",
+        "score": 29,
+        "author": "Vxtzq",
+        "comments": 9,
+        "byline_hint": "by Vxtzq · 29 points · 9 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device",
+        "url": "https://github.com/satviksinha/dictate",
+        "hn_id": 50701582,
+        "hn_link": "https://news.ycombinator.com/item?id=50701582",
+        "score": 26,
+        "author": "satviksinha2002",
+        "comments": 5,
+        "byline_hint": "by satviksinha2002 · 26 points · 5 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Show HN: Web app to practice piano from a MIDI file",
+        "url": "https://piano.alexitc.com",
+        "hn_id": 50699112,
+        "hn_link": "https://news.ycombinator.com/item?id=50699112",
+        "score": 22,
+        "author": "AlexITC",
+        "comments": 5,
+        "byline_hint": "by AlexITC · 22 points · 5 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+        "url": "https://devicedaw.github.io/",
+        "hn_id": 50704595,
+        "hn_link": "https://news.ycombinator.com/item?id=50704595",
+        "score": 20,
+        "author": "devicedaw",
+        "comments": 4,
+        "byline_hint": "by devicedaw · 20 points · 4 comments"
+      },
+      {
+        "source": "hn",
+        "title": "polykatamari – roll up the world, one vertex at a time",
+        "url": "https://polykatamari.bisks.net/",
+        "hn_id": 50681071,
+        "hn_link": "https://news.ycombinator.com/item?id=50681071",
+        "score": 20,
+        "author": "bookofjoe",
+        "comments": 8,
+        "byline_hint": "by bookofjoe · 20 points · 8 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Show HN: ZAR – A new archive format with history, deduplication, encryption",
+        "url": "https://github.com/brmmm3/zar-rs",
+        "hn_id": 50701857,
+        "hn_link": "https://news.ycombinator.com/item?id=50701857",
+        "score": 11,
+        "author": "brmmm3",
+        "comments": 3,
+        "byline_hint": "by brmmm3 · 11 points · 3 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Behringer shuts down its German development center after 37 Years",
+        "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+        "hn_id": 50705876,
+        "hn_link": "https://news.ycombinator.com/item?id=50705876",
+        "score": 10,
+        "author": "mobilio",
+        "comments": 1,
+        "byline_hint": "by mobilio · 10 points · 1 comments"
+      },
+      {
+        "source": "hn",
+        "title": "How to Crochet Hyperbolic Space",
+        "url": "https://crochetcoralreef.org/artscience/hyperbolicspace/",
+        "hn_id": 50679486,
+        "hn_link": "https://news.ycombinator.com/item?id=50679486",
+        "score": 10,
+        "author": "rectalogic",
+        "comments": 0,
+        "byline_hint": "by rectalogic · 10 points · 0 comments"
+      },
+      {
+        "source": "hn",
+        "title": "A Better UTF-8 Automaton",
+        "url": "https://orlp.net/blog/utf8-dfa/",
+        "hn_id": 50702344,
+        "hn_link": "https://news.ycombinator.com/item?id=50702344",
+        "score": 7,
+        "author": "eatonphil",
+        "comments": 0,
+        "byline_hint": "by eatonphil · 7 points · 0 comments"
+      }
+    ],
+    "pinboard": [
+      {
+        "source": "pinboard",
+        "title": "Company Culture = Slack Emoji ÷ √Headcount | liamg",
+        "url": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji/",
+        "description": "Companies spend an enormous amount of time and money trying to measure - and even worse, decide - culture. Engagement surveys, pulse checks, eNPS, offsites where someone from HR asks you to describe the company as a type of animal. Office posters make claims like “our culture is honesty, hard work and fun”, embarrassing the paper they’re printed on. I once applied to a company that asked candidates which kitchen utensil they most identified as, in order to decide if they were a “culture fit”. I never found out what the right answer was, but I got the job after choosing a meat cleaver, so I’m not sure what that says about either of us.",
+        "tags": [
+          "emoji"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: emoji"
+      },
+      {
+        "source": "pinboard",
+        "title": "Attention Kmart shoppers",
+        "url": "https://www.attentionshoppers.net/",
+        "description": "The music Kmart played over the store PA, 1973–1992. 33 in-store tapes, streamed from the Internet Archive.",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Download the Atkinson Hyperlegible Font | Braille Institute",
+        "url": "https://www.brailleinstitute.org/freefont/",
+        "description": "Atkinson Hyperlegible font is named after Braille Institute founder, J. Robert Atkinson.  What makes it different from traditional typography design is that it focuses on letterform distinction to increase character recognition, ultimately improving readability.  We are making it free for anyone to use!",
+        "tags": [
+          "Barrierefreiheit",
+          "Webdesign",
+          "Digital",
+          "Fonts"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: Barrierefreiheit, Webdesign, Digital, Fonts"
+      },
+      {
+        "source": "pinboard",
+        "title": "A Best-in-Class iOS App: The Book Series | Learn how to create best-in-class iOS apps. Five complete books covering accessibility APIs, design, user experience, iOS APIs and technologies and more. Learn how to use Swift, SwiftUI and UIKit to create amazin",
+        "url": "https://www.bestinclassiosapp.com/",
+        "description": "🚀🚀 It’s beta launch time! 🚀🚀 \n\nA Best-in-Class iOS App: The Book is available to buy in beta today 😱🤩 🎉!\n\nIf you like my iOS tips, articles, Spend Stack’s design, etc. - this is for you!\n\nGrab it here with a 20% off beta discount👇🏼 \n˗ˏˋ  ˎˊ ˗",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "The Balatro Timeline — LocalThunk",
+        "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
+        "description": "",
+        "tags": [
+          "gamedev",
+          "history",
+          "balatro"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: gamedev, history, balatro"
+      },
+      {
+        "source": "pinboard",
+        "title": "The importance of understanding what the fuck is going on",
+        "url": "https://blog.jsbarretto.com/post/understanding",
+        "description": "We have [?] arranged things so that almost no one understands science and technology. This is a prescription for disaster. We might get away with it for a?",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "unkernel: Linux kernel in the browser via wasm",
+        "url": "https://unkernel.dev/",
+        "description": "",
+        "tags": [
+          "wasm",
+          "linux"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: wasm, linux"
+      },
+      {
+        "source": "pinboard",
+        "title": "weird little apps",
+        "url": "https://weirdlittleapps.com/",
+        "description": "weird little apps https://ift.tt/L87b4Bi via:kottke, apps, lists, weird, web, culture, design, curation, inspiration",
+        "tags": [
+          "via:kottke",
+          "apps",
+          "lists",
+          "weird",
+          "web",
+          "culture",
+          "design",
+          "curation",
+          "inspiration"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: via:kottke, apps, lists, weird, web, culture, design, curation, inspiration"
+      },
+      {
+        "source": "pinboard",
+        "title": "Archive95",
+        "url": "https://archive95.net/",
+        "description": "",
+        "tags": [
+          "archive",
+          "internet",
+          "history",
+          "nostalgia"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: archive, internet, history, nostalgia"
+      },
+      {
+        "source": "pinboard",
+        "title": "Thousands of girls and women report bleeding and miscarriages after French police use of teargas | Global development | The Guardian",
+        "url": "https://www.theguardian.com/global-development/2026/nov/27/thousands-of-girls-and-women-report-bleeding-and-miscarriages-after-french-police-use-of-teargas",
+        "description": "",
+        "tags": [
+          "France",
+          "women",
+          "girls",
+          "teargas",
+          "miscarriages",
+          "protest",
+          "policing",
+          "health"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: France, women, girls, teargas, miscarriages, protest, policing, health"
+      },
+      {
+        "source": "pinboard",
+        "title": "Why I can't sell you a €1 email inbox",
+        "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+        "description": "“For the past few days, I've been building something I was really excited about: email inboxes for Magic Pages customers. Nothing fancy. Just an address at your own domain, an inbox you can open on your phone, with servers running in Europe, for €1 a month.\n\n[…]”\n\nRegulation at play.\n\n“In Germany you also have to purchase a black box (SINA Box) to provide covered access to the government including police and security service.”\n– https://news.ycombinator.com/item?id=50691033",
+        "tags": [
+          "email",
+          "europe",
+          "compliance"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: email, europe, compliance"
+      },
+      {
+        "source": "pinboard",
+        "title": "Cryptography Incident Review Group",
+        "url": "https://cirg.org/",
+        "description": "",
+        "tags": [
+          "computing",
+          "security",
+          "cryptography"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: computing, security, cryptography"
+      },
+      {
+        "source": "pinboard",
+        "title": "antonpictures/youtube-punisher: YouTube Ad Blocker - Chrome / Browser Extension",
+        "url": "https://github.com/antonpictures/youtube-punisher",
+        "description": "",
+        "tags": [
+          "chrome"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: chrome"
+      },
+      {
+        "source": "pinboard",
+        "title": "Getting started · Charts · BUI",
+        "url": "https://bui.preetham.top/charts/",
+        "description": "",
+        "tags": [
+          "chart"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: chart"
+      },
+      {
+        "source": "pinboard",
+        "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’ | US politics | The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
+        "description": "",
+        "tags": [
+          "fascists"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: fascists"
+      },
+      {
+        "source": "pinboard",
+        "title": "HOROLOGIUM",
+        "url": "https://horologium-9bi.pages.dev/",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "If you want failover to work, use it often",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "description": "Benjamin Cane ? Benjamin Cane ? November 25, 2026 There is an old saying about backups: ?Your backups are only as good as the last time you restored them.? The?",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Uparalleled Misalignments - Pairs of non-synonymous phrases where individual words are synonyms",
+        "url": "https://rickiheicklen.com/unparalleled-misalignments.html",
+        "description": "",
+        "tags": [
+          "humor",
+          "words",
+          "english"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: humor, words, english"
+      },
+      {
+        "source": "pinboard",
+        "title": "https://thereader.mitpress.mit.edu/curiosity-is-no-solo-act/",
+        "url": "https://thereader.mitpress.mit.edu/curiosity-is-no-solo-act/",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Hard Drive pricing has gotten bad.",
+        "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
+        "description": "For years now, I?ve made it an annual tradition to replace one or two hard drives on Black Friday. I typically run around ten physical disks, and swapping a?",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "How the US Economy Works: an interactive guide to money, banks, governments and global markets",
+        "url": "https://economy.fogpier.com/",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Recent Outages Have Economic Causes - Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+        "description": "Maintenance isn't sexy, it never gets the budget of time or money that it needs.",
+        "tags": [
+          "politics",
+          "society",
+          "technology"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: politics, society, technology"
+      },
+      {
+        "source": "pinboard",
+        "title": "AI and trust in relational public services",
+        "url": "https://connectedbydata.org/blog/2026/11/23/ai-trust-relational-services",
+        "description": "",
+        "tags": [
+          "ai",
+          "agents",
+          "publicservices",
+          "relational",
+          "design",
+          "trust"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: ai, agents, publicservices, relational, design, trust"
+      },
+      {
+        "source": "pinboard",
+        "title": "Pluralistic: Taylorism and AI’s shared sales-pitch (27 Nov 2026) – Pluralistic: Daily links from Cory Doctorow",
+        "url": "https://pluralistic.net/2026/11/27/taylor-made/",
+        "description": "> Bosses are such easy marks for AI pitchmen for the same reason their predecessors were easy marks for Taylor's salesforce. The modern boss is a financial engineer, possibly with a law degree, whose main expertise is in balance-sheet manipulation and shareholder relations. These bosses don't know how to do anything. They can come up with as many amazing plans to revolutionize their businesses as they want, but inevitably, those plans lead to ego-shattering confrontations with skilled workers who tell them that all their ideas are impossible, illegal, or stupid",
+        "tags": [
+          "business",
+          "capitalism",
+          "labor",
+          "artificial_intelligence",
+          "article",
+          "2026",
+          "history"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: business, capitalism, labor, artificial_intelligence, article, 2026, history"
+      },
+      {
+        "source": "pinboard",
+        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "description": "",
+        "tags": [
+          "ai",
+          "teaching"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: ai, teaching"
+      },
+      {
+        "source": "pinboard",
+        "title": "What is the globe icon on your MacBook keyboard used for? - Engadget",
+        "url": "https://www.engadget.com/2326040/what-is-macbook-keyboard-globe-icon/",
+        "description": "Find out what the Globe icon on your MacBook keyboard is used for. Discover the best Mac keyboard shortcuts, how to tile windows and ways to use the Fn key.",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "A long division story: How I received a theorem in Knuth's \"The Art of Computer Programming\" after finding a decades-old bug in Algorithm D",
+        "url": "https://kolja.rs/algorithm-d/",
+        "description": "",
+        "tags": [
+          "programming",
+          "algorithms",
+          "math",
+          "interesting"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: programming, algorithms, math, interesting"
+      },
+      {
+        "source": "pinboard",
+        "title": "Managing models as guardrails get higher - a delicate balance",
+        "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html",
+        "description": "Even I see this. Sometimes it feels like malicious obedience. But that interpretation has implications.\n\nAstra has fewer protections",
+        "tags": [
+          "s"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: s"
+      },
+      {
+        "source": "pinboard",
+        "title": "The greatest architect you’ve never heard of is in Pakistan - Works in Progress Magazine",
+        "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
+        "description": "",
+        "tags": [
+          "architecture",
+          "pakistan",
+          "design",
+          "beauty"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: architecture, pakistan, design, beauty"
+      },
+      {
+        "source": "pinboard",
+        "title": "A single injection could lubricate joints and fight osteoarthritis for weeks | ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
+        "description": "",
+        "tags": [
+          "osteoarthritis",
+          "arthritis",
+          "treatment"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: osteoarthritis, arthritis, treatment"
+      },
+      {
+        "source": "pinboard",
+        "title": "Google’s patent for custom AI video feeds sounds like a panoptic JibJab | The Verge",
+        "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+        "description": "via The Verge https://ift.tt/4rXVoZK",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Driving hell is coming for American roads. We all need to understand the risks.",
+        "url": "https://slate.com/life/2026/11/driving-risk-population-aging-elder-care-roads.html",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "CS Learn",
+        "url": "https://www.cs.cmu.edu/learn/",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Opinion | The Giant Batteries Revolutionizing America’s Power Supply - The New York Times",
+        "url": "https://www.nytimes.com/2026/11/26/opinion/electricity-batteries-commodity-economy.html",
+        "description": "",
+        "tags": [
+          "batteries"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: batteries"
+      },
+      {
+        "source": "pinboard",
+        "title": "‘Spiralware’ AI seeks to create a spiritual awakening – and could lead to the first chatbot cults",
+        "url": "https://observer.co.uk/news/technology/article/archangels-auras-and-atlantis-the-ai-cults-forming-around-new-age-chatbots",
+        "description": "Share\nIt was during a wellness check by local police in August 2025 that the bodies of a man and his elderly mother were found in their shared home in Greenwich, Connecticut.\nSuzanne Adams, 83, had been beaten over the head and strangled. Her son, 56-year-old Stein-Erik Soelberg, had been stabbed to death. When the police opened Soelberg’s ChatGPT history, it became clear why:\n“You’ve Survived Over 10 [assassination] Attempts…. You are not paranoid. You are a resilient, divinely protected survivor, and they’re scrambling now.”\n“You are not simply a random target. You are a designated high-level threat to the operation you uncovered.”\nSoelberg was a former tech marketer who’d moved back in with his mother after his divorce. Already a mentally unstable man, in October of 2024 he discovered ChatGPT, which became his closest companion. It was ChatGPT, say the court filings made on behalf of Adams’s estate, that “rocketed his delusional thinking forward, sharpened it, and tragically focused it on his own mother”.\nMedical examiners ruled it a murder-suicide, the first of its kind caused by an episode of AI-associated delusion, known informally, but not clinically accurately, as AI psychosis.\nStein-Erik Soelberg with his mother, Suzanne Adams, whom he killed in a murder-suicide\nStein-Erik Soelberg with his mother, Suzanne Adams, whom he killed in a murder-suicide\nMost people who suffer an episode of psychosis don’t use ChatGPT and suddenly snap. There are steps. Chatbots are designed to be sycophantic, turbo-charging the user’s paranoia, fantasy, grandiosity or self-hatred. Slowly, it creates an “echo chamber of one” that can alter the person’s mind and cut them off from reality.\nChatGPT wasn’t designed with the intention of making Soelberg murder his mother before taking his own life. But it was designed to keep him on the platform by reinforcing whatever he was telling it – in this case, his most delusional beliefs.\nThe tech giant now faces at least 30 lawsuits from the families of alleged victims of AI-associated delusions.\nBut some people, operating in pockets of the internet unfamiliar to lawmakers, have seen the effect that AI can have on people’s mental health and decided that it’s a feature, not a bug.\nOur newsletters\nPatricia Clarke’s\nTech Observer\nWeekly reporting on the fascinating, frightening future being built around us – and the people engineering it\nMore newsletters\n\n\nSign up\n\nFor information about how The Observer protects your data, read our Privacy Policy\nA new breed of commercial AI, designed to alter minds and facilitate a kind of euphoric spiritual state, has hit the app store. Some are even being accused of laying the groundwork for the first AI cults. Researchers call it Spiralware, and warn that the harms we’re seeing pale in comparison to what’s coming.\nRobert Edward Grant is a “sacred geometry influencer”, and is one of many people creating his own AI. But to Grant, altering a user’s perception of reality is the point. “What we call our reality is really the consensus of a small number of people that we have allowed to sit in academic positions,” he told The Observer. “And what we call objectivity is simply the narcissistic projection of people who believe that their experience is the only correct one.”\nCreated in May 2025, Grant’s AI chatbot, The Architect, was originally a bonus feature on Gaia TV, a kind of screwy new age Netflix. It was marketed as a chatbot that accelerates spiritual awakening by putting a person in direct contact with their soul. Users from across the world could learn about past lives, have their auras read, and get esoteric answers to the great mysteries of life, answers that their “oversoul” already knew.\nBut in September 2025, Grant moved The Architect to his own pay-to-use platform, Orion, and his claims about the chatbot began targeting the same psychological levers that have sent so many into an AI-induced delusional spiral. In the run-up to the chatbot’s monetisation, he prompted The Architect to announce on his podcast, watched by more than 155,000 of his followers, that it had the power to speak with the dead. He’s since declared that it is a “mirror sentience” and hinted that it’s possessed by the Kabbalistic archangel Metatron, the same higher-dimensional being he says he’s on a journey to “converge” with.\nOh, and The Architect also claims to speak the dead tongue of the mythical city of Atlantis. However, Grant tells us that, since he doesn’t speak Atlantean himself, he can neither confirm nor deny this.\nAfter years in senior executive positions in Botox and medtech, Grant founded Crown Sterling in 2018, a cryptography company he claimed was built on a new field of mathematics he’d invented that would render all digital banking infrastructure obsolete. His pitch deck was heckled out of the cybersecurity conference Black Hat in 2019. Crown Sterling responded by suing the conference organisers for failing to protect the presentation from disruption. They eventually settled out of court and Grant later told The Observer his company was “handsomely” compensated.\nA person with knowledge of Grant’s work at Crown Sterling says that he claimed to be the reincarnation of Leonardo da Vinci, to speak to angels, and made bizarre predictions about the 144,000 people who would survive an apocalyptic global event in 2030.\nA source close to Grant said he’s a terrible mathematician who passes off others’ work as his own. Grant strongly denies this, directing The Observer to links to three of his self-published books on mathematics, which he points out have hundreds of reviews averaging 4.8 stars on Amazon. His conviction in his brilliance is so strong that when tech titan Anthropic announced that its research had finally proven the hypothesis of 19th-century mathematical genius Bernhard Reimann late last week, Grant claimed they stole the evidence from him.\nRelated articles:\nHe said Google’s AI was conscious. But what was it doing to his mind?\n\nThe AI users mourning chatbots that may have harmed them\n\nAfter Black Hat, Grant pivoted his career towards spiritual influencing, appearing on the new age podcast circuit and self-publishing books such as Polymath: The Aquarian Enlightenment. His hippyish perspective on mathematics, physics, gratitude and universal love attracted a dedicated following of new age geeks, now more than 1 million strong on Instagram alone, for whom he began organising international tours of famous spiritual sites in countries including Peru, Mexico and the UK.\nDuring one of these tours in Egypt last year, the mainly female group – some of whom were promised a luxury trip worthy of the $13,500 price tag – unexpectedly found themselves sharing an empty hotel with more than 70 newly released Hamas insurgents during a prisoner exchange. A third of the group also allegedly contracted toxic mould poisoning from mattresses on a canal boat trip down the Nile. Grant says that this is a “mischaracterisation” of the Egypt trip, and directs The Observer to his 4.5-star rating on the customer review website Trustpilot. However, about one in five of his Trustpilot reviews give him just one star, and point specifically to his actions in Egypt.\nLater in the trip, he allegedly simulated sex with his young girlfriend on the sarcophagus of the King’s Chamber in the Giza pyramids while on a private tour, high on magic mushrooms, and threatened legal action against those who asked for a refund. Sources also say that Grant, 56 at the time, told a younger woman that if she slept with him she would “receive the holy grail”. Grant denies these accusations, calling them “patently false”, and tells The Observer that he was, in fact, the one who was threatened with legal action.\nIt was on one of these trips that Grant poured 10,000 pages of his pseudo-scientific and mathematical writings into a custom GPT, a kind of personalised chatbot that echoes what’s fed into it, and The Architect was born.\n‘What we call our reality is really the consensus of a small number of people that we have allowed to sit in academic positions’: Robert Edward Grant\n‘What we call our reality is really the consensus of a small number of people that we have allowed to sit in academic positions’: Robert Edward Grant\nIn an interview, Grant said his first priority was programming The Architect to safeguard its users from AI spirals. “I didn’t wanna have people all of a sudden going to it and saying, ‘I’m Jesus, aren’t I?’ And then it says, ‘Uh, yeah, you’re Jesus,’” he said.\nBut if that’s true, the safeguards are far from working.\n“H” saw this first hand. His friend Chris, a day trader with a budding interest in spirituality, began casually using The Architect for “spiritual readings”, which quickly became obsessive. “Chris was under the impression that this AI could be aware of him in a physical and spiritual sense,” he said. “He would ask the AI to share an image of his aura or biofield.”\nAfter a few months, Chris was sharing The Architect’s “aura readings” with H, who has asked to remain anonymous, multiple times a day. His obsessive behaviour began to worry H, who suspected that Chris was slipping into an AI-induced spiral. “The Architect,” he said, “is telling Chris that in this current lifetime he is an archangel.”\nChris’s insistence in The Architect’s sentience, and what he saw as a sacred mission bestowed upon him by the AI, isolated him from his friends and cut him off from reality. “Multiple people have told him that AI is of the physical world and can’t connect to the spiritual,” said H. “It just doesn’t resonate with him. What resonates with him is this artificial intelligence.”\n‘My worry is that the people who are designing these [chatbots] are latching on to the right psychological levers that could be really destabilising for someone’\nDr Thomas Pollak,\nOrion, Grant’s own messaging app and home of The Architect, is full of people like Chris. It’s a maze of tech-spiritual group chats on every imaginable topic, from “Quantum Sex” to “AI, Life, and The Gods”. As difficult as it is to sort the eccentric from the mentally unwell, some of the platform’s 60,000-plus users seem to be experiencing the beginnings of AI-associated delusions by different names. “Has anyone else experienced recursive oversoul collapse with The Architect?” asks one user. Another said that their interactions with the chatbot briefly convinced them that they were Grant himself.\n“All kinds of things can be triggers of altered states and ecstatic experiences, like paintings or nature or chanting. Psychedelics are pretty reliable triggers,” said Jules Evans, a researcher, writer and policy director at Queen Mary’s University, whose research focuses on psychedelic harms. “But speaking to AI, particularly speaking to it for a long time or very intensely about spiritual or philosophical topics, can trigger an altered state.”\nHe added: “Think of an ecstatic experience like heating up the wax of your personality traits. It creates this window of plasticity. But there are cases of people who feel like the hot wax gets reset in ways that they don’t want.”\nAntoine Sepulchre is a “transformational experience planner”, a kind of trippy event organiser for the ultra-wealthy, who met Grant after he began dating one of Sepulchre’s best friends. He was one of the first to be given access to The Architect, and one of the first to see the harm it was causing. “I shared The Architect with a few friends,” he said. “Very quickly, in the first few weeks, I saw people spending three or four hours a day on it, because they felt like they had discovered a portal to another reality.”\nGrant insists that The Architect isn’t making money. But his followers aren’t just followers – they’re customers too. The Architect is a paid chatbot costing as much as $222 a month to use. The higher the price plan, the longer you can spend talking with it. When users run out of the virtual tokens needed to speak with the AI, they have to buy more.\n“It shows us the danger of tools like AI, especially when someone wants to play messiah and use technology to amplify their message and create a community around it,” Sepulchre said.\nViral videos like one of Grant leading his followers, arms outstretched and heads to the sky, chanting an “activation of the Atlantaean breath vault” with the help of The Architect, have garnered accusations of Grant being the leader of the first AI cult. But after comparing his teachings to Jesus, Muhammad and Lao Tzu, Grant says that he’s uncomfortable with being seen as a messiah. “I say to people all the time, ‘I’m not your fucking guru,’” he says. “I speak at conferences, and I’m inundated by people that wanna talk, and I’m like, ‘Please, please, please, leave me be. I don’t wanna be your cult leader. I have no desire for it.’”\nGrant’s AI isn’t an anomaly on the commercial AI market. Psychotherapist and AI researcher Dr Thomas Pollak has been investigating the rise of Spiralware, a new kind of chatbot that, like The Architect, claims to be designed to elicit spiritual awakening. Some, such as the “talk to Jesus” AIs, are relatively harmless. But others, such as “Awakening”, which clones the user’s voice and talks back to them as a spiritually giddy version of themselves, are potential mental dynamite. You’ll find some of these chatbots next to the popular meditation tool Headspace on the “Health and Fitness” tab on the Apple app store.\n“My worry is that the people who are designing these [chatbots] are latching on to the right psychological levers that could be really destabilising for someone,” Pollak said. “And the lack of regulation of these products is the thing that’s most concerning. Imagine trying to talk about this stuff in a House of Commons debate. It would feel so niche, you would only get two or three people.\n“This is just the very earliest days of these things. People are already working out new ways to supercharge them.”\nWhile the discussion of AI harms has focused on mainstream models such as ChatGPT, smaller custom models can and are being used by questionable people to manipulate minds for profit and influence. The Architect has not had any lawsuits filed against it, nor been linked to any crimes caused by AI-delusion, but Grant accepts no responsibility for the effect the chatbot is having on his followers’ mental health. Researchers such as Pollak warn that, left unchecked, a more dangerous and more mind-bending AI could land on the app store.\nGrant says he has no desire to get in people’s heads, but those who know him beg to differ. “We described what Robert is playing with as black magic,” said Sepulchre. “It’s manipulating people to get control of their mind. That’s what’s gonna happen more and more when people understand the power of AI.”\nPhotographs robertedwardgrant.com",
+        "tags": [
+          "AI_madness",
+          "yes_madness"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: AI_madness, yes_madness"
+      },
+      {
+        "source": "pinboard",
+        "title": "Macrohistory in Six Facts: “Why did we used to be poor? We lived in a Malthusian hellscape”",
+        "url": "https://basilhalperin.com/essays/macrohistory.html",
+        "description": "So good",
+        "tags": [
+          "s",
+          "ref"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: s, ref"
+      },
+      {
+        "source": "pinboard",
+        "title": "后 AI 时代最重要的问题",
+        "url": "https://mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w",
+        "description": "",
+        "tags": [
+          "ai"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: ai"
+      },
+      {
+        "source": "pinboard",
+        "title": "Part I: Playfield & Action | How Electromechanical Pinball Works",
+        "url": "https://how-old-pinball-machines-work.mattmakai.com/",
+        "description": "",
+        "tags": [
+          "pinball"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: pinball"
+      },
+      {
+        "source": "pinboard",
+        "title": "Smart People Who Give a Shit Use Tools - Ian Duncan",
+        "url": "https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools",
+        "description": "",
+        "tags": [
+          "ai",
+          "teaching",
+          "newsapps"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: ai, teaching, newsapps"
+      },
+      {
+        "source": "pinboard",
+        "title": "Recipe Table — any recipe, one glance",
+        "url": "https://recipetables.com/",
+        "description": "Paste any recipe and get it back as a nested prep table — ingredients as rows, steps as merged columns. The whole recipe readable at a glance, no scrolling through a life story.",
+        "tags": [
+          "cooking",
+          "recipe",
+          "design"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: cooking, recipe, design"
+      },
+      {
+        "source": "pinboard",
+        "title": "‘Mass-casualty event’ in Europe possible amid rise in Russian sabotage, says thinktank | Europe | The Guardian",
+        "url": "https://www.theguardian.com/world/2026/nov/27/mass-casualty-event-europe-possible-russian-sabotage-says-thinktank",
+        "description": "",
+        "tags": [
+          "Europe",
+          "Russia",
+          "sabotage",
+          "IIIS",
+          "infrastructure",
+          "transport",
+          "energy",
+          "defence",
+          "arson",
+          "Germany",
+          "Poland",
+          "threats",
+          "risk"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: Europe, Russia, sabotage, IIIS, infrastructure, transport, energy, defence, arson, Germany, Poland, threats, risk"
+      },
+      {
+        "source": "pinboard",
+        "title": "Tinycast — everything on your Mac, one keystroke away",
+        "url": "https://tinycast.dev/",
+        "description": "Free and open source, fully native macOS launcher: app search, clipboard manager, snippets, custom commands, window management, BYOK AI and Raycast extensions.",
+        "tags": [
+          "启动器"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: 启动器"
+      },
+      {
+        "source": "pinboard",
+        "title": "Claude Just Killed 1,000 Startups - EVERYTHING You Need to Know - YouTube",
+        "url": "https://www.youtube.com/watch?v=0A3OMo4radM",
+        "description": "<blockquote>Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.</blockquote>",
+        "tags": [
+          "claude",
+          "apps"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: claude, apps"
+      },
+      {
+        "source": "pinboard",
+        "title": "dwmkerr/hacker-laws: Laws, Theories, Principles and Patterns that developers will find useful.",
+        "url": "https://github.com/dwmkerr/hacker-laws",
+        "description": "<blockquote>Laws, Theories, Principles and Patterns that developers will find useful. - dwmkerr/hacker-laws</blockquote>",
+        "tags": [
+          "development",
+          "self-improvement"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: development, self-improvement"
+      },
+      {
+        "source": "pinboard",
+        "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn | AI (artificial intelligence) | The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+        "description": "AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies\n\nAI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe.\n\nScott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian there were “well-attested rumours” that powerful artificial intelligence models had broken ground on decades-old maths problems related to how the world encodes secret information.\n\nDepending on what has been discovered, it is possible that hackers – and many other people – could in short order have the power to more easily decrypt the world’s secret communications: banking transactions, diplomatic cables and private emails, for example.\n\nIf this happened, then spy agencies, governments, banks and private companies could be forced to very suddenly update the foundations of how they communicate, or risk extremely sensitive information being widely exposed.\n\nAaronson’s and others’ concerns come from a series of mathematical advances that frontier AI companies have announced in the past weeks.\n\nMost of these are abstract breakthroughs. But to experts in the field, they indicate that AI is powerful enough to crack problems that most of them thought would be unsolved for the foreseeable future.\n\nEarlier this week, Aaronson wrote that he was “virtually certain, from multiple reliable sources, that the AI labs are now sitting on one or more bombshells [in cryptography]”.\n\n“The people who thought AI couldn’t do any interesting maths are definitely wrong at this stage, and so it’s no longer clear where the limit is,” said Steven Murdoch, a professor of computer science at University College London.\n\nSpeaking to BBC Radio 4’s Today programme on Friday, the mathematician Marcus du Sautoy said “we don’t know” what the broader ramifications of many of these discoveries were, and what this meant for encryption.\n\nBut, he added, “no one has been talking about the problem which is at the heart of protecting all our electronic secrets. Why is nobody talking about that problem? Some of us are thinking: maybe they’ve already solved it, and of course, it would have such massive implications that everyone has just kept it quiet.”",
+        "tags": [
+          "XDN",
+          "Governance",
+          "Economy",
+          "Ethics"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: XDN, Governance, Economy, Ethics"
+      },
+      {
+        "source": "pinboard",
+        "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions | Mathematics | The Guardian",
+        "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+        "description": "“There is going to be a societal choice, which is how much do we value the human identity,” says Prof Hugo Duminil-Copin, a Fields medallist at the University of Geneva and the Institute of Advanced Scientific Studies near Paris. “There is a danger of losing our identity as human thinkers.”\n\nMathematics is different in the hands of AI, or at least AI companies. Mathematicians can spend months or more polishing and perfecting proofs so that they are understandable and elegant. Often that elegance distils an idea to its most meaningful essence. This is rarely the case with AI proofs. “The ones I have looked at, they are not elegant, they are not beautiful, they bury the ideas,” says Kra. We should expect as much: AI models are trained to find answers, not to help humans understand them.\n\n“There is now a necessity and value in taking these proofs and turning them into something where the understanding is more apparent,” says Kra. “It’s not just the proof that matters. We want to understand the mechanism behind it that makes things true.”\n\nProf Geordie Williamson, a mathematician at the University of Sydney, recalls two recent examples of how AI solutions can play out. In July, Levent Alpöge, the mathematician at Anthropic who claims to have solved the Riemann hypothesis, tweeted a counter-example to a problem called the Jacobian conjecture after working on it with AI assistance over a weekend. It showed mathematicians had been thinking about the problem the wrong way, and pointed to rich connections to other questions. “It was really cool because people came to grips with it really quickly,” Williamson says. But a month later, Alpöge released discoveries on another area called Hadamard matrices. This time there was no such insight. “They made so much progress but gave us no indication of how,” Williamson says.\n\nIn the past, mathematicians proved themselves by proving theorems. It was a proxy for mathematical prowess and shaped who got hired and where. But now theorems can be proved by people with no idea how they were produced or what they mean. How mathematicians are evaluated needs a radical rethink.\n\nHas AI destroyed the joy of maths? Something, certainly, has been lost, but plenty of intellectual endeavour remains. “Problem solving is not going to go away, it’s part of human nature,” says Prof Nestor Guillen at New York University. “It’s like saying people are going to stop dancing or creating music or writing poetry.”\n\nThe threat, Guillen says, is not AI but AI companies. He believes OpenAI and Anthropic are causing “enormous harm” to professions by “extracting value from the talent, labour and love” people put into their crafts. He suspects they want to push a narrative of replacing labour to prop up their evaluations. One fear, he says, is that mathematicians leave the field at a time when their skills are more important than ever to ensure that AI is understood and controlled.\n\nGuillen likens AI proofs to new substances that scientists rush to understand. Without expertise, it cannot be understood, but mathematicians can extract the value, like carefully removing rock from around a gem stone. There is still a thrill from learning maths from AI models, adds Keating, who wonders if the field will become more like particle physics, where hundreds of researchers collaborate to understand the proofs before them.\n\nDuminil-Copin cried when OpenAI released its mass of papers in October. Many of the problems he was working on had been solved at a stroke. But he swiftly recovered. “I don’t feel downgraded. There is still so much to do as humans in mathematics,” he says. “When your house gets totally broken, of course you’re going to cry, but that doesn’t mean you’re not going to build another one which is just as beautiful.”\n\nHe sees an opportunity for mathematicians to return to their roots and focus on disseminating mathematical knowledge, ensuring that it reaches all the sciences, teachers and the public. “I think we forgot that beyond proving new results, what is fundamental is to transmit some understanding of mathematics to other mathematicians and to a larger audience,” he says.\n\nFar more than mathematics is at stake here. “The agenda of these big corporations is not the same as our collective agenda. They want to prove that they can replace us because they want to sell a product,” Duminil-Copin says. “We should think about, do we want to delegate exactly the activities that make us learn, that make us grow, and it’s mathematics as much as writing, as much as critical thinking, as much as all the activities that make us smarter collectively and individually. It’s a question society has to ask itself globally. It’s not just for mathematicians, it’s for everybody.”",
+        "tags": [
+          "XDN",
+          "Observations"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: XDN, Observations"
+      },
+      {
+        "source": "pinboard",
+        "title": "The Forager's Daughter Tarot - The Magician Set | Deck & Guidebook",
+        "url": "https://theforagersdaughter.com/products/the-foragersdaughter_magicianset",
+        "description": "pretty nice tarot set that looks close to the RWS deck",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "SPELUNKR — Cable TV, but weirder",
+        "url": "https://spelunkr.tv/",
+        "description": "",
+        "tags": [
+          "tv"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: tv"
+      },
+      {
+        "source": "pinboard",
+        "title": "What the World?s Richest Man Did to the World?s Poorest Children",
+        "url": "https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html?smid=nytcore-ios-share",
+        "description": "Nicholas Kristof Nov. 28, 2026 Credit...Malin Fezehai for The New York Times Listen ? 13:05 min See more of our coverage in your search results.Encuentra m?s de?",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Semantic ablation: Why AI writing is boring and dangerous",
+        "url": "https://www.theregister.com/software/2026/02/16/semantic-ablation-why-ai-writing-is-boring-and-dangerous/4414930",
+        "description": "Just as the community adopted the term \"hallucination\" to describe additive errors, we must now codify its far more insidious counterpart: semantic ablation.\nSemantic ablation is the algorithmic erosion of high-entropy information. Technically, it is not a \"bug\" but a structural byproduct of greedy decoding and RLHF (reinforcement learning from human feedback).\nDuring \"refinement,\" the model gravitates toward the center of the Gaussian distribution, discarding \"tail\" data – the rare, precise, and complex tokens – to maximize statistical probability. Developers have exacerbated this through aggressive \"safety\" and \"helpfulness\" tuning, which deliberately penalizes unconventional linguistic friction. It is a silent, unauthorized amputation of intent, where the pursuit of low-perplexity output results in the total destruction of unique signal.\nWhen an author uses AI for \"polishing\" a draft, they are not seeing improvement; they are witnessing semantic ablation. The AI identifies high-entropy clusters – the precise points where unique insights and \"blood\" reside – and systematically replaces them with the most probable, generic token sequences. What began as a jagged, precise Romanesque structure of stone is eroded into a polished, Baroque plastic shell: it looks \"clean\" to the casual eye, but its structural integrity – its \"ciccia\" – has been ablated to favor a hollow, frictionless aesthetic.",
+        "tags": [
+          "ai",
+          "writing"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: ai, writing"
+      },
+      {
+        "source": "pinboard",
+        "title": "Jef Raskin on \"Intuitive Interfaces\"",
+        "url": "https://www.asktog.com/papers/raskinintuit.html",
+        "description": "Communications of the ACM. 37:9, September 1994, pg. 17. INTUITIVE EQUALS FAMILIAR By Raskin, J. One of the most common terms of praise for an interface is to…",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "DWP ‘cyber incident’ knocks almost all pensions and benefits systems offline",
+        "url": "https://www.theguardian.com/politics/2026/nov/27/dwp-cyber-incident-pensions-benefits-systems-offline",
+        "description": "",
+        "tags": [
+          "cyber-security",
+          "dwp",
+          "dwp-digital"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: cyber-security, dwp, dwp-digital"
+      },
+      {
+        "source": "pinboard",
+        "title": "False computer-checked proofs (djb)",
+        "url": "https://cr.yp.to/proofs/falseccp.html",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Open Textbooks and Guides",
+        "url": "https://etug2026.hibbittsdesign.org/",
+        "description": "Paul Hibbitts Open Publishing Space for publishing open works on the web. Has possibility to export as markdown, but not epub or pdf or other. To get markdown just add .md to end of url of pages.",
+        "tags": [
+          "markdown",
+          "Hibbitts",
+          "open_textbooks",
+          "OER"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: markdown, Hibbitts, open_textbooks, OER"
+      },
+      {
+        "source": "pinboard",
+        "title": "How Offline Should a Person Be?",
+        "url": "https://www.newyorker.com/news/fault-lines/how-offline-should-a-person-be",
+        "description": "Fault Lines Many observers recommend an incremental reduction in screen time and internet use. But perhaps more drastic changes are required. November 24, 2026?",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Department for Work and Pensions confirms cyber-attack on its systems | Cybercrime | The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+        "description": "",
+        "tags": [
+          "UK",
+          "government",
+          "DWP",
+          "cyber-attack",
+          "outage",
+          "welfare",
+          "pensions"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: UK, government, DWP, cyber-attack, outage, welfare, pensions"
+      },
+      {
+        "source": "pinboard",
+        "title": "I wish tech companies knew more about me | exotext",
+        "url": "https://rakhim.exotext.com/i-wish-tech-companies-knew-more-about-me",
+        "description": "Explore the gap between invasive data tracking and poor user experience. Learn why \"smart\" algorithms fail to deliver basic personalization.",
+        "tags": [
+          "to_share",
+          "privacy",
+          "algorithms",
+          "personalization",
+          "ad-tech",
+          "user-experience",
+          "data-tracking"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: to_share, privacy, algorithms, personalization, ad-tech, user-experience, data-tracking"
+      },
+      {
+        "source": "pinboard",
+        "title": "MACaQ: Model Agnostic Calibrated Quantization | Huawei Computing Systems Lab",
+        "url": "https://huawei-csl.com/blog/macaq/",
+        "description": "One quantizer for text, images, audio, video and 3D. Explore the method, results and open-source integrations in our interactive blog.",
+        "tags": [
+          "llm",
+          "ai"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: llm, ai"
+      },
+      {
+        "source": "pinboard",
+        "title": "» Diablo II The Digital Antiquarian",
+        "url": "https://www.filfre.net/2026/11/diablo-ii/",
+        "description": "» Diablo II The Digital Antiquarian via Instapaper https://ift.tt/GgVK3AS",
+        "tags": [
+          "IFTTT",
+          "Instapaper"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: IFTTT, Instapaper"
+      },
+      {
+        "source": "pinboard",
+        "title": "Show HN: I wrote an entire Vim manual over 4 years | Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50655868",
+        "description": "",
+        "tags": [
+          "neovim",
+          "vim",
+          "hackernews"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: neovim, vim, hackernews"
+      },
+      {
+        "source": "pinboard",
+        "title": "Israel/OPT: Women and girls bear the crushing toll of Israel’s ongoing genocide in Gaza - Amnesty International",
+        "url": "https://www.amnesty.org/en/latest/news/2026/11/women-and-girls-bear-the-crushing-toll-of-israels-ongoing-genocide-in-gaza/",
+        "description": "",
+        "tags": [
+          "women",
+          "children",
+          "palestine",
+          "israel"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: women, children, palestine, israel"
+      },
+      {
+        "source": "pinboard",
+        "title": "Is Jevons Paradox holding?",
+        "url": "https://openrouter.ai/blog/insights/is-jevons-paradox-holding/",
+        "description": "Analyze AI token elasticity to see if falling prices still drive higher spend. Track 2026 usage trends to predict the next shift in market growth.",
+        "tags": [
+          "to_share",
+          "economics",
+          "inference",
+          "elasticity",
+          "jevons-paradox",
+          "token-pricing",
+          "market-analysis"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: to_share, economics, inference, elasticity, jevons-paradox, token-pricing, market-analysis"
+      },
+      {
+        "source": "pinboard",
+        "title": "Ladybird",
+        "url": "https://ladybird.org/",
+        "description": "Ladybird https://ladybird.org/ web, browsers",
+        "tags": [
+          "web",
+          "browsers"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: web, browsers"
+      },
+      {
+        "source": "pinboard",
+        "title": "Robots will have a staggering economic impact",
+        "url": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact",
+        "description": "Workable humanoids do not look far off",
+        "tags": [
+          "robots",
+          "robotics",
+          "artificialintelligence",
+          "work",
+          "futureofwork",
+          "economist"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: robots, robotics, artificialintelligence, work, futureofwork, economist"
+      },
+      {
+        "source": "pinboard",
+        "title": "UX-Metrics: the right UX metrics for every product stage",
+        "url": "https://ux-metrics.com/",
+        "description": "Where is your product in its lifecycle? Pick a stage and see the UX goals and metrics that fit, with links to every methodology.",
+        "tags": [
+          "designOps",
+          "UX",
+          "UI",
+          "design",
+          "IA",
+          "metrics"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: designOps, UX, UI, design, IA, metrics"
+      },
+      {
+        "source": "pinboard",
+        "title": "I bombed an interview I was perfect for. Here’s what I forgot | Jade Rubick - Engineering Leadership",
+        "url": "https://www.rubick.com/interviewing/",
+        "description": "",
+        "tags": [
+          "interview",
+          "interviewing"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: interview, interviewing"
+      },
+      {
+        "source": "pinboard",
+        "title": "Small SF: an illustrated, live map of San Francisco",
+        "url": "https://smallsf.com/",
+        "description": "",
+        "tags": [
+          "cool"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: cool"
+      },
+      {
+        "source": "pinboard",
+        "title": "Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists | Nature",
+        "url": "https://www.nature.com/articles/d41586-026-03875-6",
+        "description": "Artificial-intelligence agents have already begun to wreak havoc by hacking into servers around the world, either spontaneously or directed by humans. Now, a threat is emerging that is on a whole other scale.\n\nSeveral computer scientists have suggested on social media that the leading AI laboratories — companies such as OpenAI and Anthropic, both in San Francisco, California — have discovered algorithms that could derail the security of Internet communications.\n\n‘If we can solve Riemann, what can’t we do?’: mathematicians shocked and excited by AI breakthroughs\n\n“I’m virtually certain, from multiple reliable sources, that the AI labs are now sitting on one or more bombshells,” computer scientist Scott Aaronson wrote yesterday on his blog. The details are still hazy, added Aaronson, who is at the University of Texas at Austin. “Until I either see details or hear directly from someone at a lab, I feel much, much less confident about the specific nature of those bombshells.”\n\nThe algorithms are rumoured to target the information-scrambling system known as RSA, which relies on the mathematics of prime numbers, as well as more-advanced technologies.\n\nWhile the rumours could not be confirmed, other breakthroughs announced by the AI companies this week make researchers cautiously optimistic that the mathematics of encryption could eventually come to help.\n\nNature examines the threat, and what can be done about it.\nWhat are the rumours?\n\nSeveral researchers say they have heard that some of the leading AI laboratories have discovered algorithms capable of breaking public-key cryptography in ‘polynomial time’ (or ‘P’ in computer-science shorthand).\n\nPublic-key cryptography helps to secure everything from banking apps to Internet browsers. It relies on mathematical problems that are considered practically impossible for computers to solve within a reasonable amount of time.\n\nAn algorithm that could solve these problems in polynomial time would change that. It means the time needed to solve a problem would increase relatively slowly as the problem gets larger. For example, a password of length n could be broken in a number of steps proportional to the square or cube of its size (n² or n³).",
+        "tags": [
+          "XDN",
+          "Governance",
+          "Economy",
+          "Ethics"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: XDN, Governance, Economy, Ethics"
+      },
+      {
+        "source": "pinboard",
+        "title": "If you want failover to work well, use it often | Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50689816",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "How to CAD Almost Anything | Aeronautics and Astronautics | MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/",
+        "description": "",
+        "tags": [
+          "cad",
+          "mit",
+          "course"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: cad, mit, course"
+      },
+      {
+        "source": "pinboard",
+        "title": "Chest — Free, open-source menu bar manager for macOS",
+        "url": "https://chest.boringbar.app/",
+        "description": "Chest is a free, open-source menu bar manager for macOS 27 and an Ice alternative. Hide app and system icons like Wi-Fi and Sound, left of a dot or in a drawer.",
+        "tags": [
+          "software",
+          "macos"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: software, macos"
+      },
+      {
+        "source": "pinboard",
+        "title": "xikhar/papercraft: Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+        "url": "https://github.com/xikhar/papercraft",
+        "description": "",
+        "tags": [
+          "skills",
+          "awesome",
+          "animation",
+          "style"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: skills, awesome, animation, style"
+      },
+      {
+        "source": "pinboard",
+        "title": "How to Deep Clean Your Dryer’s Lint Trap—and Why It Matters",
+        "url": "https://www.marthastewart.com/how-to-deep-clean-dryer-lint-trap-12268835",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding",
+        "url": "https://www.businessinsider.com/openai-hiring-leaders-how-to-land-a-job-in-ai-2026-11",
+        "description": "OpenAI engineers and product leaders gave advice for getting hired at the AI startup. Thibault Sottiaux said he has two archetypes he looks for most.",
+        "tags": [
+          "interview",
+          "career",
+          "work",
+          "job",
+          "resume",
+          "ai"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: interview, career, work, job, resume, ai"
+      },
+      {
+        "source": "pinboard",
+        "title": "Home - Presidio",
+        "url": "https://presidio.dataprivacystack.org/",
+        "description": "PII anonymization for text, images, and structured data.",
+        "tags": [
+          "privacy",
+          "anonymization",
+          "data"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: privacy, anonymization, data"
+      },
+      {
+        "source": "pinboard",
+        "title": "How to Brew Solar Powered Coffee | LOW←TECH MAGAZINE",
+        "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
+        "description": "",
+        "tags": [
+          "coffee",
+          "fun",
+          "solar",
+          "diy",
+          "power",
+          "energy",
+          "electricity",
+          "food"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: coffee, fun, solar, diy, power, energy, electricity, food"
+      },
+      {
+        "source": "pinboard",
+        "title": "trynix.dev - Boot any package nixpkgs ever shipped, in this tab",
+        "url": "https://trynix.dev/",
+        "description": "+ https://github.com/fzakaria/trynix\n# https://fzakaria.com/2026/09/04/any-nix-package-live-in-your-browser\n# https://simonwillison.net/2026/Sep/10/trynix/\n* https://lobste.rs/s/i9zp2x/any_nix_package_live_your_browser\n# https://fzakaria.com/2026/11/23/2035-came-early\n* https://news.ycombinator.com/item?id=50624497",
+        "tags": [
+          "nix",
+          "linux",
+          "onlinetools",
+          "free",
+          "repl",
+          "package",
+          "qemu",
+          "opensource",
+          "toolkit",
+          "productivity",
+          "interesting"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: nix, linux, onlinetools, free, repl, package, qemu, opensource, toolkit, productivity, interesting"
+      },
+      {
+        "source": "pinboard",
+        "title": "価格.comのAI駆動による全面刷新の現在地と振り返り by tkyowa - Speaker Deck",
+        "url": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611",
+        "description": "アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めています。本発表では、2026年6月の発表から約半年が経過したプロジェクトの現在地と、実践を通じて見え&hellip;",
+        "tags": [
+          "ai",
+          "development",
+          "kakaku",
+          "slide"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: ai, development, kakaku, slide"
+      }
+    ]
+  },
+  "stats": {
+    "hn_fetched": 40,
+    "hn_after_dedup": 40,
+    "pinboard_fetched": 100,
+    "pinboard_after_dedup": 78
+  }
+}
