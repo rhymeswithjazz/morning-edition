@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — December 2, 2026</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for December 2, 2026.">
+<meta property="og:title" content="Morning Edition — December 2, 2026">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2026-12-02.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Wednesday · December 2, 2026</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">Amazon Ergo: A fast, cost-effective open-weights model</a></li>
+      <li><a href="#s2">Cryptopocalypse</a></li>
+      <li><a href="#s3">Ty 1.0: Fast Python type checker and language server</a></li>
+      <li><a href="#s4">Advent of Code 2026</a></li>
+      <li><a href="#s5">Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses</a></li>
+      <li><a href="#s6">ATProto&#x27;s private data protocol is now in beta</a></li>
+      <li><a href="#s7">CellGemma: Predicting cell responses to help accelerate cancer research</a></li>
+      <li><a href="#s8">Can we stop with the vulnerability fear, uncertainty and doubt, please</a></li>
+      <li><a href="#s9">Michael Levin&#x27;s &quot;Platonic Space Hypothesis&quot; aims to explain emergent behavior</a></li>
+      <li><a href="#s10">Amazon S3 now supports reading parts of multipart uploads in progress</a></li>
+      <li><a href="#s11">A Visual Guide to Agent Harnesses</a></li>
+      <li><a href="#s12">Self-hosted software development factory - Dmitry Kudryavtsev</a></li>
+      <li><a href="#s13">AI labs sitting on &#x27;bombshell&#x27; revelations that could cause global chaos, experts warn | AI (artificial intelligence) | The Guardian</a></li>
+      <li><a href="#s14">Prospero: a bloat-free, native AI coding harness with ImGui</a></li>
+      <li><a href="#s15">GitHub - burakgon/OpenScreens: Remote desktop for Mac, iPhone and iPad. Free and open source.</a></li>
+      <li><a href="#s16">UltraMob, lo spyware italiano senza zero-day rimasto sei mesi sull&#x27;App Store di Apple</a></li>
+      <li><a href="#s17">gortex - ai source code nav</a></li>
+      <li><a href="#s18">Device — Your studio. No subscription.</a></li>
+      <li><a href="#s19">An exhaustive review of design tool hover areas</a></li>
+      <li><a href="#s20">A Best-in-Class iOS App: The Book Series</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story applies" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.aboutamazon.com/amazon-ergo">Amazon Ergo: A fast, cost-effective open-weights model</a></h3>
+    <div class="byline">by mtw14 · 1218 points · 499 comments</div>
+    <p class="blurb">Amazon enters the open-weights LLM race with Ergo, pitching cost-efficiency as the headline feature. For developers building AI-powered workflows or evaluating alternatives to Claude and GPT-4o, a credible open-weights option from a major cloud vendor is a big deal. The 499-comment HN thread will tell you whether the benchmarks hold up under scrutiny.</p>
+    <div class="links">
+      <a href="https://www.aboutamazon.com/amazon-ergo">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50718402">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.argmin.net/p/cryptopocalypse">Cryptopocalypse</a></h3>
+    <div class="byline">by _delirium · 541 points · 298 comments</div>
+    <p class="blurb">Ben Recht&#x27;s essay arrives at the moment Guardian reporting suggests AI labs may be sitting on quantum-era cryptography breaks. This is the explainer you need: what &#x27;cryptopocalypse&#x27; means, why post-quantum migration is urgent, and what&#x27;s actually at risk. Required reading given the companion stories in today&#x27;s issue.</p>
+    <div class="links">
+      <a href="https://www.argmin.net/p/cryptopocalypse">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50716305">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://astral.sh/blog/ty-1.0">Ty 1.0: Fast Python type checker and language server</a></h3>
+    <div class="byline">by burntsushi · 520 points · 122 comments</div>
+    <p class="blurb">Astral — the team behind Ruff and uv — ships ty 1.0, a Rust-powered Python type checker and language server that aims to make Pyright feel slow. If you use Python in any capacity (or evaluate tooling trends for your stack), this is the most important Python DX release of the year. The LSP integration means your editor gets faster diagnostics immediately.</p>
+    <div class="links">
+      <a href="https://astral.sh/blog/ty-1.0">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50717444">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://adventofcode.com/">Advent of Code 2026</a></h3>
+    <div class="byline">by saisundar · 451 points · 540 comments</div>
+    <p class="blurb">It&#x27;s December 1st and the annual coding puzzle marathon is live. With 540 HN comments this is clearly the community&#x27;s favourite annual ritual. Perfect excuse to benchmark Claude Code against your own puzzle-solving instincts — or just to stay sharp over the holiday season.</p>
+    <div class="links">
+      <a href="https://adventofcode.com/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50698717">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache">Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses</a></h3>
+    <div class="byline">by danvdb · 362 points · 165 comments</div>
+    <p class="blurb">A practical cost breakdown of how Claude&#x27;s shorter prompt cache TTL versus GPT&#x27;s 30-minute window affects real-world API bills — especially for agentic, long-context workflows. If you&#x27;re building with Claude Code or Anthropic&#x27;s API, this directly affects your architecture and cost model. The numbers are more dramatic than you&#x27;d expect.</p>
+    <div class="links">
+      <a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50717029">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://atproto.com/blog/the-spaces-public-beta-is-now-live">ATProto&#x27;s private data protocol is now in beta</a></h3>
+    <div class="byline">by pfraze · 282 points · 121 comments</div>
+    <p class="blurb">AT Protocol — the decentralized protocol behind Bluesky — now has a private data layer in public beta called Spaces. This matters enormously for the decentralized web: encrypted, user-owned private data has been the missing piece of ATProto since day one. Privacy-conscious developers building on Bluesky should dive in now.</p>
+    <div class="links">
+      <a href="https://atproto.com/blog/the-spaces-public-beta-is-now-live">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50719485">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">Weird Science</span>
+    </div>
+    <h3><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">CellGemma: Predicting cell responses to help accelerate cancer research</a></h3>
+    <div class="byline">by carlesonielfa · 214 points · 58 comments</div>
+    <p class="blurb">DeepMind&#x27;s CellGemma predicts how individual cells respond to genetic or chemical perturbations — a capability that could dramatically accelerate drug discovery and cancer biology. This is the kind of AI-for-science story that tends to age well: the model is open-weights and built on the Gemma architecture.</p>
+    <div class="links">
+      <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50717614">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/">Can we stop with the vulnerability fear, uncertainty and doubt, please</a></h3>
+    <div class="byline">by infosecau · 156 points · 108 comments</div>
+    <p class="blurb">A sharp security researcher calls out the growing trend of CVE marketing theatre — where vendors, researchers, and PR teams amplify low-severity bugs with dramatic branding to generate headlines. A useful corrective for anyone who has to triage security advisories and decide what actually warrants a patch-now response.</p>
+    <div class="links">
+      <a href="https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50723511">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">Weird Science</span>
+    </div>
+    <h3><a href="https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/">Michael Levin&#x27;s &quot;Platonic Space Hypothesis&quot; aims to explain emergent behavior</a></h3>
+    <div class="byline">by ivell · 149 points · 82 comments</div>
+    <p class="blurb">Quanta profiles Michael Levin&#x27;s wildly ambitious theory that cognition and collective behavior in living systems may be explained by structures in a kind of abstract &#x27;Platonic space.&#x27; Whether you buy it or not, Levin&#x27;s lab keeps producing results that force biologists to reckon with questions usually reserved for philosophers of mind.</p>
+    <div class="links">
+      <a href="https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50718594">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/">Amazon S3 now supports reading parts of multipart uploads in progress</a></h3>
+    <div class="byline">by dabinat · 174 points · 42 comments</div>
+    <p class="blurb">A quiet but significant S3 upgrade: you can now read parts of a multipart upload while it&#x27;s still in progress. This unlocks streaming workflows — think large model checkpoints, video pipelines, or chunked ETL jobs — without waiting for the full upload to complete. Actionable today for anyone building data infrastructure on AWS.</p>
+    <div class="links">
+      <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50695740">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story applies" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses">A Visual Guide to Agent Harnesses</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai, software, tutorials, blog-posts</div>
+    <p class="blurb">A well-illustrated walkthrough of the different architectural patterns for orchestrating AI agents — harnesses, loops, tool use, and multi-agent coordination. Essential conceptual vocabulary if you&#x27;re building anything beyond a single-shot prompt. The visual format makes this unusually easy to absorb and share with a team.</p>
+    <div class="links">
+      <a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://kudmitry.com/articles/self-hosted-software-development-factory/">Self-hosted software development factory - Dmitry Kudryavtsev</a></h3>
+    <div class="byline">Pinboard Popular · tagged: local, ai</div>
+    <p class="blurb">A developer&#x27;s first-person account of building a fully self-hosted, agentic &#x27;vibe-coding&#x27; pipeline that generates and reviews code without any cloud AI dependency. Compelling both as a technical blueprint and as a provocation: how far can you push local models for real software development? Directly relevant to anyone evaluating self-hosted alternatives to Claude Code.</p>
+    <div class="links">
+      <a href="https://kudmitry.com/articles/self-hosted-software-development-factory/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos">AI labs sitting on &#x27;bombshell&#x27; revelations that could cause global chaos, experts warn | AI (artificial intelligence) | The Guardian</a></h3>
+    <div class="byline">Pinboard Popular · tagged: XDN, Governance, Economy, Ethics</div>
+    <p class="blurb">The Guardian reports that Scott Aaronson and others believe frontier AI labs may have quietly cracked mathematical problems underpinning modern encryption — potentially threatening banking, diplomatic, and private communications. If even partially true, this is the most consequential security story of the decade. Pairs directly with today&#x27;s &#x27;Cryptopocalypse&#x27; essay.</p>
+    <div class="links">
+      <a href="https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/skeeto/prospero">Prospero: a bloat-free, native AI coding harness with ImGui</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai-assisted, c++, opensource, toolkit, programming, simplicity, minimalism, productivity, llm</div>
+    <p class="blurb">Skeeto&#x27;s Prospero is a minimal, native C++ AI coding harness built around ImGui — no Electron, no bloat, just a lightweight local interface for LLM-assisted coding. For developers who find existing AI coding UIs heavy or opinionated, this is an interesting alternative architecture to study or fork.</p>
+    <div class="links">
+      <a href="https://github.com/skeeto/prospero">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/burakgon/OpenScreens">GitHub - burakgon/OpenScreens: Remote desktop for Mac, iPhone and iPad. Free and open source.</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">OpenScreens is a free, open-source remote desktop app for Mac, iPhone, and iPad that uses Apple&#x27;s High Performance screen sharing protocol for Macs and VNC for other platforms. SSH tunnels and Tailscale are built in. This is the kind of polished, privacy-respecting Apple utility that fills a real gap left by expensive commercial alternatives.</p>
+    <div class="links">
+      <a href="https://github.com/burakgon/OpenScreens">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/">UltraMob, lo spyware italiano senza zero-day rimasto sei mesi sull&#x27;App Store di Apple</a></h3>
+    <div class="byline">Pinboard Popular · tagged: N8N, s:dati, TW2026-49</div>
+    <p class="blurb">Government spyware disguised as a network diagnostics app sat undetected on the Apple App Store for six months, harvesting microphone, photos, and contacts — activated only by a code sent to the target. No zero-days required. A sobering reminder that the App Store&#x27;s security model has real limits, especially for high-value targets.</p>
+    <div class="links">
+      <a href="https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/zzet/gortex">gortex - ai source code nav</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai, llm, mcp, code, nav, graph</div>
+    <p class="blurb">Gortex is an AI-powered source code navigation tool that builds a graph of your codebase and exposes it via MCP (Model Context Protocol), letting LLMs reason about code structure rather than just text. This is the kind of tooling that makes Claude Code and similar assistants dramatically more useful on large repos.</p>
+    <div class="links">
+      <a href="https://github.com/zzet/gortex">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">Creative Software</span>
+    </div>
+    <h3><a href="https://devicedaw.github.io/">Device — Your studio. No subscription.</a></h3>
+    <div class="byline">Pinboard Popular · tagged: audio, composing, open-source, software</div>
+    <p class="blurb">Device is a free, open-source DAW for Mac, Windows, and Linux — record, write, arrange, and mix complete songs with no subscription. In a world where every creative tool is moving to SaaS, a capable, perpetually-free DAW is worth bookmarking even if you only do occasional audio work.</p>
+    <div class="links">
+      <a href="https://devicedaw.github.io/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">Creative Software</span>
+    </div>
+    <h3><a href="https://tldraw.dev/blog/a-review-of-design-tool-hover-areas">An exhaustive review of design tool hover areas</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">The tldraw team mapped the hit areas, selection handles, and rotation affordances of every major design tool — Figma, Sketch, Canva, Miro, and more — to understand where conventions align and diverge. A meticulous piece of UX research that doubles as a practical guide for anyone building their own canvas-based interface.</p>
+    <div class="links">
+      <a href="https://tldraw.dev/blog/a-review-of-design-tool-hover-areas">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.bestinclassiosapp.com/">A Best-in-Class iOS App: The Book Series</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Jordan Morgan&#x27;s long-awaited book series on building best-in-class iOS apps has launched in beta — covering accessibility APIs, SwiftUI, UIKit, design, and Apple platform conventions across five volumes. If you&#x27;re in or adjacent to the Apple ecosystem, this is the most comprehensive iOS development resource to drop in years. The 20% beta discount won&#x27;t last.</p>
+    <div class="links">
+      <a href="https://www.bestinclassiosapp.com/">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>

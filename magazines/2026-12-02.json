@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-02",
+  "stories": [
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "hn_link": "https://news.ycombinator.com/item?id=50718402",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by mtw14 · 1218 points · 499 comments",
+      "blurb": "Amazon enters the open-weights LLM race with Ergo, pitching cost-efficiency as the headline feature. For developers building AI-powered workflows or evaluating alternatives to Claude and GPT-4o, a credible open-weights option from a major cloud vendor is a big deal. The 499-comment HN thread will tell you whether the benchmarks hold up under scrutiny."
+    },
+    {
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "hn_link": "https://news.ycombinator.com/item?id=50716305",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by _delirium · 541 points · 298 comments",
+      "blurb": "Ben Recht's essay arrives at the moment Guardian reporting suggests AI labs may be sitting on quantum-era cryptography breaks. This is the explainer you need: what 'cryptopocalypse' means, why post-quantum migration is urgent, and what's actually at risk. Required reading given the companion stories in today's issue."
+    },
+    {
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "hn_link": "https://news.ycombinator.com/item?id=50717444",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by burntsushi · 520 points · 122 comments",
+      "blurb": "Astral — the team behind Ruff and uv — ships ty 1.0, a Rust-powered Python type checker and language server that aims to make Pyright feel slow. If you use Python in any capacity (or evaluate tooling trends for your stack), this is the most important Python DX release of the year. The LSP integration means your editor gets faster diagnostics immediately."
+    },
+    {
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "hn_link": "https://news.ycombinator.com/item?id=50698717",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by saisundar · 451 points · 540 comments",
+      "blurb": "It's December 1st and the annual coding puzzle marathon is live. With 540 HN comments this is clearly the community's favourite annual ritual. Perfect excuse to benchmark Claude Code against your own puzzle-solving instincts — or just to stay sharp over the holiday season."
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "hn_link": "https://news.ycombinator.com/item?id=50717029",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by danvdb · 362 points · 165 comments",
+      "blurb": "A practical cost breakdown of how Claude's shorter prompt cache TTL versus GPT's 30-minute window affects real-world API bills — especially for agentic, long-context workflows. If you're building with Claude Code or Anthropic's API, this directly affects your architecture and cost model. The numbers are more dramatic than you'd expect."
+    },
+    {
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "hn_link": "https://news.ycombinator.com/item?id=50719485",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by pfraze · 282 points · 121 comments",
+      "blurb": "AT Protocol — the decentralized protocol behind Bluesky — now has a private data layer in public beta called Spaces. This matters enormously for the decentralized web: encrypted, user-owned private data has been the missing piece of ATProto since day one. Privacy-conscious developers building on Bluesky should dive in now."
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "hn_link": "https://news.ycombinator.com/item?id=50717614",
+      "category": "Weird Science",
+      "applies": false,
+      "byline": "by carlesonielfa · 214 points · 58 comments",
+      "blurb": "DeepMind's CellGemma predicts how individual cells respond to genetic or chemical perturbations — a capability that could dramatically accelerate drug discovery and cancer biology. This is the kind of AI-for-science story that tends to age well: the model is open-weights and built on the Gemma architecture."
+    },
+    {
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "hn_link": "https://news.ycombinator.com/item?id=50723511",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by infosecau · 156 points · 108 comments",
+      "blurb": "A sharp security researcher calls out the growing trend of CVE marketing theatre — where vendors, researchers, and PR teams amplify low-severity bugs with dramatic branding to generate headlines. A useful corrective for anyone who has to triage security advisories and decide what actually warrants a patch-now response."
+    },
+    {
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "hn_link": "https://news.ycombinator.com/item?id=50718594",
+      "category": "Weird Science",
+      "applies": false,
+      "byline": "by ivell · 149 points · 82 comments",
+      "blurb": "Quanta profiles Michael Levin's wildly ambitious theory that cognition and collective behavior in living systems may be explained by structures in a kind of abstract 'Platonic space.' Whether you buy it or not, Levin's lab keeps producing results that force biologists to reckon with questions usually reserved for philosophers of mind."
+    },
+    {
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "hn_link": "https://news.ycombinator.com/item?id=50695740",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by dabinat · 174 points · 42 comments",
+      "blurb": "A quiet but significant S3 upgrade: you can now read parts of a multipart upload while it's still in progress. This unlocks streaming workflows — think large model checkpoints, video pipelines, or chunked ETL jobs — without waiting for the full upload to complete. Actionable today for anyone building data infrastructure on AWS."
+    },
+    {
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, software, tutorials, blog-posts",
+      "blurb": "A well-illustrated walkthrough of the different architectural patterns for orchestrating AI agents — harnesses, loops, tool use, and multi-agent coordination. Essential conceptual vocabulary if you're building anything beyond a single-shot prompt. The visual format makes this unusually easy to absorb and share with a team."
+    },
+    {
+      "title": "Self-hosted software development factory - Dmitry Kudryavtsev",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: local, ai",
+      "blurb": "A developer's first-person account of building a fully self-hosted, agentic 'vibe-coding' pipeline that generates and reviews code without any cloud AI dependency. Compelling both as a technical blueprint and as a provocation: how far can you push local models for real software development? Directly relevant to anyone evaluating self-hosted alternatives to Claude Code."
+    },
+    {
+      "title": "AI labs sitting on 'bombshell' revelations that could cause global chaos, experts warn | AI (artificial intelligence) | The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: XDN, Governance, Economy, Ethics",
+      "blurb": "The Guardian reports that Scott Aaronson and others believe frontier AI labs may have quietly cracked mathematical problems underpinning modern encryption — potentially threatening banking, diplomatic, and private communications. If even partially true, this is the most consequential security story of the decade. Pairs directly with today's 'Cryptopocalypse' essay."
+    },
+    {
+      "title": "Prospero: a bloat-free, native AI coding harness with ImGui",
+      "url": "https://github.com/skeeto/prospero",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai-assisted, c++, opensource, toolkit, programming, simplicity, minimalism, productivity, llm",
+      "blurb": "Skeeto's Prospero is a minimal, native C++ AI coding harness built around ImGui — no Electron, no bloat, just a lightweight local interface for LLM-assisted coding. For developers who find existing AI coding UIs heavy or opinionated, this is an interesting alternative architecture to study or fork."
+    },
+    {
+      "title": "GitHub - burakgon/OpenScreens: Remote desktop for Mac, iPhone and iPad. Free and open source.",
+      "url": "https://github.com/burakgon/OpenScreens",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "OpenScreens is a free, open-source remote desktop app for Mac, iPhone, and iPad that uses Apple's High Performance screen sharing protocol for Macs and VNC for other platforms. SSH tunnels and Tailscale are built in. This is the kind of polished, privacy-respecting Apple utility that fills a real gap left by expensive commercial alternatives."
+    },
+    {
+      "title": "UltraMob, lo spyware italiano senza zero-day rimasto sei mesi sull'App Store di Apple",
+      "url": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: N8N, s:dati, TW2026-49",
+      "blurb": "Government spyware disguised as a network diagnostics app sat undetected on the Apple App Store for six months, harvesting microphone, photos, and contacts — activated only by a code sent to the target. No zero-days required. A sobering reminder that the App Store's security model has real limits, especially for high-value targets."
+    },
+    {
+      "title": "gortex - ai source code nav",
+      "url": "https://github.com/zzet/gortex",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, llm, mcp, code, nav, graph",
+      "blurb": "Gortex is an AI-powered source code navigation tool that builds a graph of your codebase and exposes it via MCP (Model Context Protocol), letting LLMs reason about code structure rather than just text. This is the kind of tooling that makes Claude Code and similar assistants dramatically more useful on large repos."
+    },
+    {
+      "title": "Device — Your studio. No subscription.",
+      "url": "https://devicedaw.github.io/",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: audio, composing, open-source, software",
+      "blurb": "Device is a free, open-source DAW for Mac, Windows, and Linux — record, write, arrange, and mix complete songs with no subscription. In a world where every creative tool is moving to SaaS, a capable, perpetually-free DAW is worth bookmarking even if you only do occasional audio work."
+    },
+    {
+      "title": "An exhaustive review of design tool hover areas",
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "The tldraw team mapped the hit areas, selection handles, and rotation affordances of every major design tool — Figma, Sketch, Canva, Miro, and more — to understand where conventions align and diverge. A meticulous piece of UX research that doubles as a practical guide for anyone building their own canvas-based interface."
+    },
+    {
+      "title": "A Best-in-Class iOS App: The Book Series",
+      "url": "https://www.bestinclassiosapp.com/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Jordan Morgan's long-awaited book series on building best-in-class iOS apps has launched in beta — covering accessibility APIs, SwiftUI, UIKit, design, and Apple platform conventions across five volumes. If you're in or adjacent to the Apple ecosystem, this is the most comprehensive iOS development resource to drop in years. The 20% beta discount won't last."
+    }
+  ]
+}
