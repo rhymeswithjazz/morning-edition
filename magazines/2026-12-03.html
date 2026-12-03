@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — December 3, 2026</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for December 3, 2026.">
+<meta property="og:title" content="Morning Edition — December 3, 2026">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2026-12-03.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Thursday · December 3, 2026</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">NSA advises immediate transition to post-quantum cryptography</a></li>
+      <li><a href="#s2">What to Make of the NSA Advisory</a></li>
+      <li><a href="#s3">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</a></li>
+      <li><a href="#s4">Anthropic and OpenAI should release their secret internal models</a></li>
+      <li><a href="#s5">The end of freelance web development</a></li>
+      <li><a href="#s6">Nvidia partners with SpaceX to launch datacenters into space</a></li>
+      <li><a href="#s7">The bitter lesson ate your AI factory</a></li>
+      <li><a href="#s8">Joint statement on transition to post-quantum cryptography</a></li>
+      <li><a href="#s9">After a year of tinkering, my factory is finally running smoothly</a></li>
+      <li><a href="#s10">Subminute CI</a></li>
+      <li><a href="#s11">https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/</a></li>
+      <li><a href="#s12">With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time</a></li>
+      <li><a href="#s13">Will AI Break Cryptography This Week? - Schneier on Security</a></li>
+      <li><a href="#s14">Initial Assessment of Anthropic&#x27;s Findings on Lattice Cryptography — CIRG</a></li>
+      <li><a href="#s15">You have to be disagreeable to use AI well</a></li>
+      <li><a href="#s16">Earth Now: the live Earth as your Mac wallpaper</a></li>
+      <li><a href="#s17">Reelbird: free, open-source screen recorder for Mac</a></li>
+      <li><a href="#s18">unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.</a></li>
+      <li><a href="#s19">Development Update - Shape Tool - GIMP</a></li>
+      <li><a href="#s20">Five Setups for Getting AI to Write Like You</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story applies" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA advises immediate transition to post-quantum cryptography</a></h3>
+    <div class="byline">by intunderflow · 2270 points · 1109 comments</div>
+    <p class="blurb">The NSA is not known for urgency, so when they say &quot;immediate,&quot; pay attention. This advisory is the shot heard &#x27;round the cryptography world, arriving the same week as reports that Anthropic&#x27;s Claude may have found a flaw in ML-KEM. If your .NET or cloud infrastructure relies on RSA or ECC, the clock is now officially ticking.</p>
+    <div class="links">
+      <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50730738">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://words.filippo.io/nsa-advisory/">What to Make of the NSA Advisory</a></h3>
+    <div class="byline">by jvdheyden · 901 points · 260 comments</div>
+    <p class="blurb">Filippo Valsorda — the cryptographer who maintains Go&#x27;s crypto library — cuts through the noise with his usual clarity. This is the essential companion read to the NSA press release, translating &quot;what does this actually mean for practicing engineers&quot; with hard-won expertise. Bookmark this before diving into the HN thread.</p>
+    <div class="links">
+      <a href="https://words.filippo.io/nsa-advisory/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50734452">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</a></h3>
+    <div class="byline">by cpach · 798 points · 175 comments</div>
+    <p class="blurb">Jason Donenfeld responds to the week&#x27;s cryptography chaos directly on the WireGuard mailing list, teasing WireGuard v2 with post-quantum support and dropping hints about AI-discovered protocol insights. If you self-host VPNs or care about network security, this is the most practically grounded update of the week.</p>
+    <div class="links">
+      <a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50736464">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.dwarkesh.com/p/no-internal-external-gap">Anthropic and OpenAI should release their secret internal models</a></h3>
+    <div class="byline">by jekude · 733 points · 474 comments</div>
+    <p class="blurb">Dwarkesh Patel makes the provocative case that the gap between frontier labs&#x27; internal &quot;research&quot; models and what&#x27;s publicly available represents a fundamental accountability problem. It&#x27;s an uncomfortable argument that cuts to the heart of AI governance — especially given this week&#x27;s ML-KEM bombshell apparently found by interrogating Claude.</p>
+    <div class="links">
+      <a href="https://www.dwarkesh.com/p/no-internal-external-gap">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50735572">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://marcarea.com/weblog/2026/11/04/ai-and-me">The end of freelance web development</a></h3>
+    <div class="byline">by vishnugupta · 508 points · 430 comments</div>
+    <p class="blurb">A veteran freelancer writes a frank, unsentimental autopsy of his web development business — not rage-quitting, just accepting reality with open eyes. Pairs painfully well with Steve Yegge&#x27;s AI factory post and the WIRED &quot;End of Programmers&quot; piece making the rounds this week. If you build with AI tools daily, this is your mirror.</p>
+    <div class="links">
+      <a href="https://marcarea.com/weblog/2026/11/04/ai-and-me">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50732864">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">Weird Science</span>
+    </div>
+    <h3><a href="https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880">Nvidia partners with SpaceX to launch datacenters into space</a></h3>
+    <div class="byline">by jonbaer · 461 points · 1272 comments</div>
+    <p class="blurb">Orbital data centers are no longer science fiction — Nvidia and SpaceX are making them real, ostensibly for latency advantages and jurisdiction-agnostic compute. The 1272-comment thread is a goldmine of skepticism and wonder in equal measure. The economics here are genuinely strange and worth understanding.</p>
+    <div class="links">
+      <a href="https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50730556">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/">The bitter lesson ate your AI factory</a></h3>
+    <div class="byline">by adtovkat · 378 points · 284 comments</div>
+    <p class="blurb">Rich Sutton&#x27;s &quot;bitter lesson&quot; (scale beats clever engineering every time) is now eating the elaborate multi-agent AI pipeline architectures that sprung up in 2024-2025. This post argues that most bespoke &quot;AI factories&quot; are just delaying the inevitable. Essential reading if you&#x27;re architecting AI workflows with Claude Code or similar tools.</p>
+    <div class="links">
+      <a href="https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50727922">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">Joint statement on transition to post-quantum cryptography</a></h3>
+    <div class="byline">by thomasm6m6 · 338 points · 270 comments</div>
+    <p class="blurb">OpenAI, Anthropic, Google, and other major AI labs have issued a rare joint statement backing the NSA&#x27;s post-quantum transition push. The fact that AI labs — not just crypto vendors — are co-signing this tells you something about the AI-cryptography collision happening in real time this week.</p>
+    <div class="links">
+      <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50740554">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://twitter.com/Steve_Yegge/status/2127977854944288923">After a year of tinkering, my factory is finally running smoothly</a></h3>
+    <div class="byline">by flimp · 215 points · 284 comments</div>
+    <p class="blurb">Steve Yegge shares his evolved AI coding workflow after a year of iteration — from an ex-Google engineer who doesn&#x27;t mince words about what actually works. The thread discussion on HN is nearly as valuable as the original post, with experienced developers comparing notes on sustainable AI-augmented development practices.</p>
+    <div class="links">
+      <a href="https://twitter.com/Steve_Yegge/status/2127977854944288923">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50736864">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://engineering.moab.com/posts/subminute-ci/">Subminute CI</a></h3>
+    <div class="byline">by tamentis · 155 points · 63 comments</div>
+    <p class="blurb">An engineering team shares how they got CI feedback loops under 60 seconds — a seemingly mundane goal that transforms the entire development experience. With AI-assisted coding dramatically increasing commit velocity, slow CI is now the bottleneck that matters most. Practical techniques applicable to any stack including .NET.</p>
+    <div class="links">
+      <a href="https://engineering.moab.com/posts/subminute-ci/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50732761">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story applies" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/">https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">MacStories takes a deep look at the native Mac applications built around Claude — the same AI coding assistant our reader uses daily. Federico Viticci&#x27;s crew brings their trademark thoroughness to evaluating how well Claude&#x27;s Mac presence fits into the Apple ecosystem. Direct overlap with the reader&#x27;s core toolchain.</p>
+    <div class="links">
+      <a href="https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/">With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">404 Media&#x27;s investigation into Apple Watch&#x27;s always-on transcription is the privacy story of the week — a barista discovered mid-conversation that he&#x27;d been silently transcribed without consent. For anyone who cares about the Apple ecosystem AND privacy, this tension is now impossible to ignore. Siri Recap is a genuinely complicated feature.</p>
+    <div class="links">
+      <a href="https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html">Will AI Break Cryptography This Week? - Schneier on Security</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Bruce Schneier&#x27;s pre-announcement take on the Anthropic/ML-KEM rumors is the perfect framing device for this week&#x27;s cryptography earthquake. He correctly identifies the meta-story: AI systems discovering cryptographic vulnerabilities changes the threat model for everything. Essential context before reading the NSA advisory.</p>
+    <div class="links">
+      <a href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://cirg.org/statements/1/">Initial Assessment of Anthropic&#x27;s Findings on Lattice Cryptography — CIRG</a></h3>
+    <div class="byline">Pinboard Popular · tagged: security, datadecisions, ethics, datagovernance</div>
+    <p class="blurb">The Cryptography Incident Review Group — an apparently newly formed body — releases its initial technical assessment of Anthropic&#x27;s ML-KEM findings. This is the most technically grounded response yet to the week&#x27;s biggest security story. If you&#x27;re deciding whether to panic or wait, read this first.</p>
+    <div class="links">
+      <a href="https://cirg.org/statements/1/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/">You have to be disagreeable to use AI well</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Sean Goedecke argues that the biggest failure mode in AI-assisted work is sycophantic acceptance of AI output — using the palantír as a metaphor for requiring strength of will to wield the tool, not be wielded by it. Directly actionable advice for Claude Code users who have noticed the model&#x27;s eagerness to agree. Punchy and practically useful.</p>
+    <div class="links">
+      <a href="https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://hensobo.github.io/earth-now/">Earth Now: the live Earth as your Mac wallpaper</a></h3>
+    <div class="byline">Pinboard Popular · tagged: Mac, desktop, live, earth</div>
+    <p class="blurb">Free, open-source Mac app that sets your desktop wallpaper to a real-time satellite composite of Earth — daylight where the sun shines, city lights at night, live cloud cover. Exactly the kind of delightful, well-crafted Mac utility that Pinboard surfaces and HN misses. Install it in 30 seconds.</p>
+    <div class="links">
+      <a href="https://hensobo.github.io/earth-now/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://reelbird.app/">Reelbird: free, open-source screen recorder for Mac</a></h3>
+    <div class="byline">Pinboard Popular · tagged: freeware</div>
+    <p class="blurb">A new free and open-source screen recorder for macOS that&#x27;s gunning for the space occupied by Cleanshot and Loom. For developers who need to record quick demos, bug reports, or walkthroughs without a subscription, this is worth a look today. Open-source means you can audit what it&#x27;s doing with your screen.</p>
+    <div class="links">
+      <a href="https://reelbird.app/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://github.com/pithings/unkernel">unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.</a></h3>
+    <div class="byline">Pinboard Popular · tagged: typescript, wasm, linux, shell, programming, onlinetools, free, interesting</div>
+    <p class="blurb">A genuine Linux kernel compiled to WebAssembly that boots to an interactive shell in under a second in the browser — no server required. This is the kind of infrastructure magic that changes what&#x27;s possible for browser-based dev tools, online tutorials, and sandboxed code environments. Mind-bending proof of concept.</p>
+    <div class="links">
+      <a href="https://github.com/pithings/unkernel">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">Creative Software</span>
+    </div>
+    <h3><a href="https://www.gimp.org/news/2026/11/29/dev-update-shape-tool/">Development Update - Shape Tool - GIMP</a></h3>
+    <div class="byline">Pinboard Popular · tagged: gimp, shapetool, finally</div>
+    <p class="blurb">GIMP has finally — after decades — shipped a native shape tool, and the developers wrote one of the funniest release notes in open source history acknowledging the absurdity of the wait. The feature itself is legitimately useful; the self-aware developer commentary makes this a must-read for anyone who&#x27;s ever filed a &quot;please add shapes&quot; bug.</p>
+    <div class="links">
+      <a href="https://www.gimp.org/news/2026/11/29/dev-update-shape-tool/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://every.to/p/five-setups-for-getting-ai-to-write-like-you">Five Setups for Getting AI to Write Like You</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai, writing, guide, every</div>
+    <p class="blurb">Every.to walks through five concrete prompt and workflow setups for training AI to match your personal voice — a genuinely underexplored problem as LLMs default to bland corporate prose. Directly applicable whether you&#x27;re writing documentation, blog posts, or Obsidian notes with AI assistance. Actionable today.</p>
+    <div class="links">
+      <a href="https://every.to/p/five-setups-for-getting-ai-to-write-like-you">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>

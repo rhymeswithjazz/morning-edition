@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-03",
+  "stories": [
+    {
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "hn_link": "https://news.ycombinator.com/item?id=50730738",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by intunderflow · 2270 points · 1109 comments",
+      "blurb": "The NSA is not known for urgency, so when they say \"immediate,\" pay attention. This advisory is the shot heard 'round the cryptography world, arriving the same week as reports that Anthropic's Claude may have found a flaw in ML-KEM. If your .NET or cloud infrastructure relies on RSA or ECC, the clock is now officially ticking."
+    },
+    {
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "hn_link": "https://news.ycombinator.com/item?id=50734452",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by jvdheyden · 901 points · 260 comments",
+      "blurb": "Filippo Valsorda — the cryptographer who maintains Go's crypto library — cuts through the noise with his usual clarity. This is the essential companion read to the NSA press release, translating \"what does this actually mean for practicing engineers\" with hard-won expertise. Bookmark this before diving into the HN thread."
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "hn_link": "https://news.ycombinator.com/item?id=50736464",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by cpach · 798 points · 175 comments",
+      "blurb": "Jason Donenfeld responds to the week's cryptography chaos directly on the WireGuard mailing list, teasing WireGuard v2 with post-quantum support and dropping hints about AI-discovered protocol insights. If you self-host VPNs or care about network security, this is the most practically grounded update of the week."
+    },
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "hn_link": "https://news.ycombinator.com/item?id=50735572",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by jekude · 733 points · 474 comments",
+      "blurb": "Dwarkesh Patel makes the provocative case that the gap between frontier labs' internal \"research\" models and what's publicly available represents a fundamental accountability problem. It's an uncomfortable argument that cuts to the heart of AI governance — especially given this week's ML-KEM bombshell apparently found by interrogating Claude."
+    },
+    {
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "hn_link": "https://news.ycombinator.com/item?id=50732864",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by vishnugupta · 508 points · 430 comments",
+      "blurb": "A veteran freelancer writes a frank, unsentimental autopsy of his web development business — not rage-quitting, just accepting reality with open eyes. Pairs painfully well with Steve Yegge's AI factory post and the WIRED \"End of Programmers\" piece making the rounds this week. If you build with AI tools daily, this is your mirror."
+    },
+    {
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "hn_link": "https://news.ycombinator.com/item?id=50730556",
+      "category": "Weird Science",
+      "applies": false,
+      "byline": "by jonbaer · 461 points · 1272 comments",
+      "blurb": "Orbital data centers are no longer science fiction — Nvidia and SpaceX are making them real, ostensibly for latency advantages and jurisdiction-agnostic compute. The 1272-comment thread is a goldmine of skepticism and wonder in equal measure. The economics here are genuinely strange and worth understanding."
+    },
+    {
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "hn_link": "https://news.ycombinator.com/item?id=50727922",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by adtovkat · 378 points · 284 comments",
+      "blurb": "Rich Sutton's \"bitter lesson\" (scale beats clever engineering every time) is now eating the elaborate multi-agent AI pipeline architectures that sprung up in 2024-2025. This post argues that most bespoke \"AI factories\" are just delaying the inevitable. Essential reading if you're architecting AI workflows with Claude Code or similar tools."
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "hn_link": "https://news.ycombinator.com/item?id=50740554",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by thomasm6m6 · 338 points · 270 comments",
+      "blurb": "OpenAI, Anthropic, Google, and other major AI labs have issued a rare joint statement backing the NSA's post-quantum transition push. The fact that AI labs — not just crypto vendors — are co-signing this tells you something about the AI-cryptography collision happening in real time this week."
+    },
+    {
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "hn_link": "https://news.ycombinator.com/item?id=50736864",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by flimp · 215 points · 284 comments",
+      "blurb": "Steve Yegge shares his evolved AI coding workflow after a year of iteration — from an ex-Google engineer who doesn't mince words about what actually works. The thread discussion on HN is nearly as valuable as the original post, with experienced developers comparing notes on sustainable AI-augmented development practices."
+    },
+    {
+      "title": "Subminute CI",
+      "url": "https://engineering.moab.com/posts/subminute-ci/",
+      "hn_link": "https://news.ycombinator.com/item?id=50732761",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by tamentis · 155 points · 63 comments",
+      "blurb": "An engineering team shares how they got CI feedback loops under 60 seconds — a seemingly mundane goal that transforms the entire development experience. With AI-assisted coding dramatically increasing commit velocity, slow CI is now the bottleneck that matters most. Practical techniques applicable to any stack including .NET."
+    },
+    {
+      "title": "https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/",
+      "url": "https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "MacStories takes a deep look at the native Mac applications built around Claude — the same AI coding assistant our reader uses daily. Federico Viticci's crew brings their trademark thoroughness to evaluating how well Claude's Mac presence fits into the Apple ecosystem. Direct overlap with the reader's core toolchain."
+    },
+    {
+      "title": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
+      "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "404 Media's investigation into Apple Watch's always-on transcription is the privacy story of the week — a barista discovered mid-conversation that he'd been silently transcribed without consent. For anyone who cares about the Apple ecosystem AND privacy, this tension is now impossible to ignore. Siri Recap is a genuinely complicated feature."
+    },
+    {
+      "title": "Will AI Break Cryptography This Week? - Schneier on Security",
+      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Bruce Schneier's pre-announcement take on the Anthropic/ML-KEM rumors is the perfect framing device for this week's cryptography earthquake. He correctly identifies the meta-story: AI systems discovering cryptographic vulnerabilities changes the threat model for everything. Essential context before reading the NSA advisory."
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography — CIRG",
+      "url": "https://cirg.org/statements/1/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: security, datadecisions, ethics, datagovernance",
+      "blurb": "The Cryptography Incident Review Group — an apparently newly formed body — releases its initial technical assessment of Anthropic's ML-KEM findings. This is the most technically grounded response yet to the week's biggest security story. If you're deciding whether to panic or wait, read this first."
+    },
+    {
+      "title": "You have to be disagreeable to use AI well",
+      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Sean Goedecke argues that the biggest failure mode in AI-assisted work is sycophantic acceptance of AI output — using the palantír as a metaphor for requiring strength of will to wield the tool, not be wielded by it. Directly actionable advice for Claude Code users who have noticed the model's eagerness to agree. Punchy and practically useful."
+    },
+    {
+      "title": "Earth Now: the live Earth as your Mac wallpaper",
+      "url": "https://hensobo.github.io/earth-now/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: Mac, desktop, live, earth",
+      "blurb": "Free, open-source Mac app that sets your desktop wallpaper to a real-time satellite composite of Earth — daylight where the sun shines, city lights at night, live cloud cover. Exactly the kind of delightful, well-crafted Mac utility that Pinboard surfaces and HN misses. Install it in 30 seconds."
+    },
+    {
+      "title": "Reelbird: free, open-source screen recorder for Mac",
+      "url": "https://reelbird.app/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: freeware",
+      "blurb": "A new free and open-source screen recorder for macOS that's gunning for the space occupied by Cleanshot and Loom. For developers who need to record quick demos, bug reports, or walkthroughs without a subscription, this is worth a look today. Open-source means you can audit what it's doing with your screen."
+    },
+    {
+      "title": "unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "url": "https://github.com/pithings/unkernel",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: typescript, wasm, linux, shell, programming, onlinetools, free, interesting",
+      "blurb": "A genuine Linux kernel compiled to WebAssembly that boots to an interactive shell in under a second in the browser — no server required. This is the kind of infrastructure magic that changes what's possible for browser-based dev tools, online tutorials, and sandboxed code environments. Mind-bending proof of concept."
+    },
+    {
+      "title": "Development Update - Shape Tool - GIMP",
+      "url": "https://www.gimp.org/news/2026/11/29/dev-update-shape-tool/",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: gimp, shapetool, finally",
+      "blurb": "GIMP has finally — after decades — shipped a native shape tool, and the developers wrote one of the funniest release notes in open source history acknowledging the absurdity of the wait. The feature itself is legitimately useful; the self-aware developer commentary makes this a must-read for anyone who's ever filed a \"please add shapes\" bug."
+    },
+    {
+      "title": "Five Setups for Getting AI to Write Like You",
+      "url": "https://every.to/p/five-setups-for-getting-ai-to-write-like-you",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, writing, guide, every",
+      "blurb": "Every.to walks through five concrete prompt and workflow setups for training AI to match your personal voice — a genuinely underexplored problem as LLMs default to bland corporate prose. Directly applicable whether you're writing documentation, blog posts, or Obsidian notes with AI assistance. Actionable today."
+    }
+  ]
+}
