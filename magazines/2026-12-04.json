@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-04",
+  "stories": [
+    {
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "hn_link": "https://news.ycombinator.com/item?id=50749139",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by kylebarron · 1003 points · 350 comments",
+      "blurb": "Rex, the \"magical, modern terminal\" from Superlogical, is now open to everyone after a waitlist period. With 1003 points and 350 comments it's the day's most discussed launch. macOS devs who've been eyeing a terminal refresh will want to check this one out immediately."
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "hn_link": "https://news.ycombinator.com/item?id=50744609",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by jupenur · 895 points · 446 comments",
+      "blurb": "Cloudflare's Project Quantum Leap lays out a concrete timeline to migrate all services to post-quantum cryptography by end of 2027. With the NSA, tech giants, and now Cloudflare all pushing PQC urgently, this is the clearest engineering roadmap yet for what the transition actually looks like in practice."
+    },
+    {
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "hn_link": "https://news.ycombinator.com/item?id=50755448",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by Philpax · 889 points · 217 comments",
+      "blurb": "Alibaba drops Qwen4-35B-A3B, a 35B sparse MoE model that activates only 3B parameters per forward pass — meaning it runs surprisingly fast on consumer hardware. For devs integrating open-weight models into coding workflows, this is a serious new option worth benchmarking."
+    },
+    {
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "hn_link": "https://news.ycombinator.com/item?id=50748168",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by ModelForge · 763 points · 596 comments",
+      "blurb": "Sebastian Raschka's rigorous benchmarking post answers the question every AI toolchain builder needs to know: how close are open-weight models to frontier closed-source ones? With 596 comments it sparked one of today's hottest debates. Essential reading before you decide whether to self-host or stay on API."
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "hn_link": "https://news.ycombinator.com/item?id=50750276",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by tatersolid · 486 points · 94 comments",
+      "blurb": "Tailscale ships ML-KEM post-quantum key exchange in v1.106, making it one of the first VPN tools to actually flip this switch in production. If you use Tailscale for your dev infrastructure — and many readers do — update now and you get quantum-resistant tunnels for free."
+    },
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "hn_link": "https://news.ycombinator.com/item?id=50756729",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by arwt · 427 points · 230 comments",
+      "blurb": "Google details Chrome's evolving approach to certificate trust and HTTPS safety, including tighter controls on CA behavior and certificate lifetimes. The 230-comment thread gets into the weeds on PKI policy, CT logs, and what this means for self-signed dev certs."
+    },
+    {
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "hn_link": "https://news.ycombinator.com/item?id=50759957",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by DeepLogin · 289 points · 93 comments",
+      "blurb": "Melurna Research reveals that major US banks are leaking SSNs and sensitive form data to ad trackers via real-time event listeners — even if you never hit submit. A sobering reminder that browser-side data collection is far more aggressive than most users realize, with regulatory implications that could reshape online forms."
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "hn_link": "https://news.ycombinator.com/item?id=50747624",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by cmrdporcupine · 549 points · 189 comments",
+      "blurb": "MiniMax releases M4, a large open-weight MoE model with native multimodal support across text, images, and video. The open-weight release is notable in a week dominated by PQC news — this is one of the most capable publicly available multimodal models yet."
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "hn_link": "https://news.ycombinator.com/item?id=50757517",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by theanonymousone · 318 points · 266 comments",
+      "blurb": "Noema Magazine coins the term \"intellectual debt\" for code and decisions we accept from AI without truly understanding — a ratchet that may be impossible to unwind. For anyone shipping with Claude Code or Copilot daily, this is the uncomfortable mirror you need to look into."
+    },
+    {
+      "title": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "hn_link": "https://news.ycombinator.com/item?id=50750293",
+      "category": "Creative Software",
+      "applies": true,
+      "byline": "by leumon · 176 points · 72 comments",
+      "blurb": "Black Forest Labs ships Flux 3.1, the next iteration of their highly regarded open image generation model. Quality improvements across photorealism and prompt adherence make this a go-to upgrade for anyone building creative pipelines or just generating assets for projects."
+    },
+    {
+      "title": "Rex. The magical, modern terminal.",
+      "url": "https://www.superlogical.com/rex",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: terminal, macos, tools",
+      "blurb": "The Pinboard crowd is separately bookmarking Rex's marketing/feature page — distinct from the HN launch post. This is the best place to see what Rex actually does: GPU-accelerated rendering, a built-in AI assistant, and a macOS-native design that makes iTerm2 look dated. Worth a bookmark alongside the launch post."
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography Anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, government, claude, amazon, google, apple, cloudflare, microsoft, oracle, encryption, cryptography",
+      "blurb": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle co-sign a joint statement calling for urgent migration to post-quantum cryptography. When the entire tech industry including Apple signs the same memo in a single week, something seismic is happening in cryptography policy — read this alongside the Cloudflare and Tailscale stories."
+    },
+    {
+      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography - Schneier on Security",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Bruce Schneier's indispensable commentary on the NSA's new directive urging organizations to accelerate PQC adoption. Schneier cuts through the government speak to explain what the actual threat model is, and why the urgency is real rather than performative."
+    },
+    {
+      "title": "AddyOsmani.com - Cognitive Surrender",
+      "url": "https://addyosmani.com/blog/cognitive-surrender/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: software, ai, coding",
+      "blurb": "Addy Osmani (Google Chrome) writes about \"cognitive surrender\" — the tendency of developers to accept AI-generated code without engaging their own reasoning. A thoughtful, nuanced piece that complements the Intellectual Debt story; Osmani offers concrete practices to stay sharp while using AI coding tools."
+    },
+    {
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: llm, privacy",
+      "blurb": "Character.AI's bankruptcy estate is reportedly set to sell its entire user dataset — intimate conversations, personas, and behavioral data — to an anonymous buyer for just $10M. A stark cautionary tale about what happens to your data when an AI startup fails; the \"anonymous bidder\" angle makes this especially alarming."
+    },
+    {
+      "title": "Sayd — Dictation for Mac",
+      "url": "https://sayd.ai/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: 语音输入法",
+      "blurb": "Sayd is a slick macOS dictation app: hold fn to speak, release to get polished, corrected text inserted at your cursor — system-wide. It's the kind of frictionless Mac-native utility that fills a gap Apple's own dictation leaves wide open, and could save significant time for heavy keyboard users."
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: genai",
+      "blurb": "Hatchery's post applies Sutton's Bitter Lesson to the problem of agent memory: hand-crafted memory architectures keep losing to brute-force context scaling. If you're building agentic workflows with Claude Code or similar, this reframes how you should architect memory from the start."
+    },
+    {
+      "title": "JetBrains at 26: Our Priorities",
+      "url": "https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, ide, intellijidea, java, jetbrains, ping",
+      "blurb": "JetBrains' annual priorities post lays out the company's roadmap: heavy investment in AI-assisted development, deeper language-server integration, and a renewed focus on performance. For .NET and TypeScript devs using Rider or WebStorm, this is a useful signal about what's coming in the toolchain."
+    },
+    {
+      "title": "How Malicious npm and PyPI Packages Steal Your Secrets",
+      "url": "https://jsdev.space/malicious-npm-pypi-packages/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: npm, pypi, JavaScript, python, security",
+      "blurb": "A well-documented technical breakdown of the techniques malicious packages use to exfiltrate secrets — environment variables, SSH keys, shell history — often within seconds of install. Practical and immediately actionable: every developer running npm install or pip install should read this."
+    },
+    {
+      "title": "Laws of Software Engineering",
+      "url": "https://lawsofsoftwareengineering.com/",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: softwareengineering, management, architecture, decisionmaking, heuristics, systems-thinking",
+      "blurb": "A well-curated catalog of software engineering laws — Brooks, Conway, Hyrum, Goodhart, Gall, YAGNI, DRY, KISS — with context on when each one clarifies versus distorts. The description even notes that the HN thread's main takeaway is to treat these as heuristics, not commandments, which is itself the most useful lesson."
+    }
+  ]
+}
