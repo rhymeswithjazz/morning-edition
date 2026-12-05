@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — December 5, 2026</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for December 5, 2026.">
+<meta property="og:title" content="Morning Edition — December 5, 2026">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2026-12-05.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Saturday · December 5, 2026</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">Did AI rediscover a cryptographic attack NSA had known since 2015?</a></li>
+      <li><a href="#s2">My OpenAI Dot made a discovery without me asking</a></li>
+      <li><a href="#s3">Google Play Integrity locks out alternative operating systems</a></li>
+      <li><a href="#s4">OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</a></li>
+      <li><a href="#s5">OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;</a></li>
+      <li><a href="#s6">FreeHand</a></li>
+      <li><a href="#s7">Make Me a Million-Bench: a benchmark where AIs build companies in the real world</a></li>
+      <li><a href="#s8">What broke when I enabled PQC for Git and SSH</a></li>
+      <li><a href="#s9">Why not rewrite ESLint in Rust?</a></li>
+      <li><a href="#s10">OpenAI mcpfs: MCP Filesystem Tools</a></li>
+      <li><a href="#s11">Brett&#x27;s Favorites 2026 - BrettTerpstra.com</a></li>
+      <li><a href="#s12">&#x27;Do ⁠not ignore this&#x27;: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption | Technology | The Guardian</a></li>
+      <li><a href="#s13">5 Months Building With AI — Both the Doomers &amp; Hype Crowd Are Wrong — DrawSolve</a></li>
+      <li><a href="#s14">How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519 — Seth Larson</a></li>
+      <li><a href="#s15">Got PQC?</a></li>
+      <li><a href="#s16">AI Has So Many Problems. Local AI Might Solve Them All | WIRED</a></li>
+      <li><a href="#s17">How I Stopped Dreading 9000-Line PRs and Remain the Engineer</a></li>
+      <li><a href="#s18">The slop machine is a great editor</a></li>
+      <li><a href="#s19">Button Sounds — tactile SFX for your UI</a></li>
+      <li><a href="#s20">US banks are sharing Social Security numbers with advertising giants Reddit, X | Hacker News</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story applies" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://an.dywa.ng/ecc.html">Did AI rediscover a cryptographic attack NSA had known since 2015?</a></h3>
+    <div class="byline">by cbeuw · 965 points · 648 comments</div>
+    <p class="blurb">The story of the week: an AI apparently rediscovered a subtle attack on elliptic curve cryptography that the NSA may have quietly known about for a decade. This is the thread that set off a week of post-quantum panic across the industry. Essential reading for anyone who cares about the foundations of modern encryption.</p>
+    <div class="links">
+      <a href="https://an.dywa.ng/ecc.html">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50762585">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://echo.ls/dots-cwc/">My OpenAI Dot made a discovery without me asking</a></h3>
+    <div class="byline">by maplet · 752 points · 381 comments</div>
+    <p class="blurb">A firsthand account of OpenAI&#x27;s ambient &#x27;Dot&#x27; device surfacing a novel connection the user hadn&#x27;t thought to look for — unprompted. It&#x27;s a fascinating early data point on what proactive AI agents actually do in the wild, and what it means when your tools start having their own ideas.</p>
+    <div class="links">
+      <a href="https://echo.ls/dots-cwc/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50768834">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems">Google Play Integrity locks out alternative operating systems</a></h3>
+    <div class="byline">by DeepLogin · 562 points · 255 comments</div>
+    <p class="blurb">Google&#x27;s Play Integrity API is effectively killing GrapheneOS, CalyxOS, and other privacy-focused Android alternatives by blocking app access on non-certified ROMs. A well-documented case of platform gatekeeping that has real consequences for users who opt out of the surveillance stack.</p>
+    <div class="links">
+      <a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50770970">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">Weird Science</span>
+    </div>
+    <h3><a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf">OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</a></h3>
+    <div class="byline">by xhevahir · 240 points · 149 comments</div>
+    <p class="blurb">OpenAI researchers claim to have disproved the smooth 4D Poincaré conjecture — one of the most famous open problems in topology — using AI-assisted mathematics. If it holds up to scrutiny, this is a landmark moment for both math and AI-driven scientific discovery.</p>
+    <div class="links">
+      <a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50769342">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8">OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;</a></h3>
+    <div class="byline">by throw0101d · 228 points · 108 comments</div>
+    <p class="blurb">OpenSSH is changing its default key generation from ED25519 to ECDSA NISTP384, a direct response to the cryptographic alarm bells of this week. If you manage servers or SSH configs, this change will affect your defaults sooner than you think.</p>
+    <div class="links">
+      <a href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50772977">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://microsoft.github.io/FreeHand/">FreeHand</a></h3>
+    <div class="byline">by jhack · 226 points · 104 comments</div>
+    <p class="blurb">Microsoft Research&#x27;s FreeHand is a system that lets you sketch UI layouts and interactions by hand, then uses AI to convert them into working code. It&#x27;s the kind of creative-coding + AI-assist crossover that&#x27;s genuinely useful for rapid prototyping — especially for Angular/TypeScript front-end work.</p>
+    <div class="links">
+      <a href="https://microsoft.github.io/FreeHand/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50770612">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">AI Tools</span>
+    </div>
+    <h3><a href="https://andonlabs.com/evals/mmm-bench">Make Me a Million-Bench: a benchmark where AIs build companies in the real world</a></h3>
+    <div class="byline">by lukaspetersson · 221 points · 154 comments</div>
+    <p class="blurb">A new benchmark that tests AI agents not on coding puzzles but on actually building real businesses — registering companies, acquiring customers, generating revenue. It&#x27;s a provocative way to measure agentic capability that sidesteps academic benchmarks entirely.</p>
+    <div class="links">
+      <a href="https://andonlabs.com/evals/mmm-bench">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50769052">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f">What broke when I enabled PQC for Git and SSH</a></h3>
+    <div class="byline">by tukHelix · 179 points · 71 comments</div>
+    <p class="blurb">A practical war story from someone who actually tried to enable post-quantum cryptography for their Git and SSH workflow right now. Spoiler: things break in interesting ways. Required reading before you rush to follow the NSA&#x27;s migration advice.</p>
+    <div class="links">
+      <a href="https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50770294">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/eslint/eslint/discussions/21626">Why not rewrite ESLint in Rust?</a></h3>
+    <div class="byline">by ksec · 114 points · 105 comments</div>
+    <p class="blurb">The ESLint team lays out exactly why they&#x27;re not rewriting in Rust despite the oxlint hype — plugin ecosystem, JavaScript extensibility, and community compatibility all trump raw speed. A refreshingly honest engineering trade-off discussion that cuts through the Rust-rewrite zeitgeist.</p>
+    <div class="links">
+      <a href="https://github.com/eslint/eslint/discussions/21626">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50773224">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/openai/mcpfs">OpenAI mcpfs: MCP Filesystem Tools</a></h3>
+    <div class="byline">by tosh · 46 points · 25 comments</div>
+    <p class="blurb">OpenAI&#x27;s official MCP (Model Context Protocol) filesystem tools let AI agents read, write, and navigate local files in a structured, permission-scoped way. If you&#x27;re building Claude Code-style workflows or any local agent tooling, this is a building block worth examining.</p>
+    <div class="links">
+      <a href="https://github.com/openai/mcpfs">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50773105">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story applies" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://brettterpstra.com/2026/12/01/bretts-favorites-2026/">Brett&#x27;s Favorites 2026 - BrettTerpstra.com</a></h3>
+    <div class="byline">Pinboard Popular · tagged: macapps, software, automation, productivity</div>
+    <p class="blurb">Brett Terpstra&#x27;s annual macOS and iOS app roundup is the best single-source guide to the Apple power-user ecosystem. Expect hidden gems in automation, text tools, and developer utilities that never surface on mainstream tech sites — mandatory reading for anyone deep in the Apple stack.</p>
+    <div class="links">
+      <a href="https://brettterpstra.com/2026/12/01/bretts-favorites-2026/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption">&#x27;Do ⁠not ignore this&#x27;: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption | Technology | The Guardian</a></h3>
+    <div class="byline">Pinboard Popular · tagged: technology, encryption, cryptography, artificialIntelligence, OpenAI, Anthropic, Cloudflare, NSA, computing, security, threats, risk</div>
+    <p class="blurb">The joint statement that kicked off this week&#x27;s crypto panic: OpenAI, Anthropic, Microsoft, Google, and Apple all co-signed an urgent call to migrate to post-quantum cryptography. The fact that competing AI labs are issuing joint statements about encryption threats tells you how seriously this is being taken.</p>
+    <div class="links">
+      <a href="https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://drawsolve.com/blog/building-with-ai">5 Months Building With AI — Both the Doomers &amp; Hype Crowd Are Wrong — DrawSolve</a></h3>
+    <div class="byline">Pinboard Popular · tagged: deep-learning, moat, usp, hn</div>
+    <p class="blurb">A solo dev left big tech to build a product with AI tools and spent five months finding out what actually works versus the hype. The takeaways are nuanced — neither the doomer nor the accelerationist crowd gets it right — and the practical lessons on where AI genuinely helps are worth the read.</p>
+    <div class="links">
+      <a href="https://drawsolve.com/blog/building-with-ai">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519 — Seth Larson</a></h3>
+    <div class="byline">Pinboard Popular · tagged: security, crypto</div>
+    <p class="blurb">Given this week&#x27;s cryptographic upheaval, this is the actionable guide you actually need: how to audit your existing SSH and PGP keys and migrate away from potentially weak curves. Step-by-step, no-nonsense, written by the CPython Security Developer-in-Residence.</p>
+    <div class="links">
+      <a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.gotpqc.com/">Got PQC?</a></h3>
+    <div class="byline">Pinboard Popular · tagged: cryptography, crypto, post, quantum, tool</div>
+    <p class="blurb">Drop in a hostname and instantly check whether its TLS endpoint negotiates a post-quantum key exchange. With the NSA migration warnings dominating this week, this one-click tool is exactly what you need to audit your own infrastructure or clients&#x27; sites.</p>
+    <div class="links">
+      <a href="https://www.gotpqc.com/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/">AI Has So Many Problems. Local AI Might Solve Them All | WIRED</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai, ollama, open-source, open-weight</div>
+    <p class="blurb">WIRED surveys the growing local AI movement — running models via Ollama and similar tools on your own hardware — as a privacy-preserving alternative to cloud LLMs. For developers who care about data sovereignty, this is both a timely overview and a practical starting point.</p>
+    <div class="links">
+      <a href="https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer">How I Stopped Dreading 9000-Line PRs and Remain the Engineer</a></h3>
+    <div class="byline">Pinboard Popular · tagged: programming, ai, codereview, article</div>
+    <p class="blurb">A senior engineer at Doximity explains their workflow for reviewing massive AI-generated pull requests without losing the plot or ceding judgment to the machine. With Claude Code and vibe-coding producing ever-larger diffs, the meta-skills described here are increasingly essential.</p>
+    <div class="links">
+      <a href="https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://felixrieseberg.com/the-slop-machine-is-a-great-editor/">The slop machine is a great editor</a></h3>
+    <div class="byline">Pinboard Popular · tagged: writing, editing, ai</div>
+    <p class="blurb">A sharp system prompt that turns an LLM into a Socratic writing coach rather than a prose generator — it reflects your own thoughts back at you and challenges weak reasoning instead of filling in words. This is the kind of AI workflow that actually makes your thinking better rather than replacing it.</p>
+    <div class="links">
+      <a href="https://felixrieseberg.com/the-slop-machine-is-a-great-editor/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">Creative Software</span>
+    </div>
+    <h3><a href="https://buttons.joshwcomeau.com/">Button Sounds — tactile SFX for your UI</a></h3>
+    <div class="byline">Pinboard Popular · tagged: library, button, sounds</div>
+    <p class="blurb">Josh Comeau releases a free npm-distributed collection of 50+ professionally recorded click and toggle sounds for web UIs. If you&#x27;ve ever wanted that satisfying mechanical-keyboard feel in a browser app, this is drop-in and immediately usable.</p>
+    <div class="links">
+      <a href="https://buttons.joshwcomeau.com/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=50759957">US banks are sharing Social Security numbers with advertising giants Reddit, X | Hacker News</a></h3>
+    <div class="byline">Pinboard Popular · tagged: privacy</div>
+    <p class="blurb">A bombshell investigation finding that major US financial institutions are leaking Social Security numbers to ad platforms through tracking pixels and form-field data. The HN discussion unpacks the technical mechanism — hidden form fields in web apps — that makes this possible and hard to prevent.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=50759957">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-05",
+  "stories": [
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "hn_link": "https://news.ycombinator.com/item?id=50762585",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by cbeuw · 965 points · 648 comments",
+      "blurb": "The story of the week: an AI apparently rediscovered a subtle attack on elliptic curve cryptography that the NSA may have quietly known about for a decade. This is the thread that set off a week of post-quantum panic across the industry. Essential reading for anyone who cares about the foundations of modern encryption."
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "hn_link": "https://news.ycombinator.com/item?id=50768834",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by maplet · 752 points · 381 comments",
+      "blurb": "A firsthand account of OpenAI's ambient 'Dot' device surfacing a novel connection the user hadn't thought to look for — unprompted. It's a fascinating early data point on what proactive AI agents actually do in the wild, and what it means when your tools start having their own ideas."
+    },
+    {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "hn_link": "https://news.ycombinator.com/item?id=50770970",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by DeepLogin · 562 points · 255 comments",
+      "blurb": "Google's Play Integrity API is effectively killing GrapheneOS, CalyxOS, and other privacy-focused Android alternatives by blocking app access on non-certified ROMs. A well-documented case of platform gatekeeping that has real consequences for users who opt out of the surveillance stack."
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "hn_link": "https://news.ycombinator.com/item?id=50769342",
+      "category": "Weird Science",
+      "applies": false,
+      "byline": "by xhevahir · 240 points · 149 comments",
+      "blurb": "OpenAI researchers claim to have disproved the smooth 4D Poincaré conjecture — one of the most famous open problems in topology — using AI-assisted mathematics. If it holds up to scrutiny, this is a landmark moment for both math and AI-driven scientific discovery."
+    },
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "hn_link": "https://news.ycombinator.com/item?id=50772977",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by throw0101d · 228 points · 108 comments",
+      "blurb": "OpenSSH is changing its default key generation from ED25519 to ECDSA NISTP384, a direct response to the cryptographic alarm bells of this week. If you manage servers or SSH configs, this change will affect your defaults sooner than you think."
+    },
+    {
+      "title": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "hn_link": "https://news.ycombinator.com/item?id=50770612",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by jhack · 226 points · 104 comments",
+      "blurb": "Microsoft Research's FreeHand is a system that lets you sketch UI layouts and interactions by hand, then uses AI to convert them into working code. It's the kind of creative-coding + AI-assist crossover that's genuinely useful for rapid prototyping — especially for Angular/TypeScript front-end work."
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "hn_link": "https://news.ycombinator.com/item?id=50769052",
+      "category": "AI Tools",
+      "applies": false,
+      "byline": "by lukaspetersson · 221 points · 154 comments",
+      "blurb": "A new benchmark that tests AI agents not on coding puzzles but on actually building real businesses — registering companies, acquiring customers, generating revenue. It's a provocative way to measure agentic capability that sidesteps academic benchmarks entirely."
+    },
+    {
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "hn_link": "https://news.ycombinator.com/item?id=50770294",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by tukHelix · 179 points · 71 comments",
+      "blurb": "A practical war story from someone who actually tried to enable post-quantum cryptography for their Git and SSH workflow right now. Spoiler: things break in interesting ways. Required reading before you rush to follow the NSA's migration advice."
+    },
+    {
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "hn_link": "https://news.ycombinator.com/item?id=50773224",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by ksec · 114 points · 105 comments",
+      "blurb": "The ESLint team lays out exactly why they're not rewriting in Rust despite the oxlint hype — plugin ecosystem, JavaScript extensibility, and community compatibility all trump raw speed. A refreshingly honest engineering trade-off discussion that cuts through the Rust-rewrite zeitgeist."
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "hn_link": "https://news.ycombinator.com/item?id=50773105",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by tosh · 46 points · 25 comments",
+      "blurb": "OpenAI's official MCP (Model Context Protocol) filesystem tools let AI agents read, write, and navigate local files in a structured, permission-scoped way. If you're building Claude Code-style workflows or any local agent tooling, this is a building block worth examining."
+    },
+    {
+      "title": "Brett's Favorites 2026 - BrettTerpstra.com",
+      "url": "https://brettterpstra.com/2026/12/01/bretts-favorites-2026/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: macapps, software, automation, productivity",
+      "blurb": "Brett Terpstra's annual macOS and iOS app roundup is the best single-source guide to the Apple power-user ecosystem. Expect hidden gems in automation, text tools, and developer utilities that never surface on mainstream tech sites — mandatory reading for anyone deep in the Apple stack."
+    },
+    {
+      "title": "'Do ⁠not ignore this': OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption | Technology | The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: technology, encryption, cryptography, artificialIntelligence, OpenAI, Anthropic, Cloudflare, NSA, computing, security, threats, risk",
+      "blurb": "The joint statement that kicked off this week's crypto panic: OpenAI, Anthropic, Microsoft, Google, and Apple all co-signed an urgent call to migrate to post-quantum cryptography. The fact that competing AI labs are issuing joint statements about encryption threats tells you how seriously this is being taken."
+    },
+    {
+      "title": "5 Months Building With AI — Both the Doomers & Hype Crowd Are Wrong — DrawSolve",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: deep-learning, moat, usp, hn",
+      "blurb": "A solo dev left big tech to build a product with AI tools and spent five months finding out what actually works versus the hype. The takeaways are nuanced — neither the doomer nor the accelerationist crowd gets it right — and the practical lessons on where AI genuinely helps are worth the read."
+    },
+    {
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519 — Seth Larson",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: security, crypto",
+      "blurb": "Given this week's cryptographic upheaval, this is the actionable guide you actually need: how to audit your existing SSH and PGP keys and migrate away from potentially weak curves. Step-by-step, no-nonsense, written by the CPython Security Developer-in-Residence."
+    },
+    {
+      "title": "Got PQC?",
+      "url": "https://www.gotpqc.com/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: cryptography, crypto, post, quantum, tool",
+      "blurb": "Drop in a hostname and instantly check whether its TLS endpoint negotiates a post-quantum key exchange. With the NSA migration warnings dominating this week, this one-click tool is exactly what you need to audit your own infrastructure or clients' sites."
+    },
+    {
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All | WIRED",
+      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, ollama, open-source, open-weight",
+      "blurb": "WIRED surveys the growing local AI movement — running models via Ollama and similar tools on your own hardware — as a privacy-preserving alternative to cloud LLMs. For developers who care about data sovereignty, this is both a timely overview and a practical starting point."
+    },
+    {
+      "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+      "url": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: programming, ai, codereview, article",
+      "blurb": "A senior engineer at Doximity explains their workflow for reviewing massive AI-generated pull requests without losing the plot or ceding judgment to the machine. With Claude Code and vibe-coding producing ever-larger diffs, the meta-skills described here are increasingly essential."
+    },
+    {
+      "title": "The slop machine is a great editor",
+      "url": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: writing, editing, ai",
+      "blurb": "A sharp system prompt that turns an LLM into a Socratic writing coach rather than a prose generator — it reflects your own thoughts back at you and challenges weak reasoning instead of filling in words. This is the kind of AI workflow that actually makes your thinking better rather than replacing it."
+    },
+    {
+      "title": "Button Sounds — tactile SFX for your UI",
+      "url": "https://buttons.joshwcomeau.com/",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: library, button, sounds",
+      "blurb": "Josh Comeau releases a free npm-distributed collection of 50+ professionally recorded click and toggle sounds for web UIs. If you've ever wanted that satisfying mechanical-keyboard feel in a browser app, this is drop-in and immediately usable."
+    },
+    {
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50759957",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: privacy",
+      "blurb": "A bombshell investigation finding that major US financial institutions are leaking Social Security numbers to ad platforms through tracking pixels and form-field data. The HN discussion unpacks the technical mechanism — hidden form fields in web apps — that makes this possible and hard to prevent."
+    }
+  ]
+}
