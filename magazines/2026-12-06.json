@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-06",
+  "stories": [
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "hn_link": "https://news.ycombinator.com/item?id=50775641",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by aghuang · 1197 points · 791 comments",
+      "blurb": "The two leading AI labs issuing a joint cryptography statement is a five-alarm signal — this is almost certainly tied to the P-256/elliptic curve vulnerability rumors swirling all week. With 791 comments, the HN thread is a goldmine of expert analysis. If you use Claude Code or any API-backed tooling, the key-rotation implications touch you directly."
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "hn_link": "https://news.ycombinator.com/item?id=50775795",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by int08h · 388 points · 208 comments",
+      "blurb": "The technical companion to today's big cryptography story: a careful breakdown of exactly how vulnerable P-256 keys are right now and what the attack cost looks like. Chrome plans to distrust P-256 CA keys by March 2027 — if you run any HTTPS services or sign anything with ECDSA, this is your action item."
+    },
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "hn_link": "https://news.ycombinator.com/item?id=50781297",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by weeha · 331 points · 103 comments",
+      "blurb": "OpenSSH is already moving: this commit lands a hybrid post-quantum + classical key type (ML-DSA 87 / ECDSA-P384) in the mainline portable tree. Given the week's cryptography panic, this is the most concrete 'here's what to actually do' signal in the feed. Keep an eye on your distro's OpenSSH version."
+    },
+    {
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "hn_link": "https://news.ycombinator.com/item?id=50772169",
+      "category": "Actionable",
+      "applies": true,
+      "byline": "by tornikeo · 1201 points · 487 comments",
+      "blurb": "Top story of the day by score: a punchy essay putting a dollar figure on the cost of distraction for knowledge workers and developers. 487 comments means this hit a nerve. If you're managing focus alongside AI-assisted coding sessions, the framing is immediately useful."
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "hn_link": "https://news.ycombinator.com/item?id=50774578",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by doener · 465 points · 156 comments",
+      "blurb": "Mistral enters the agentic coding arena with a tool explicitly designed for large, existing codebases — the problem Claude Code and Cursor users know well. The 'chonky codebase' positioning is a direct shot at context-window limitations. Worth a trial run against your .NET or Angular monorepo."
+    },
+    {
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "hn_link": "https://news.ycombinator.com/item?id=50778976",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by oleksg · 291 points · 110 comments",
+      "blurb": "A hands-on experiment in giving Claude real-world agency over physical hardware — a cheap drone. The write-up is honest about where the model excels and fails when controlling something with real consequences. A great window into the agentic future beyond the code editor."
+    },
+    {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "hn_link": "https://news.ycombinator.com/item?id=50783703",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by supermatt · 237 points · 112 comments",
+      "blurb": "A sharp catalog of anti-patterns in LLM-powered UIs — the AI equivalent of Jeff Atwood's 'code smells.' If you're building any AI-integrated feature in Angular or elsewhere, this is the kind of checklist that saves you from shipping something embarrassing. Bookmarkable."
+    },
+    {
+      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+      "hn_link": "https://news.ycombinator.com/item?id=50755200",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by froh · 177 points · 60 comments",
+      "blurb": "Don Knuth — the TAOCP author, the man who invented TeX — sits down to discuss Claude specifically. That alone makes this required viewing for any serious developer. Expect no hype, only signal: Knuth's skepticism and curiosity combined are worth more than a hundred breathless AI takes."
+    },
+    {
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "hn_link": "https://news.ycombinator.com/item?id=50783316",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by potluri · 290 points · 224 comments",
+      "blurb": "The debate about whether local LLMs can replace cloud APIs for real developer workflows has a new entry point. The piece argues the threshold has finally crossed into 'good enough' territory — a claim with 224 comments worth of pushback and agreement. Pairs well with the Qwen4 and DeepSeek stories below."
+    },
+    {
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "hn_link": "https://news.ycombinator.com/item?id=50780204",
+      "category": "Weird Science",
+      "applies": false,
+      "byline": "by rexbee · 271 points · 102 comments",
+      "blurb": "ESA's Gaia mission drops its final, staggering data release: two billion stars mapped with unprecedented astrometric precision. This is the kind of dataset that redefines what 'big data' means in astronomy. A reminder that the most awe-inspiring compute projects aren't always running on a GPU cluster."
+    },
+    {
+      "title": "Why your CA is about to have a busy December",
+      "url": "https://unmitigatedrisk.com/2026/12/why-your-ca-is-about-to-have-a-busy-december/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: technology, security",
+      "blurb": "The practical operational piece tied to today's P-256 panic: Chrome plans to stop trusting P-256 CA keys on March 15, 2027, leaving Certificate Authorities scrambling before the new year. If you manage any TLS certificates — for your own sites or at work — this explains exactly what needs to happen and why the December timeline is so tight."
+    },
+    {
+      "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+      "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, Qwen",
+      "blurb": "A 35B-parameter mixture-of-experts model that only activates 3B parameters per token, runs on a standard laptop, and ships under Apache 2.0. That combination — quality, speed, cost, and licensing — is the local-AI trifecta developers have been waiting for. The MLX tag in the companion HuggingFace post means Apple Silicon support is first-class."
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: AI, ML, model, MLX, Apple",
+      "blurb": "The official HuggingFace launch post for Qwen4 goes deeper on the model family and its MLX optimizations for Apple Silicon. If you're running local models on a Mac, this is the one to watch this week — the MLX tag means it'll scream on M-series chips."
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "category": "AI Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: deepseek, inference, benchmark, single-gpu, host-memory, long-context",
+      "blurb": "Axel Labs demonstrates running a 748B-parameter model unmodified on a single consumer GPU by leaning on 468 GiB of host RAM — and hitting 78 tokens/second. The methodology is reproducible and the proof packet is included. A new data point in the 'how powerful does your local rig need to be?' conversation."
+    },
+    {
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: vibecoding, ai, llm",
+      "blurb": "Dmitry Frank draws a nuanced map of the continuum from fully manual coding to fully AI-generated 'vibe code,' and argues the interesting territory is in between. For developers who use Claude Code professionally rather than recreationally, this framing helps articulate the right level of AI involvement for different task types."
+    },
+    {
+      "title": "Scootch — Design QA inspector for agent-built React apps",
+      "url": "https://www.scootch.dev/",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: Inspect, inspectors, totry, via:twitter",
+      "blurb": "A visual QA and design-inspection tool specifically targeting apps built by AI coding agents — filling the gap where vibe-coded UIs drift from their design specs. If you're shipping agent-generated frontends (React or otherwise), this addresses the painful 'it looks wrong but I don't know why' problem. Try-today material."
+    },
+    {
+      "title": "OpenMono · The open source mono font",
+      "url": "https://openmono.com/",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: opencode, font",
+      "blurb": "A new open-source monospaced font built for code — clean, opinionated, and free. Developer fonts are a deeply personal choice, and new entrants are rare enough to be worth evaluating. Drop it into your editor or terminal and see if it sticks."
+    },
+    {
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "GL.iNet — a popular brand of travel and home routers — admitted it opened reverse shells back into customer devices during its own incident response, without adequate disclosure. The privacy implications for anyone using these routers on a home network are significant. A reminder that 'security response' can itself be a threat vector."
+    },
+    {
+      "title": "Agent Harnesses Need Their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "An under-the-radar engineering post arguing that AI agent sandboxing needs eBPF-level observability and policy enforcement, not just process isolation. As agentic coding tools like Claude Code gain more filesystem and shell access, this systems-level thinking about containment becomes critical infrastructure."
+    },
+    {
+      "title": "https://www.macstories.net/notes/remctl-2-8-brings-a-raycast-extension-for-fast-keyboard-driven-reminders-access/",
+      "url": "https://www.macstories.net/notes/remctl-2-8-brings-a-raycast-extension-for-fast-keyboard-driven-reminders-access/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "RemCtl 2.8 lands a Raycast extension that brings Apple Reminders into your keyboard-driven workflow without leaving the keyboard. For Obsidian and macOS power users already living in Raycast, adding fast Reminders access to the same launcher keeps context-switching to a minimum. A small quality-of-life win that adds up."
+    }
+  ]
+}
