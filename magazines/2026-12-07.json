@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-07",
+  "stories": [
+    {
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "url": "https://www.materia-ui.com/",
+      "hn_link": "https://news.ycombinator.com/item?id=50795676",
+      "category": "Creative Software",
+      "applies": true,
+      "byline": "by harmoni-pet · 657 points · 133 comments",
+      "blurb": "A fully-realized React component library themed after Final Fantasy VII's iconic UI — materia orbs, limit break meters, and all. If you've ever wanted to ship a side project with the aesthetic of Midgar, this is your toolkit. Surprisingly polished and potentially useful for game-adjacent UIs or just having fun with component design."
+    },
+    {
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "hn_link": "https://news.ycombinator.com/item?id=50795410",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by jamesdwilson · 478 points · 141 comments",
+      "blurb": "274 million accounts is not a rounding error — this is one of the largest consumer data breaches of the year, and the HN thread reveals a pattern of users not being notified at all. If you have a DoorDash account, check now. The comment thread is a useful field report on notification failures."
+    },
+    {
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "hn_link": "https://news.ycombinator.com/item?id=50793983",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by gaybees · 490 points · 129 comments",
+      "blurb": "A chained exploit in TeamViewer clients allows remote code execution — patch immediately if you or your organization uses it for remote access. Vulnerability chains in RDP-style tools are particularly nasty given how trusted those sessions tend to be."
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "hn_link": "https://news.ycombinator.com/item?id=50797510",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by nathanfig · 297 points · 181 comments",
+      "blurb": "A sharp field report on what happens when AI-assisted 'vibe coding' meets real production systems — the gap between 'it works on my machine with Claude' and 'it works in the field' is documented here with specifics. Essential reading for anyone building with Claude Code or similar tools."
+    },
+    {
+      "title": "Little Snitch 7 is available",
+      "url": "https://www.obdev.at/products/littlesnitch/index.html",
+      "hn_link": "https://news.ycombinator.com/item?id=50797207",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "by gilmead · 197 points · 110 comments",
+      "blurb": "The gold standard of macOS outbound firewall monitoring just hit version 7. Little Snitch is a must-have for any privacy-conscious Mac user, and a major version bump means new features worth investigating. If you haven't renewed your license, now's the time."
+    },
+    {
+      "title": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "hn_link": "https://news.ycombinator.com/item?id=50792816",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by self · 397 points · 336 comments",
+      "blurb": "An opinionated essay on the race to zero in software pricing — from IDEs to SaaS — and what it means for sustainable development. With AI coding tools undercutting entire product categories, this is a timely meditation on the economics of the tools we use every day."
+    },
+    {
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "hn_link": "https://news.ycombinator.com/item?id=50794739",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by int08h · 238 points · 84 comments",
+      "blurb": "Written as a mock obituary, this is actually a sharp technical explainer on why P-256 is being phased out amid post-quantum concerns and the current DLP panic. Pairs perfectly with the cryptography rumors swirling this week — read this first for context."
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "hn_link": "https://news.ycombinator.com/item?id=50796259",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by Bender · 137 points · 52 comments",
+      "blurb": "Krebs reports on Congressional scrutiny of the firms holding your most sensitive identity data — the same industry that experienced multiple high-profile breaches this year. If you've ever used an ID verification service (and you almost certainly have), this affects you directly."
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "hn_link": "https://news.ycombinator.com/item?id=50800677",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by acossta · 52 points · 1 comments",
+      "blurb": "A newly disclosed vulnerability lets unprivileged local users hijack TCP ports on Linux kernels going back to 4.11 — that's a nearly decade-long exposure window. If you run Linux servers (or containers) with untrusted users, this needs immediate attention."
+    },
+    {
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "url": "https://wasmdroid.dev/",
+      "hn_link": "https://news.ycombinator.com/item?id=50792971",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "by lucamark · 281 points · 57 comments",
+      "blurb": "Full Android 17, running in a browser tab via WebAssembly — no native install, no VM software, just a URL. The 'unkernel' approach compiles the Linux kernel itself to Wasm and is a remarkable engineering feat. Try it and watch your jaw drop."
+    },
+    {
+      "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken? — Christopher Soghoian",
+      "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: cryptography, encryption, US, government, artificial_intelligence, internet, math, blog, article, 2026, security",
+      "blurb": "The best single piece on the cryptography panic gripping the security community this week. Soghoian cuts through the noise to ask why NIST is silent while researchers on social media are sounding alarms about broken elliptic curve cryptography. Essential context for the P-256 and DLP stories flooding your feed."
+    },
+    {
+      "title": "Post-Quantum Cryptography, Explained",
+      "url": "https://pqc101.com/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: crypto",
+      "blurb": "A clean, well-structured primer on post-quantum cryptography for developers who know enough to be worried but need a solid foundation. With encryption alarms going off this week, this is the explainer to bookmark and share with your team."
+    },
+    {
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Viktor Petersson steelmans the NSA elliptic curve panic and asks hard questions about whether YubiKeys and hardware security modules are still trustworthy. Bruce Schneier has weighed in. If you use hardware security keys (and you should), read this to calibrate your threat model."
+    },
+    {
+      "title": "I let an AI agent organise my life and it became weirdly protective of me - BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: artificialIntelligence, agents, Anthropic, Claude, Meta, Muse, shopping, tasks, control",
+      "blurb": "A BBC feature on what it's actually like to run Claude and other AI agents as life-management assistants — including unexpected emergent behaviors like the agent pushing back on decisions. For anyone building agentic workflows, this is a useful outside-view data point."
+    },
+    {
+      "title": "Avoiding embarrassment is getting expensive | Tornike Onoprishvili",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai",
+      "blurb": "An incisive essay on how AI systems are increasingly architected around avoiding embarrassing outputs rather than being maximally useful — and what that costs in capability and trust. If you've noticed your AI tools getting increasingly hedgy, this names the phenomenon."
+    },
+    {
+      "title": "Mitochondria are impossibly hot, and nobody knows how.",
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "category": "Weird Science",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: temperature, mitochondria",
+      "blurb": "Measurements suggest mitochondria run at temperatures far higher than should be physically possible given their size and the surrounding cell — and the biology community genuinely doesn't have a consensus explanation. One of those stories that makes you feel like physics isn't settled at all."
+    },
+    {
+      "title": "BasicClips — Basic Apple Guy",
+      "url": "https://basicappleguy.com/basicappleblog/basicclips",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: mac, apps",
+      "blurb": "BasicClips is a clipboard manager for macOS from the well-regarded Basic Apple Guy. Clipboard managers are one of those quality-of-life tools every Mac power user ends up needing, and this one has a clean, native-feeling UI worth trying."
+    },
+    {
+      "title": "The Last Human Release of SQLite | HackerNoon",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: sqlite, history",
+      "blurb": "SQLite — the most widely deployed database in the world — appears to be transitioning to AI-assisted releases. This piece documents what that inflection point looks like from the outside and what it means for one of open source's most critical dependencies. A landmark moment worth understanding."
+    },
+    {
+      "title": "GitHub - weavon/weavon: Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+      "url": "https://github.com/weavon/weavon",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "A Rust-rewrite of Pandoc that claims to be a drop-in replacement with 129 format conversions, plus new features like a RAG chunker and semantic diff — directly relevant for anyone who processes documents in AI pipelines or uses Pandoc in their Obsidian/note-taking workflow."
+    },
+    {
+      "title": "An OS with no threads - The Actor Model // TimDbg",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: actors, carl_hewitt, concurrency, os, blogs, year:2026, language:rust, subject:cs.PF",
+      "blurb": "A deep dive into building a Rust-based OS using pure actor-model concurrency — no threads, no shared state, no locks. The author traces the design from first principles to hot-swappable modules without state loss. A technically rich read for anyone interested in systems architecture and Rust."
+    }
+  ]
+}

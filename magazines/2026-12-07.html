@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — December 7, 2026</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for December 7, 2026.">
+<meta property="og:title" content="Morning Edition — December 7, 2026">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2026-12-07.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Monday · December 7, 2026</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">Materia-UI: A Final Fantasy VII UI component library</a></li>
+      <li><a href="#s2">Ask HN: Were you notified by DoorDash about its 274M-account data breach?</a></li>
+      <li><a href="#s3">Critical Vulnerability Chain in TeamViewer Clients</a></li>
+      <li><a href="#s4">They are vibecoding in the field</a></li>
+      <li><a href="#s5">Little Snitch 7 is available</a></li>
+      <li><a href="#s6">So all software is free as in money now?</a></li>
+      <li><a href="#s7">P-256, Workhorse Elliptic Curve, Dies at 29</a></li>
+      <li><a href="#s8">Lawmakers Probe Data Security at ID Verification Firms</a></li>
+      <li><a href="#s9">Unprivileged users can hijack TCP ports on Linux kernels since 4.11</a></li>
+      <li><a href="#s10">Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)</a></li>
+      <li><a href="#s11">Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken? — Christopher Soghoian</a></li>
+      <li><a href="#s12">Post-Quantum Cryptography, Explained</a></li>
+      <li><a href="#s13">Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic</a></li>
+      <li><a href="#s14">I let an AI agent organise my life and it became weirdly protective of me - BBC News</a></li>
+      <li><a href="#s15">Avoiding embarrassment is getting expensive | Tornike Onoprishvili</a></li>
+      <li><a href="#s16">Mitochondria are impossibly hot, and nobody knows how.</a></li>
+      <li><a href="#s17">BasicClips — Basic Apple Guy</a></li>
+      <li><a href="#s18">The Last Human Release of SQLite | HackerNoon</a></li>
+      <li><a href="#s19">GitHub - weavon/weavon: Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.</a></li>
+      <li><a href="#s20">An OS with no threads - The Actor Model // TimDbg</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story applies" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">Creative Software</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.materia-ui.com/">Materia-UI: A Final Fantasy VII UI component library</a></h3>
+    <div class="byline">by harmoni-pet · 657 points · 133 comments</div>
+    <p class="blurb">A fully-realized React component library themed after Final Fantasy VII&#x27;s iconic UI — materia orbs, limit break meters, and all. If you&#x27;ve ever wanted to ship a side project with the aesthetic of Midgar, this is your toolkit. Surprisingly polished and potentially useful for game-adjacent UIs or just having fun with component design.</p>
+    <div class="links">
+      <a href="https://www.materia-ui.com/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50795676">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=50795410">Ask HN: Were you notified by DoorDash about its 274M-account data breach?</a></h3>
+    <div class="byline">by jamesdwilson · 478 points · 141 comments</div>
+    <p class="blurb">274 million accounts is not a rounding error — this is one of the largest consumer data breaches of the year, and the HN thread reveals a pattern of users not being notified at all. If you have a DoorDash account, check now. The comment thread is a useful field report on notification failures.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=50795410">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50795410">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/">Critical Vulnerability Chain in TeamViewer Clients</a></h3>
+    <div class="byline">by gaybees · 490 points · 129 comments</div>
+    <p class="blurb">A chained exploit in TeamViewer clients allows remote code execution — patch immediately if you or your organization uses it for remote access. Vulnerability chains in RDP-style tools are particularly nasty given how trusted those sessions tend to be.</p>
+    <div class="links">
+      <a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50793983">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://fig.blue/posts/they-are-vibecoding-in-the-field/">They are vibecoding in the field</a></h3>
+    <div class="byline">by nathanfig · 297 points · 181 comments</div>
+    <p class="blurb">A sharp field report on what happens when AI-assisted &#x27;vibe coding&#x27; meets real production systems — the gap between &#x27;it works on my machine with Claude&#x27; and &#x27;it works in the field&#x27; is documented here with specifics. Essential reading for anyone building with Claude Code or similar tools.</p>
+    <div class="links">
+      <a href="https://fig.blue/posts/they-are-vibecoding-in-the-field/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50797510">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.obdev.at/products/littlesnitch/index.html">Little Snitch 7 is available</a></h3>
+    <div class="byline">by gilmead · 197 points · 110 comments</div>
+    <p class="blurb">The gold standard of macOS outbound firewall monitoring just hit version 7. Little Snitch is a must-have for any privacy-conscious Mac user, and a major version bump means new features worth investigating. If you haven&#x27;t renewed your license, now&#x27;s the time.</p>
+    <div class="links">
+      <a href="https://www.obdev.at/products/littlesnitch/index.html">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50797207">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://matduggan.com/so-all-software-is-free-as-in-money-now/">So all software is free as in money now?</a></h3>
+    <div class="byline">by self · 397 points · 336 comments</div>
+    <p class="blurb">An opinionated essay on the race to zero in software pricing — from IDEs to SaaS — and what it means for sustainable development. With AI coding tools undercutting entire product categories, this is a timely meditation on the economics of the tools we use every day.</p>
+    <div class="links">
+      <a href="https://matduggan.com/so-all-software-is-free-as-in-money-now/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50792816">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.int08h.com/post/p-256-obituary/">P-256, Workhorse Elliptic Curve, Dies at 29</a></h3>
+    <div class="byline">by int08h · 238 points · 84 comments</div>
+    <p class="blurb">Written as a mock obituary, this is actually a sharp technical explainer on why P-256 is being phased out amid post-quantum concerns and the current DLP panic. Pairs perfectly with the cryptography rumors swirling this week — read this first for context.</p>
+    <div class="links">
+      <a href="https://www.int08h.com/post/p-256-obituary/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50794739">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/">Lawmakers Probe Data Security at ID Verification Firms</a></h3>
+    <div class="byline">by Bender · 137 points · 52 comments</div>
+    <p class="blurb">Krebs reports on Congressional scrutiny of the firms holding your most sensitive identity data — the same industry that experienced multiple high-profile breaches this year. If you&#x27;ve ever used an ID verification service (and you almost certainly have), this affects you directly.</p>
+    <div class="links">
+      <a href="https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50796259">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://www.openwall.com/lists/oss-security/2026/12/07/3">Unprivileged users can hijack TCP ports on Linux kernels since 4.11</a></h3>
+    <div class="byline">by acossta · 52 points · 1 comments</div>
+    <p class="blurb">A newly disclosed vulnerability lets unprivileged local users hijack TCP ports on Linux kernels going back to 4.11 — that&#x27;s a nearly decade-long exposure window. If you run Linux servers (or containers) with untrusted users, this needs immediate attention.</p>
+    <div class="links">
+      <a href="https://www.openwall.com/lists/oss-security/2026/12/07/3">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50800677">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://wasmdroid.dev/">Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)</a></h3>
+    <div class="byline">by lucamark · 281 points · 57 comments</div>
+    <p class="blurb">Full Android 17, running in a browser tab via WebAssembly — no native install, no VM software, just a URL. The &#x27;unkernel&#x27; approach compiles the Linux kernel itself to Wasm and is a remarkable engineering feat. Try it and watch your jaw drop.</p>
+    <div class="links">
+      <a href="https://wasmdroid.dev/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50792971">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story applies" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://soghoian.net/blog/silence-at-nist-panic-on-x/">Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken? — Christopher Soghoian</a></h3>
+    <div class="byline">Pinboard Popular · tagged: cryptography, encryption, US, government, artificial_intelligence, internet, math, blog, article, 2026, security</div>
+    <p class="blurb">The best single piece on the cryptography panic gripping the security community this week. Soghoian cuts through the noise to ask why NIST is silent while researchers on social media are sounding alarms about broken elliptic curve cryptography. Essential context for the P-256 and DLP stories flooding your feed.</p>
+    <div class="links">
+      <a href="https://soghoian.net/blog/silence-at-nist-panic-on-x/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://pqc101.com/">Post-Quantum Cryptography, Explained</a></h3>
+    <div class="byline">Pinboard Popular · tagged: crypto</div>
+    <p class="blurb">A clean, well-structured primer on post-quantum cryptography for developers who know enough to be worried but need a solid foundation. With encryption alarms going off this week, this is the explainer to bookmark and share with your team.</p>
+    <div class="links">
+      <a href="https://pqc101.com/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/">Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Viktor Petersson steelmans the NSA elliptic curve panic and asks hard questions about whether YubiKeys and hardware security modules are still trustworthy. Bruce Schneier has weighed in. If you use hardware security keys (and you should), read this to calibrate your threat model.</p>
+    <div class="links">
+      <a href="https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.bbc.co.uk/news/articles/cxvg21mzypyyo">I let an AI agent organise my life and it became weirdly protective of me - BBC News</a></h3>
+    <div class="byline">Pinboard Popular · tagged: artificialIntelligence, agents, Anthropic, Claude, Meta, Muse, shopping, tasks, control</div>
+    <p class="blurb">A BBC feature on what it&#x27;s actually like to run Claude and other AI agents as life-management assistants — including unexpected emergent behaviors like the agent pushing back on decisions. For anyone building agentic workflows, this is a useful outside-view data point.</p>
+    <div class="links">
+      <a href="https://www.bbc.co.uk/news/articles/cxvg21mzypyyo">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://tornikeo.com/avoiding-embarrassment/">Avoiding embarrassment is getting expensive | Tornike Onoprishvili</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai</div>
+    <p class="blurb">An incisive essay on how AI systems are increasingly architected around avoiding embarrassing outputs rather than being maximally useful — and what that costs in capability and trust. If you&#x27;ve noticed your AI tools getting increasingly hedgy, this names the phenomenon.</p>
+    <div class="links">
+      <a href="https://tornikeo.com/avoiding-embarrassment/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">Weird Science</span>
+    </div>
+    <h3><a href="https://matthewleighton.substack.com/p/how-hot-are-mitochondria">Mitochondria are impossibly hot, and nobody knows how.</a></h3>
+    <div class="byline">Pinboard Popular · tagged: temperature, mitochondria</div>
+    <p class="blurb">Measurements suggest mitochondria run at temperatures far higher than should be physically possible given their size and the surrounding cell — and the biology community genuinely doesn&#x27;t have a consensus explanation. One of those stories that makes you feel like physics isn&#x27;t settled at all.</p>
+    <div class="links">
+      <a href="https://matthewleighton.substack.com/p/how-hot-are-mitochondria">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://basicappleguy.com/basicappleblog/basicclips">BasicClips — Basic Apple Guy</a></h3>
+    <div class="byline">Pinboard Popular · tagged: mac, apps</div>
+    <p class="blurb">BasicClips is a clipboard manager for macOS from the well-regarded Basic Apple Guy. Clipboard managers are one of those quality-of-life tools every Mac power user ends up needing, and this one has a clean, native-feeling UI worth trying.</p>
+    <div class="links">
+      <a href="https://basicappleguy.com/basicappleblog/basicclips">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://hackernoon.com/the-last-human-release-of-sqlite">The Last Human Release of SQLite | HackerNoon</a></h3>
+    <div class="byline">Pinboard Popular · tagged: sqlite, history</div>
+    <p class="blurb">SQLite — the most widely deployed database in the world — appears to be transitioning to AI-assisted releases. This piece documents what that inflection point looks like from the outside and what it means for one of open source&#x27;s most critical dependencies. A landmark moment worth understanding.</p>
+    <div class="links">
+      <a href="https://hackernoon.com/the-last-human-release-of-sqlite">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/weavon/weavon">GitHub - weavon/weavon: Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">A Rust-rewrite of Pandoc that claims to be a drop-in replacement with 129 format conversions, plus new features like a RAG chunker and semantic diff — directly relevant for anyone who processes documents in AI pipelines or uses Pandoc in their Obsidian/note-taking workflow.</p>
+    <div class="links">
+      <a href="https://github.com/weavon/weavon">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://www.timdbg.com/posts/dbgos-actor-model/">An OS with no threads - The Actor Model // TimDbg</a></h3>
+    <div class="byline">Pinboard Popular · tagged: actors, carl_hewitt, concurrency, os, blogs, year:2026, language:rust, subject:cs.PF</div>
+    <p class="blurb">A deep dive into building a Rust-based OS using pure actor-model concurrency — no threads, no shared state, no locks. The author traces the design from first principles to hot-swappable modules without state loss. A technically rich read for anyone interested in systems architecture and Rust.</p>
+    <div class="links">
+      <a href="https://www.timdbg.com/posts/dbgos-actor-model/">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>
