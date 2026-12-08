@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-08",
+  "stories": [
+    {
+      "title": "On Donald Knuth's lecture \"Claude and The Art of Computer Programming\"",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "hn_link": "https://news.ycombinator.com/item?id=50809071",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by encyclopedism · 430 points · 313 comments",
+      "blurb": "Knuth — the legend behind TAOCP — gave a lecture reflecting on Claude and AI's relationship to computer science fundamentals. This is a once-in-a-generation perspective from the man who literally wrote the book on algorithms. Essential reading for anyone who codes with AI assistance and wonders what it means for the craft."
+    },
+    {
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "hn_link": "https://news.ycombinator.com/item?id=50807594",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by Arqu · 704 points · 302 comments",
+      "blurb": "HashiCorp's CI systems were compromised in what's shaping up to be a significant supply-chain security incident. If your infrastructure uses Terraform, Vault, Consul, or any HashiCorp tooling, this is mandatory reading — check your pipelines now."
+    },
+    {
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "hn_link": "https://news.ycombinator.com/item?id=50810966",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by ollin · 524 points · 262 comments",
+      "blurb": "Google drops its latest on-device Gemini model — small enough to run locally but packing impressive capability. On-device AI is the privacy-respecting frontier, and this is a meaningful step toward running capable models without sending your data to the cloud."
+    },
+    {
+      "title": "State of AI 2026 by OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "hn_link": "https://news.ycombinator.com/item?id=50810899",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by vinhnx · 140 points · 49 comments",
+      "blurb": "OpenRouter's annual data-driven snapshot of the LLM landscape: model usage trends, cost curves, and what developers are actually routing to. Invaluable context for anyone choosing which models to build on — the market moved fast in 2026 and this report shows exactly where."
+    },
+    {
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "hn_link": "https://news.ycombinator.com/item?id=50803168",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by mtlynch · 309 points · 53 comments",
+      "blurb": "A deep technical walkthrough of discovering a remote code execution vulnerability buried inside Zoom's proprietary video codec. Classic bug-hunting methodology — memory corruption, fuzzing, and exploitation — applied to software running on hundreds of millions of machines."
+    },
+    {
+      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "hn_link": "https://news.ycombinator.com/item?id=50810882",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by iamnothere · 306 points · 141 comments",
+      "blurb": "The EU's Chat Control proposal — which would mandate client-side scanning of all private messages — is being quietly reintroduced despite prior rejections. This is one of the most consequential threats to end-to-end encryption ever proposed, and it's moving when no one's watching."
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "hn_link": "https://news.ycombinator.com/item?id=50796504",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by nonethewiser · 472 points · 422 comments",
+      "blurb": "A sprawling, honest HN thread debating whether learning to 'prompt well' is a real skill or will be automated away. For developers actively using Claude Code and AI coding assistants, this hits the existential nerve — worth reading the top comments for grounding."
+    },
+    {
+      "title": "Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "hn_link": "https://news.ycombinator.com/item?id=50806994",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by mpweiher · 120 points · 163 comments",
+      "blurb": "A practical developer's take on whether local LLMs have finally crossed the threshold for real coding work. The 163-comment discussion is especially rich with concrete benchmarks and tool recommendations — timely for anyone weighing privacy-first AI tooling."
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "hn_link": "https://news.ycombinator.com/item?id=50811663",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by gmays · 76 points · 46 comments",
+      "blurb": "GitHub claims Copilot Fusion tops the coding agent leaderboards while costing dramatically less than competitors. Direct competition with Claude Code — worth evaluating the benchmark methodology carefully, but the cost angle is genuinely compelling for teams."
+    },
+    {
+      "title": "System Settings and its last mile problem",
+      "url": "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/",
+      "hn_link": "https://news.ycombinator.com/item?id=50729107",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "by surprisetalk · 73 points · 34 comments",
+      "blurb": "A sharp critique of macOS System Settings' persistent UX problems — the redesign improved aesthetics but introduced discoverability regressions that power users still hit daily. If you've ever spent 90 seconds hunting for a toggle that used to be one click away, this piece names your pain."
+    },
+    {
+      "title": "The RSS Universe — Readers, Tools & Standards",
+      "url": "https://toolbox.rss.here.now/",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: rss, cooltech",
+      "blurb": "A comprehensive directory of the RSS ecosystem — readers, feed generators, monitoring tools, and the standards underneath. No algorithms, no engagement bait. Perfect for anyone building an indie reading workflow or evaluating alternatives to algorithmic feeds."
+    },
+    {
+      "title": "Cryptography rumors are getting more specific / by John (John D. Cook Consulting, 2026/12/05)",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: Cryptography, EllipticCurveCryptography, Security",
+      "blurb": "The rumors about a potential break in elliptic curve cryptography get a sober, back-of-the-envelope analysis here. Cook estimates a real attack might cost $10M–$1B today — not existential for most, but the trajectory toward post-quantum urgency is real and this is the clearest explainer you'll find."
+    },
+    {
+      "title": "macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記",
+      "url": "https://hnw.hatenablog.com/entry/2026/12/04/214758",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "A Japanese engineer discovers that macOS's built-in SSH client doesn't prioritize post-quantum cryptography — directly relevant given the NSA's December 2026 PQC migration advisory. If you SSH from a Mac (you do), understanding this gap is now practically urgent."
+    },
+    {
+      "title": "Is your key exchange post-quantum?",
+      "url": "https://p256.we-have-a-problem.com/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: cryptography, ssl",
+      "blurb": "An interactive tool that checks whether your TLS connections are using post-quantum key exchange. With cryptography rumors heating up around P-256, this is immediately actionable — paste a domain and see your exposure in seconds."
+    },
+    {
+      "title": "greycard: a raw photo editor",
+      "url": "https://greycard.org/",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: raw, conversion, open-source, software, photography, digital-imaging",
+      "blurb": "An open-source RAW photo editor surfaced by Pinboard's niche-tool radar. In a world dominated by Lightroom subscriptions and Apple Photos' limited RAW controls, a capable open alternative is worth bookmarking. Early but promising for photographers who want control without the cloud."
+    },
+    {
+      "title": "LLMs can natively read and write entire vector databases",
+      "url": "https://gist.github.com/jxmorris12/e46b73b75415f98a3e25c435a5d6f8d8",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "A fascinating technical gist demonstrating that LLMs can directly manipulate vector database formats — no middleware required. This has real architectural implications for RAG pipelines and AI-augmented dev tools, and it's the kind of insight that changes how you think about system design."
+    },
+    {
+      "title": "Bento",
+      "url": "https://takeitapart.app/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: software, engineering, visualization, llm",
+      "blurb": "Bento lets you ask anything and get a runnable lesson, or open any GitHub app to see how it's built — using the AI you already pay for. A clever learning-by-doing tool that pairs well with Claude Code for understanding unfamiliar codebases quickly."
+    },
+    {
+      "title": "baidu/Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "url": "https://github.com/baidu/Unlimited-SVG/",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: SVG, LLM, AI",
+      "blurb": "Baidu's open-source tool uses LLMs to convert images and visual content into clean, structured SVG — 'projection of visual worlds into SVG-anything.' A genuinely novel creative-coding primitive for UI work, icon generation, and design automation pipelines."
+    },
+    {
+      "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+      "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: accessibility, fonts, ai, blog-posts",
+      "blurb": "A blind developer systematically eviscerates RMIT's 'anti-AI font' — which turns out to block screen readers completely while being trivially bypassed by AI. A sharp intersection of accessibility, AI ethics, and the gap between good intentions and real-world impact."
+    },
+    {
+      "title": "Inference Routing",
+      "url": "https://ss.ekzhang.com/p/inference-routing",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: llm-inference",
+      "blurb": "A systems-level deep dive into LLM inference routing — local vs. global routing strategies, disaggregation, and KV cache management. If you're building anything that calls LLM APIs at scale, understanding this layer will save you money and latency headaches."
+    }
+  ]
+}
