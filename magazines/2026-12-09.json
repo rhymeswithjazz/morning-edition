@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-09",
+  "stories": [
+    {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "hn_link": "https://news.ycombinator.com/item?id=50818064",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by droidjj · 738 points · 206 comments",
+      "blurb": "Google open-sources a bridge between Rust and Lean 4 that lets you formally verify correctness properties of Rust code without leaving the Rust ecosystem. This is a genuinely big deal for anyone writing systems-level code who wants mathematical proof — not just tests — that their logic is sound. With Lean 4 momentum accelerating, this could become the gold standard for safety-critical Rust."
+    },
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "hn_link": "https://news.ycombinator.com/item?id=50826306",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by charlieok · 581 points · 173 comments",
+      "blurb": "Christopher Soghoian (former ACLU technologist) argues that the post-quantum cryptography transition is a once-in-a-generation opportunity — and that the NSA is once again lobbying to influence which algorithms get standardized. If you care about whether the internet's next 20 years of encryption is trustworthy, this is essential reading."
+    },
+    {
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "hn_link": "https://news.ycombinator.com/item?id=50826766",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by bigwheels · 430 points · 204 comments",
+      "blurb": "Court documents allege Dario Amodei personally greenlit torrenting pirated books to train Claude. This is a major legal and ethical flashpoint for the AI industry — and directly relevant to anyone building on Anthropic's models. Watch the HN thread for context on what this means for the ongoing copyright litigation."
+    },
+    {
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "hn_link": "https://news.ycombinator.com/item?id=50825254",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by jbrunclik · 348 points · 113 comments",
+      "blurb": "HashiCorp confirms a breach of HCP Terraform CI systems — if you're using Terraform Cloud or HCP in production, review your secrets and audit logs immediately. This is the kind of supply-chain incident that can quietly compromise downstream infrastructure. Patch and rotate now."
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "hn_link": "https://news.ycombinator.com/item?id=50823377",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by goatley · 451 points · 155 comments",
+      "blurb": "Weight Space Labs introduces Theta, a model that operates in the space of neural network weights rather than tokens — essentially a model that learns to predict and generate other models. This is a genuinely novel direction in AI research with huge implications for model merging, fine-tuning, and meta-learning. Mind-bending stuff with real near-term applications."
+    },
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "hn_link": "https://news.ycombinator.com/item?id=50826435",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by giuliomagnifico · 242 points · 89 comments",
+      "blurb": "The UK's AI Safety Institute publishes rigorous benchmark results showing Moonshot AI's Kimi K3.1 Pro matching Claude Mythos 5 on cybersecurity-focused evaluations. For Claude Code users, this is both a competitive signal and a safety concern — frontier AI cyber capabilities are proliferating fast. AISI's methodology here is worth studying."
+    },
+    {
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "hn_link": "https://news.ycombinator.com/item?id=50825328",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by geox · 198 points · 189 comments",
+      "blurb": "Following the AISI cyber-range findings, Anthropic is rolling out new usage policy enforcement specifically targeting security exploitation. This directly affects Claude Code users working on security tooling — the line between legitimate pentesting assistance and policy violation is about to get scrutinized more heavily."
+    },
+    {
+      "title": "The 10 Levels of Shader Math",
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "hn_link": "https://news.ycombinator.com/item?id=50780575",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "by azhenley · 345 points · 76 comments",
+      "blurb": "A beautifully structured progression from basic arithmetic to advanced SDF and ray-marching techniques, written for anyone who's ever stared at a GLSL shader and felt lost. Each level builds cleanly on the last, making this the clearest on-ramp to creative coding and generative graphics available. Bookmark it."
+    },
+    {
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "hn_link": "https://news.ycombinator.com/item?id=50828804",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by testemailfordg2 · 11 points · 3 comments",
+      "blurb": "Cloudflare Radar is tracking active exploitation of an unauthenticated RCE in ASP.NET/IIS — directly relevant to any .NET developer with exposed web endpoints. Low HN score but high urgency: check your patch status right now. Part of the same Microsoft December Patch Tuesday that dropped 1,300 fixes."
+    },
+    {
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "hn_link": "https://news.ycombinator.com/item?id=50827147",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by vquemener · 93 points · 16 comments",
+      "blurb": "Zed's GPU-accelerated UI framework GPUI is being spun out into its own standalone repository, signaling that the team sees it as a general-purpose tool beyond just Zed itself. If you've wanted to build blazing-fast native apps in Rust with a modern reactive model, this is the moment to start paying attention."
+    },
+    {
+      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
+      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: cybersecurity, llm",
+      "blurb": "A researcher seeded 2 million canary tokens throughout AI training pipelines and found an alarming rate of leakage — user data passed to AI tools is showing up in places it absolutely should not. This is the most concrete proof yet that the AI supply chain has a serious privacy problem that affects every developer using third-party LLM APIs."
+    },
+    {
+      "title": "Daring Fireball: MacOS 27.3's Live Activity Indicator for 'System & App Protection Override'",
+      "url": "https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "John Gruber covers a quietly important macOS 27.3 feature: a Live Activity indicator that tells you when an app has requested a system protection override. This is exactly the kind of transparent security UX the Mac ecosystem has needed — and it's the sort of thing that matters if you care about what's running on your machine."
+    },
+    {
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: transcribe, transcription, deep-learning, asr, speech-recognition, hn",
+      "blurb": "Cohere drops an open-weight speech recognition model that beats everything else on English word error rate, with a lightweight 450M Nano variant and word-level timestamps. For developers building transcription into workflows or apps, this is immediately actionable — open weights means you can run it locally and keep audio off third-party servers."
+    },
+    {
+      "title": "WebKit Is Switching To A Secret Vendor Blocklist In The Latest Version Of iOS 27 | AdExchanger",
+      "url": "https://www.adexchanger.com/platforms/webkit-is-switching-to-a-secret-vendor-blocklist-in-the-latest-version-of-ios-27/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: apple, ads, programmatic, privacy, smartphone",
+      "blurb": "Apple is baking a hidden vendor blocklist into WebKit in iOS 27, expanding its ad-tech crackdown beyond ITP in ways the industry can't easily reverse-engineer. Privacy win for users, existential headache for ad-dependent web apps. Developers building anything ad-adjacent on iOS need to understand what's being blocked and why."
+    },
+    {
+      "title": "bauer.codes | Post-Quantum GitHub SSH",
+      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ssh, git, github",
+      "blurb": "A practical, step-by-step guide to configuring post-quantum SSH keys for GitHub today using the ML-KEM hybrid key exchange that OpenSSH now supports. With quantum attacks on ECC being actively researched (see today's arxiv paper), this is immediately actionable hardening you can do in 10 minutes. Do it."
+    },
+    {
+      "title": "Anatomy of Apple's Personal Knowledge Graph — Eighth Rank",
+      "url": "https://8rank.ai/game/apple-intelligence-personal-knowledge-graph",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: security, mac, apple",
+      "blurb": "A deep technical breakdown of how Apple Intelligence builds and queries its on-device personal knowledge graph — what data it indexes, how it stays private via on-device processing, and where the boundaries are. Essential reading for any macOS/iOS developer or privacy-conscious Apple user who wants to understand what Apple Intelligence actually knows about you."
+    },
+    {
+      "title": "macOS 27.3 warnings: Two steps forward and an awkward shuffle back? – Six Colors",
+      "url": "https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Six Colors analyzes the new security warning dialogs in macOS 27.3 — some are clearer and more actionable than before, but others introduce confusing new friction that may train users to dismiss them reflexively. Good companion piece to the Daring Fireball Live Activity coverage and worth reading if you ship Mac software."
+    },
+    {
+      "title": "Postbird — Fast, Open-Source PostgreSQL Client",
+      "url": "https://postbirdapp.com/",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: PostgreSQL",
+      "blurb": "Postbird is a cross-platform PostgreSQL GUI client that launches in under 80ms, uses ~45MB RAM, and ships with a privacy-first local AI SQL assistant. For .NET/backend developers tired of heavyweight database GUIs, this is an immediately usable alternative that keeps your query history off the cloud."
+    },
+    {
+      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs - Dashbit Blog",
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: elixir",
+      "blurb": "Dashbit (the Phoenix/Elixir shop) demonstrates embedding Lean 4 proofs directly into Erlang/Elixir codebases — a nice complement to today's top HN story about Anneal for Rust. Formal verification is having a moment across multiple language ecosystems simultaneously, and this shows the approach is practical enough for production teams."
+    },
+    {
+      "title": "hashman.ca :: Practical recommendations from the NSA cryptography advisory",
+      "url": "https://hashman.ca/nsa-advisory/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: encryption, security, ssh",
+      "blurb": "A crisp, opinionated translation of the NSA's latest cryptography advisory into concrete developer actions: which key types to use, what to drop, and how to configure SSH and TLS today. Pairs perfectly with both the 'internet needs new locks' essay and the post-quantum GitHub SSH guide — this is the checklist to run through after reading those."
+    }
+  ]
+}
