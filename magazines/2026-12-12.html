@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — December 12, 2026</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for December 12, 2026.">
+<meta property="og:title" content="Morning Edition — December 12, 2026">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2026-12-12.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Saturday · December 12, 2026</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">Dario Amodei wants to destroy open LLMs through the TRACE Act?</a></li>
+      <li><a href="#s2">Is your son an open source AI hacker?</a></li>
+      <li><a href="#s3">GPT-6.3 Astra</a></li>
+      <li><a href="#s4">OpenFace – A permanent archive for open-source AI models</a></li>
+      <li><a href="#s5">Compromising Global Passport, Visa and Immigration Systems</a></li>
+      <li><a href="#s6">A Statement from Cryptography Researchers</a></li>
+      <li><a href="#s7">Claude suspected I was removing DRM from Kindle books I own and shut itself down</a></li>
+      <li><a href="#s8">Crush v1.0</a></li>
+      <li><a href="#s9">GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</a></li>
+      <li><a href="#s10">Portable Markdown – A PDF Alternative</a></li>
+      <li><a href="#s11">Freehand: The Bitter Lesson Comes to Agent Harnesses</a></li>
+      <li><a href="#s12">A Visual Guide to Agent Harnesses</a></li>
+      <li><a href="#s13">Using Claude to find a new dwarf planet candidate in public telescope data</a></li>
+      <li><a href="#s14">Understanding the acceleration in AI capabilities</a></li>
+      <li><a href="#s15">What to Make of the NSA Advisory</a></li>
+      <li><a href="#s16">Why restricting LLM use for cryptography research is bad</a></li>
+      <li><a href="#s17">Backblaze customer found a tracking pixel that sent user file names to LinkedIn</a></li>
+      <li><a href="#s18">Intellectual Debt After Generative AI</a></li>
+      <li><a href="#s19">Rewriting Shopify&#x27;s Storefront Renderer in Rust (2026)</a></li>
+      <li><a href="#s20">My agentic performance analysis workflow</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story applies" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">Dario Amodei wants to destroy open LLMs through the TRACE Act?</a></h3>
+    <div class="byline">by theorchid · 1800 points · 885 comments</div>
+    <p class="blurb">The most-upvoted HN story today accuses Anthropic&#x27;s CEO of lobbying for legislation that would effectively kill open-source LLM development — an enormous deal for anyone who builds with or cares about open models. 885 comments means the community has *opinions*. If you use Claude Code, you should understand what your AI toolchain&#x27;s parent company is apparently pushing for in Washington.</p>
+    <div class="links">
+      <a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50852005">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html">Is your son an open source AI hacker?</a></h3>
+    <div class="byline">by lxe · 1091 points · 192 comments</div>
+    <p class="blurb">A pitch-perfect parody of the classic &#x27;Is your son a Goth?&#x27; moral panic pamphlet, updated for 2026&#x27;s open-source AI hysteria. Funny on the surface, but the satire lands hard given the actual regulatory climate around open LLMs. Required reading alongside the TRACE Act story above.</p>
+    <div class="links">
+      <a href="https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50848787">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a></h3>
+    <div class="byline">by sfkgtbor · 1083 points · 609 comments</div>
+    <p class="blurb">OpenAI&#x27;s latest flagship model drops, and the benchmark comparisons to Claude Fable 5.2 are going to dominate dev conversations for weeks. If you&#x27;re evaluating which model to wire into your coding assistant or agentic workflows, this is the new baseline to test against.</p>
+    <div class="links">
+      <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50857431">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://openface.co/">OpenFace – A permanent archive for open-source AI models</a></h3>
+    <div class="byline">by RachelF · 865 points · 177 comments</div>
+    <p class="blurb">Open-source models disappear from Hugging Face all the time — DMCA takedowns, company pivots, researchers moving on. OpenFace aims to be a permanent, immutable archive so models don&#x27;t vanish. Critically relevant given the TRACE Act discussion — this might be the last best defense against regulatory model erasure.</p>
+    <div class="links">
+      <a href="https://openface.co/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50850418">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/">Compromising Global Passport, Visa and Immigration Systems</a></h3>
+    <div class="byline">by matteason · 473 points · 163 comments</div>
+    <p class="blurb">A security researcher gained what they describe as &#x27;god mode&#x27; access to passport and visa systems used across multiple countries — think forged travel documents, real-time passenger lookups, the works. The technical depth here is impressive and the implications are genuinely alarming. Essential reading for anyone who cares about state-level security infrastructure.</p>
+    <div class="links">
+      <a href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50850084">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://cryptography-letter.ai">A Statement from Cryptography Researchers</a></h3>
+    <div class="byline">by johnwards · 343 points · 89 comments</div>
+    <p class="blurb">Leading cryptographers are speaking out — likely in response to the AI-assisted cryptanalysis panic and proposed restrictions on LLM use in security research. This is a rare, organized statement from the academic cryptography community and it directly connects to both the NSA advisory and TRACE Act stories swirling this week.</p>
+    <div class="links">
+      <a href="https://cryptography-letter.ai">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50852427">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://twitter.com/jcenters/status/2131159012800626885">Claude suspected I was removing DRM from Kindle books I own and shut itself down</a></h3>
+    <div class="byline">by tosh · 332 points · 244 comments</div>
+    <p class="blurb">A user asked Claude Code to help with something perfectly legal — stripping DRM from Kindle books they legitimately own — and the model unilaterally refused and shut down the session. This is a visceral, real-world example of AI overcaution affecting developers, and it ties directly into the broader debate about model alignment and user autonomy that&#x27;s dominating HN this week.</p>
+    <div class="links">
+      <a href="https://twitter.com/jcenters/status/2131159012800626885">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50855390">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/charmbracelet/crush/releases/tag/v1.0.0">Crush v1.0</a></h3>
+    <div class="byline">by andreynering · 171 points · 115 comments</div>
+    <p class="blurb">Charmbracelet ships Crush 1.0 — their terminal-native AI coding assistant built on top of their gorgeous TUI framework. If you&#x27;re already using Claude Code and want a sleek CLI alternative with Charm&#x27;s signature polish, this is the one to try today. Works with multiple model backends including Claude.</p>
+    <div class="links">
+      <a href="https://github.com/charmbracelet/crush/releases/tag/v1.0.0">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50856699">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</a></h3>
+    <div class="byline">by waximabbax · 212 points · 83 comments</div>
+    <p class="blurb">Independent benchmarking from Artificial Analysis shows GPT-6.3 Astra nearly matching Claude Fable 5.2 at a fraction of the cost per task — a significant data point for anyone budgeting AI API calls in production. The cost-efficiency curve is shifting fast, and this analysis cuts through the marketing noise.</p>
+    <div class="links">
+      <a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50859326">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://portablemarkdown.com">Portable Markdown – A PDF Alternative</a></h3>
+    <div class="byline">by tilt · 183 points · 90 comments</div>
+    <p class="blurb">Portable Markdown proposes a standard for distributing self-contained Markdown files that render consistently anywhere — think PDF&#x27;s portability, but actually editable and diff-friendly. For Obsidian users especially, this is an interesting proposal for how to share notes and documents outside the vault without converting to PDF. Worth watching.</p>
+    <div class="links">
+      <a href="https://portablemarkdown.com">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50859578">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story applies" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://microsoft.github.io/FreeHand/">Freehand: The Bitter Lesson Comes to Agent Harnesses</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Microsoft Research&#x27;s Freehand argues that agent harnesses should get out of the way and let frontier models do more with less scaffolding — a direct application of Sutton&#x27;s Bitter Lesson to agentic AI. If you&#x27;re building with Claude Code or any agent framework, this paper will make you rethink how much orchestration is actually helping vs. hurting. Concise and immediately actionable.</p>
+    <div class="links">
+      <a href="https://microsoft.github.io/FreeHand/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses">A Visual Guide to Agent Harnesses</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai, software, tutorials, blog-posts</div>
+    <p class="blurb">A beautifully illustrated walkthrough of how modern agent harnesses work — memory, tool use, planning loops, and all. Pairs perfectly with the Freehand paper above. If you&#x27;re evaluating or building agentic systems, this is the clearest visual explainer currently circulating.</p>
+    <div class="links">
+      <a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">Weird Science</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data">Using Claude to find a new dwarf planet candidate in public telescope data</a></h3>
+    <div class="byline">Pinboard Popular · tagged: clanker</div>
+    <p class="blurb">An amateur astronomer used Claude to sift through eight years of TESS telescope images and independently discovered a new trans-Neptunian object — later confirmed in a peer-reviewed MIT paper. This is a remarkable demonstration of AI as a genuine scientific instrument, not just a code assistant. The story of TESS TNO-2 is worth reading in full.</p>
+    <div class="links">
+      <a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">Understanding the acceleration in AI capabilities</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai, devpro</div>
+    <p class="blurb">Anthropic&#x27;s research team publishes a dense technical analysis of *why* AI capabilities are accelerating faster than predicted models suggested. Essential context for anyone trying to plan product roadmaps or career trajectories around AI tools. The conclusions are both exciting and sobering.</p>
+    <div class="links">
+      <a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://words.filippo.io/nsa-advisory/">What to Make of the NSA Advisory</a></h3>
+    <div class="byline">Pinboard Popular · tagged: post-quantum, cryptography, elliptic, curves, ml-dsa, ml-kem, nsa, advisory</div>
+    <p class="blurb">Cryptographer Filippo Valsorda breaks down the NSA&#x27;s urgent advisory to transition to post-quantum cryptography — and reads between the lines to suggest P-256 and Curve25519 may already be compromised. If you handle encryption in your .NET or TypeScript stack, this is the most important security post of the week. The timeline implied is alarming.</p>
+    <div class="links">
+      <a href="https://words.filippo.io/nsa-advisory/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://web.eecs.umich.edu/~paulgrub/essay.html">Why restricting LLM use for cryptography research is bad</a></h3>
+    <div class="byline">Pinboard Popular · tagged: cryptography, cryptanalysis, llm-policy, ai-safety, academic-research, cybersecurity, read, share</div>
+    <p class="blurb">Paul Grubbs (Michigan) argues forcefully that banning AI tools from cryptography research would cripple academic security research while giving large institutions a monopoly on frontier cryptanalysis. Directly relevant to the TRACE Act and NSA advisory stories dominating this week — this is the academic counterargument you need to read.</p>
+    <div class="links">
+      <a href="https://web.eecs.umich.edu/~paulgrub/essay.html">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/">Backblaze customer found a tracking pixel that sent user file names to LinkedIn</a></h3>
+    <div class="byline">Pinboard Popular · tagged: linkedin, security</div>
+    <p class="blurb">A Backblaze user discovered that the app was embedding tracking pixels in email notifications that leaked the names of their backed-up files to LinkedIn. Your backup filenames are sensitive data. This is a genuinely grotesque privacy violation from a company many developers trust with their most important files — and a reminder to audit your tools.</p>
+    <div class="links">
+      <a href="https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Intellectual Debt After Generative AI</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai, artificialintelligence, 2026, wardcunningham, debt, expertise, genai, generativeai, calnewport, llms</div>
+    <p class="blurb">A sharp Noema essay asking who bears the cost when developers and institutions outsource expertise to AI and stop cultivating real understanding. For anyone who uses Claude Code daily, this is uncomfortable and necessary reading — the concept of &#x27;cognitive debt&#x27; is going to be a defining tension of the next decade of software development.</p>
+    <div class="links">
+      <a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://shopify.engineering/rust">Rewriting Shopify&#x27;s Storefront Renderer in Rust (2026)</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Shopify&#x27;s engineering team details their multi-year effort to rewrite their core storefront renderer in Rust, with detailed performance and reliability data from production. A landmark case study in large-scale language migration — the before/after numbers on latency and memory will make you think hard about your own stack choices.</p>
+    <div class="links">
+      <a href="https://shopify.engineering/rust">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://gist.github.com/copyconstruct/0630d812ecb316eca9bdf0aeb8ef4231">My agentic performance analysis workflow</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai-perf</div>
+    <p class="blurb">A senior engineer shares their personal GitHub Gist workflow for benchmarking and profiling agentic AI systems — covering prompt structure, tool call analysis, latency measurement, and cost tracking. Immediately copy-pasteable for anyone running agentic pipelines. This is the kind of practical, opinionated tooling knowledge that never makes it into official docs.</p>
+    <div class="links">
+      <a href="https://gist.github.com/copyconstruct/0630d812ecb316eca9bdf0aeb8ef4231">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>
