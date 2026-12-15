@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-15",
+  "stories": [
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "hn_link": "https://news.ycombinator.com/item?id=50889013",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by dares2573 · 1978 points · 850 comments",
+      "blurb": "DeepSeek drops a new flash model mid-December and the HN crowd goes wild — nearly 2,000 upvotes and 850 comments signals this is a meaningful capability jump, not just a point release. If you're running cost-sensitive AI workflows or experimenting with coding assistants, this is the model to benchmark this week."
+    },
+    {
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "hn_link": "https://news.ycombinator.com/item?id=50888574",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by tadhglewis · 1681 points · 263 comments",
+      "blurb": "A maintainer documents that GitHub Sponsors has been silently withholding thousands of dollars from open-source developers, with no clear resolution path. If you receive or send money through Sponsors, audit your account now — this is a trust and livelihood issue for the entire OSS ecosystem."
+    },
+    {
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "hn_link": "https://news.ycombinator.com/item?id=50895017",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by amima · 1204 points · 1076 comments",
+      "blurb": "OpenAI unveils Skydive, generating the second-largest comment thread of the day — which suggests it's either a breakthrough or a controversy magnet (possibly both). Over a thousand people debating it means you need to form your own opinion fast before the narrative hardens."
+    },
+    {
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "hn_link": "https://news.ycombinator.com/item?id=50896804",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by daRealDodo · 237 points · 75 comments",
+      "blurb": "Researchers demonstrate that the accelerometer built into every MacBook can be used to infer keystrokes with no special permissions required — just motion data. A sobering reminder that side-channel attacks are alive and well in Apple silicon, and worth understanding if you care about macOS security posture."
+    },
+    {
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "hn_link": "https://news.ycombinator.com/item?id=50893491",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by bhrlady · 234 points · 25 comments",
+      "blurb": "An investigative bombshell: a US cybersecurity company whose job is defense quietly supplied exploit code that ended up in the Predator surveillance toolkit. The blurring of commercial security research and state-level spyware is now impossible to ignore."
+    },
+    {
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "hn_link": "https://news.ycombinator.com/item?id=50895210",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by MrLokans · 223 points · 78 comments",
+      "blurb": "A developer's first-person account of getting compromised and the concrete hardening steps they took afterward. Directly actionable — covers SSH keys, secrets management, and local environment hygiene that most devs only think about after the fact."
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "hn_link": "https://news.ycombinator.com/item?id=50899404",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by bigwheels · 302 points · 139 comments",
+      "blurb": "Simon Willison puts GPT-6.3 Astra through its paces and finds it genuinely impressive for creative generation tasks — video and 3D in particular. If you've been waiting for the moment AI coding assistants get a serious upgrade in visual/creative output, this is the benchmark to read."
+    },
+    {
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "hn_link": "https://news.ycombinator.com/item?id=50892409",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by bilsbie · 461 points · 94 comments",
+      "blurb": "The TRACE Act would require identity verification before accessing open-weight AI models — a direct threat to local LLM workflows, privacy-focused AI use, and open-source development. If you run Ollama or build with open models, this legislation affects you directly."
+    },
+    {
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "hn_link": "https://news.ycombinator.com/item?id=50895419",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "by steveklabnik · 268 points · 79 comments",
+      "blurb": "Oxide publishes their internal RFD on how they run technical reviews — a detailed, process-minded take from a team known for engineering rigor. Worth reading for anyone who wants to build a culture of thoughtful code review rather than rubber-stamping."
+    },
+    {
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "hn_link": "https://news.ycombinator.com/item?id=50893169",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by asdfologist · 467 points · 230 comments",
+      "blurb": "Google officially launches Gemini Agent, its answer to the growing agentic AI landscape. With Claude Code and Cursor already in your stack, this is the competitive context you need to understand — Google is coming for the same developer workflow."
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra, our new flagship model for your hardest work (OpenAI, Dec 12 2026)",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: XDN, Foundation-Models, Economy",
+      "blurb": "The official launch post for GPT-6.3 Astra, OpenAI's new flagship that reportedly tops Terminal-Bench 4.1 above Gemini 4 Neon and Claude Fable 5.2 at a tenth of the cost per task. Coding-heavy benchmarks front and center — this is the model every developer needs to evaluate against their current stack."
+    },
+    {
+      "title": "My Complete Agentic Development Setup - YouTube",
+      "url": "https://www.youtube.com/watch?v=OYc69C33No8",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: to_share, agentic, claude, cursor, t3-code, arcade-mcp, pstack-framework",
+      "blurb": "A thorough video tour of a harness-agnostic agentic dev workflow using Claude, Cursor, parallel worktrees, and multi-model roles — exactly the kind of setup a Claude Code user will want to compare against their own. The P-Stack playbooks concept alone is worth 20 minutes of your morning."
+    },
+    {
+      "title": "Rewriting Shopify's Storefront Renderer in Rust (2026) - Shopify",
+      "url": "https://shopify.engineering/rust",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Shopify details how they rewrote their high-traffic storefront renderer in Rust and what they learned at scale. A must-read case study for anyone weighing a Rust migration or curious how big engineering teams manage language transitions in production."
+    },
+    {
+      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video — keys decrypt HDCP 2.x protected HDMI video; revoking them could cut off owners of up to 303 models | Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: video, encryption",
+      "blurb": "An AI agent reverse-engineered HDCP 2.x private keys straight out of monitor firmware, breaking the DRM scheme that protects 4K Netflix streams across hundreds of monitor models. Revoking the keys would brick 303 monitor models — a spectacular illustration of how AI-assisted security research escalates quickly."
+    },
+    {
+      "title": "The Last Human Release of SQLite | HackerNoon",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: sqlite, history",
+      "blurb": "A reflective piece on what it means when SQLite — arguably the most deployed software in history — crosses the threshold where AI writes more code than humans. A milestone story for anyone who cares about the soul of open-source software."
+    },
+    {
+      "title": "OpenMono: a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.",
+      "url": "https://github.com/anomalyco/openmono",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: typography, opensource, programming",
+      "blurb": "A new open-source monospace font family purpose-built for code and terminals — 90 styles, code ligatures, and a permissive SIL OFL 1.1 license. If you're a developer who cares about their editor aesthetics (and who doesn't), this belongs in your font rotation immediately."
+    },
+    {
+      "title": "Nyala",
+      "url": "https://nyala.wimpys.world/",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: browser, chrome, remote, ssh, terminal, web",
+      "blurb": "Nyala is a full-fidelity web browser that runs inside your terminal, using headless Chromium over the Chrome DevTools Protocol and rendering via Kitty, iTerm2, or Sixel. A genuinely novel tool for developers who live in the terminal and want to browse or debug without leaving it."
+    },
+    {
+      "title": "Use NotePlan as your AI's brain with playbook and wiki notes",
+      "url": "https://www.youtube.com/watch?v=GOVGnSnetnQ",
+      "category": "New Apple apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "A practical walkthrough of using NotePlan — a macOS/iOS markdown note-taking app — as a persistent context layer for Claude, so you stop re-explaining your project setup every session. For anyone who uses Obsidian or similar tools, this is a directly comparable workflow worth stealing."
+    },
+    {
+      "title": "Offidia: A complete note-taking app in a single HTML file. Your notes, the viewer and the editor travel together.",
+      "url": "https://github.com/cr545l/offidia",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: javascript, opensource, notepad, simplicity, minimalism, productivity, selfhosted, onlinetools, free",
+      "blurb": "Offidia bundles a note-taking app — editor, viewer, and all your notes — into a single self-contained HTML file that you can carry anywhere. For an Obsidian user curious about ultra-minimal alternatives or offline-first tools, this is a fascinating design experiment worth bookmarking."
+    },
+    {
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot - Quesma Blog",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "category": "Creative software",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: XDN, Applied-AI, AI-Art-Research, Watching",
+      "blurb": "A developer used voice-driven Codex prompts, OpenStreetMap, Blender, and Three.js to build a 144 km² browser game of their Polish hometown — and a thousand locals played it in the first week. It's a dazzling proof-of-concept for AI-assisted creative coding and what one person with the right tools can ship."
+    }
+  ]
+}

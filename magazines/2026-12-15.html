@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — December 15, 2026</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for December 15, 2026.">
+<meta property="og:title" content="Morning Edition — December 15, 2026">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2026-12-15.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Tuesday · December 15, 2026</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">DeepSeek-v4.1-Flash-1214</a></li>
+      <li><a href="#s2">GitHub Sponsors is still not paying thousands of dollars to open source devs</a></li>
+      <li><a href="#s3">Skydive</a></li>
+      <li><a href="#s4">MacBooks can feel what you type: read keystrokes from the built-in motion sensor</a></li>
+      <li><a href="#s5">US cybersecurity firm Kryptos Logic provided code which powered Predator spyware</a></li>
+      <li><a href="#s6">I got hacked and now treat local security with more care</a></li>
+      <li><a href="#s7">GPT-6.3 Astra is a beast at video creation and 3D modeling</a></li>
+      <li><a href="#s8">Tell Congress: No ID Checks for Open Models</a></li>
+      <li><a href="#s9">Technical Review at Oxide</a></li>
+      <li><a href="#s10">Gemini Agent</a></li>
+      <li><a href="#s11">Introducing GPT‑6.3 Astra, our new flagship model for your hardest work (OpenAI, Dec 12 2026)</a></li>
+      <li><a href="#s12">My Complete Agentic Development Setup - YouTube</a></li>
+      <li><a href="#s13">Rewriting Shopify&#x27;s Storefront Renderer in Rust (2026) - Shopify</a></li>
+      <li><a href="#s14">AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video — keys decrypt HDCP 2.x protected HDMI video; revoking them could cut off owners of up to 303 models | Tom&#x27;s Hardware</a></li>
+      <li><a href="#s15">The Last Human Release of SQLite | HackerNoon</a></li>
+      <li><a href="#s16">OpenMono: a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.</a></li>
+      <li><a href="#s17">Nyala</a></li>
+      <li><a href="#s18">Use NotePlan as your AI&#x27;s brain with playbook and wiki notes</a></li>
+      <li><a href="#s19">Offidia: A complete note-taking app in a single HTML file. Your notes, the viewer and the editor travel together.</a></li>
+      <li><a href="#s20">I turned my hometown into a 144 km² open world by talking to an old Echo Dot - Quesma Blog</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story applies" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek-v4.1-Flash-1214</a></h3>
+    <div class="byline">by dares2573 · 1978 points · 850 comments</div>
+    <p class="blurb">DeepSeek drops a new flash model mid-December and the HN crowd goes wild — nearly 2,000 upvotes and 850 comments signals this is a meaningful capability jump, not just a point release. If you&#x27;re running cost-sensitive AI workflows or experimenting with coding assistants, this is the model to benchmark this week.</p>
+    <div class="links">
+      <a href="https://api-docs.deepseek.com/zh-cn/updates/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50889013">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://tadhglewis.dev/github-sponsors-not-paid/">GitHub Sponsors is still not paying thousands of dollars to open source devs</a></h3>
+    <div class="byline">by tadhglewis · 1681 points · 263 comments</div>
+    <p class="blurb">A maintainer documents that GitHub Sponsors has been silently withholding thousands of dollars from open-source developers, with no clear resolution path. If you receive or send money through Sponsors, audit your account now — this is a trust and livelihood issue for the entire OSS ecosystem.</p>
+    <div class="links">
+      <a href="https://tadhglewis.dev/github-sponsors-not-paid/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50888574">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://openai.com/index/meet-skydive/">Skydive</a></h3>
+    <div class="byline">by amima · 1204 points · 1076 comments</div>
+    <p class="blurb">OpenAI unveils Skydive, generating the second-largest comment thread of the day — which suggests it&#x27;s either a breakthrough or a controversy magnet (possibly both). Over a thousand people debating it means you need to form your own opinion fast before the narrative hardens.</p>
+    <div class="links">
+      <a href="https://openai.com/index/meet-skydive/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50895017">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/ds-kimi/keytremor">MacBooks can feel what you type: read keystrokes from the built-in motion sensor</a></h3>
+    <div class="byline">by daRealDodo · 237 points · 75 comments</div>
+    <p class="blurb">Researchers demonstrate that the accelerometer built into every MacBook can be used to infer keystrokes with no special permissions required — just motion data. A sobering reminder that side-channel attacks are alive and well in Apple silicon, and worth understanding if you care about macOS security posture.</p>
+    <div class="links">
+      <a href="https://github.com/ds-kimi/keytremor">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50896804">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://www.lighthousereports.com/investigation/hidden-exploits/">US cybersecurity firm Kryptos Logic provided code which powered Predator spyware</a></h3>
+    <div class="byline">by bhrlady · 234 points · 25 comments</div>
+    <p class="blurb">An investigative bombshell: a US cybersecurity company whose job is defense quietly supplied exploit code that ended up in the Predator surveillance toolkit. The blurring of commercial security research and state-level spyware is now impossible to ignore.</p>
+    <div class="links">
+      <a href="https://www.lighthousereports.com/investigation/hidden-exploits/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50893491">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://mrlokans.work/posts/towards-a-more-secure-local-environment/">I got hacked and now treat local security with more care</a></h3>
+    <div class="byline">by MrLokans · 223 points · 78 comments</div>
+    <p class="blurb">A developer&#x27;s first-person account of getting compromised and the concrete hardening steps they took afterward. Directly actionable — covers SSH keys, secrets management, and local environment hygiene that most devs only think about after the fact.</p>
+    <div class="links">
+      <a href="https://mrlokans.work/posts/towards-a-more-secure-local-environment/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50895210">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">GPT-6.3 Astra is a beast at video creation and 3D modeling</a></h3>
+    <div class="byline">by bigwheels · 302 points · 139 comments</div>
+    <p class="blurb">Simon Willison puts GPT-6.3 Astra through its paces and finds it genuinely impressive for creative generation tasks — video and 3D in particular. If you&#x27;ve been waiting for the moment AI coding assistants get a serious upgrade in visual/creative output, this is the benchmark to read.</p>
+    <div class="links">
+      <a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50899404">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://osaidefense.org/campaigns/stop-the-trace-act/">Tell Congress: No ID Checks for Open Models</a></h3>
+    <div class="byline">by bilsbie · 461 points · 94 comments</div>
+    <p class="blurb">The TRACE Act would require identity verification before accessing open-weight AI models — a direct threat to local LLM workflows, privacy-focused AI use, and open-source development. If you run Ollama or build with open models, this legislation affects you directly.</p>
+    <div class="links">
+      <a href="https://osaidefense.org/campaigns/stop-the-trace-act/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50892409">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://rfd.shared.oxide.computer/rfd/0801">Technical Review at Oxide</a></h3>
+    <div class="byline">by steveklabnik · 268 points · 79 comments</div>
+    <p class="blurb">Oxide publishes their internal RFD on how they run technical reviews — a detailed, process-minded take from a team known for engineering rigor. Worth reading for anyone who wants to build a culture of thoughtful code review rather than rubber-stamping.</p>
+    <div class="links">
+      <a href="https://rfd.shared.oxide.computer/rfd/0801">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50895419">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://gemini.google/overview/agent/">Gemini Agent</a></h3>
+    <div class="byline">by asdfologist · 467 points · 230 comments</div>
+    <p class="blurb">Google officially launches Gemini Agent, its answer to the growing agentic AI landscape. With Claude Code and Cursor already in your stack, this is the competitive context you need to understand — Google is coming for the same developer workflow.</p>
+    <div class="links">
+      <a href="https://gemini.google/overview/agent/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50893169">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story applies" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://openai.com/index/introducing-gpt-6-3-astra/">Introducing GPT‑6.3 Astra, our new flagship model for your hardest work (OpenAI, Dec 12 2026)</a></h3>
+    <div class="byline">Pinboard Popular · tagged: XDN, Foundation-Models, Economy</div>
+    <p class="blurb">The official launch post for GPT-6.3 Astra, OpenAI&#x27;s new flagship that reportedly tops Terminal-Bench 4.1 above Gemini 4 Neon and Claude Fable 5.2 at a tenth of the cost per task. Coding-heavy benchmarks front and center — this is the model every developer needs to evaluate against their current stack.</p>
+    <div class="links">
+      <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.youtube.com/watch?v=OYc69C33No8">My Complete Agentic Development Setup - YouTube</a></h3>
+    <div class="byline">Pinboard Popular · tagged: to_share, agentic, claude, cursor, t3-code, arcade-mcp, pstack-framework</div>
+    <p class="blurb">A thorough video tour of a harness-agnostic agentic dev workflow using Claude, Cursor, parallel worktrees, and multi-model roles — exactly the kind of setup a Claude Code user will want to compare against their own. The P-Stack playbooks concept alone is worth 20 minutes of your morning.</p>
+    <div class="links">
+      <a href="https://www.youtube.com/watch?v=OYc69C33No8">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://shopify.engineering/rust">Rewriting Shopify&#x27;s Storefront Renderer in Rust (2026) - Shopify</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Shopify details how they rewrote their high-traffic storefront renderer in Rust and what they learned at scale. A must-read case study for anyone weighing a Rust migration or curious how big engineering teams manage language transitions in production.</p>
+    <div class="links">
+      <a href="https://shopify.engineering/rust">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models">AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video — keys decrypt HDCP 2.x protected HDMI video; revoking them could cut off owners of up to 303 models | Tom&#x27;s Hardware</a></h3>
+    <div class="byline">Pinboard Popular · tagged: video, encryption</div>
+    <p class="blurb">An AI agent reverse-engineered HDCP 2.x private keys straight out of monitor firmware, breaking the DRM scheme that protects 4K Netflix streams across hundreds of monitor models. Revoking the keys would brick 303 monitor models — a spectacular illustration of how AI-assisted security research escalates quickly.</p>
+    <div class="links">
+      <a href="https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://hackernoon.com/the-last-human-release-of-sqlite">The Last Human Release of SQLite | HackerNoon</a></h3>
+    <div class="byline">Pinboard Popular · tagged: sqlite, history</div>
+    <p class="blurb">A reflective piece on what it means when SQLite — arguably the most deployed software in history — crosses the threshold where AI writes more code than humans. A milestone story for anyone who cares about the soul of open-source software.</p>
+    <div class="links">
+      <a href="https://hackernoon.com/the-last-human-release-of-sqlite">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/anomalyco/openmono">OpenMono: a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.</a></h3>
+    <div class="byline">Pinboard Popular · tagged: typography, opensource, programming</div>
+    <p class="blurb">A new open-source monospace font family purpose-built for code and terminals — 90 styles, code ligatures, and a permissive SIL OFL 1.1 license. If you&#x27;re a developer who cares about their editor aesthetics (and who doesn&#x27;t), this belongs in your font rotation immediately.</p>
+    <div class="links">
+      <a href="https://github.com/anomalyco/openmono">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://nyala.wimpys.world/">Nyala</a></h3>
+    <div class="byline">Pinboard Popular · tagged: browser, chrome, remote, ssh, terminal, web</div>
+    <p class="blurb">Nyala is a full-fidelity web browser that runs inside your terminal, using headless Chromium over the Chrome DevTools Protocol and rendering via Kitty, iTerm2, or Sixel. A genuinely novel tool for developers who live in the terminal and want to browse or debug without leaving it.</p>
+    <div class="links">
+      <a href="https://nyala.wimpys.world/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">New Apple apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.youtube.com/watch?v=GOVGnSnetnQ">Use NotePlan as your AI&#x27;s brain with playbook and wiki notes</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">A practical walkthrough of using NotePlan — a macOS/iOS markdown note-taking app — as a persistent context layer for Claude, so you stop re-explaining your project setup every session. For anyone who uses Obsidian or similar tools, this is a directly comparable workflow worth stealing.</p>
+    <div class="links">
+      <a href="https://www.youtube.com/watch?v=GOVGnSnetnQ">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/cr545l/offidia">Offidia: A complete note-taking app in a single HTML file. Your notes, the viewer and the editor travel together.</a></h3>
+    <div class="byline">Pinboard Popular · tagged: javascript, opensource, notepad, simplicity, minimalism, productivity, selfhosted, onlinetools, free</div>
+    <p class="blurb">Offidia bundles a note-taking app — editor, viewer, and all your notes — into a single self-contained HTML file that you can carry anywhere. For an Obsidian user curious about ultra-minimal alternatives or offline-first tools, this is a fascinating design experiment worth bookmarking.</p>
+    <div class="links">
+      <a href="https://github.com/cr545l/offidia">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">Creative software</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/">I turned my hometown into a 144 km² open world by talking to an old Echo Dot - Quesma Blog</a></h3>
+    <div class="byline">Pinboard Popular · tagged: XDN, Applied-AI, AI-Art-Research, Watching</div>
+    <p class="blurb">A developer used voice-driven Codex prompts, OpenStreetMap, Blender, and Three.js to build a 144 km² browser game of their Polish hometown — and a thousand locals played it in the first week. It&#x27;s a dazzling proof-of-concept for AI-assisted creative coding and what one person with the right tools can ship.</p>
+    <div class="links">
+      <a href="https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>
