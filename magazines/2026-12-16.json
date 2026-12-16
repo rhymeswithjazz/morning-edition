@@ -2,174 +2,174 @@
   "date": "2026-12-16",
   "stories": [
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "hn_link": "https://news.ycombinator.com/item?id=50906571",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "hn_link": "https://news.ycombinator.com/item?id=50914441",
       "category": "Privacy & Security",
       "applies": true,
-      "byline": "by edent · 1864 points · 955 comments",
-      "blurb": "A security researcher publicly dropped a full iOS zero-day exploit after Apple went radio-silent on the disclosure. With 955 comments, this is the conversation of the day — and a damning indictment of Apple's bug bounty responsiveness. If you're in the Apple ecosystem, you'll want to know exactly what this does."
+      "byline": "by notfried · 440 points · 264 comments",
+      "blurb": "Krebs argues that AI-powered attack tools are finally cashing in on years of accumulated technical debt — sloppy authentication, unpatched libraries, legacy APIs — at a scale and speed humans never could. This is the security equivalent of compound interest going negative. If you have tech debt in production, this is your wake-up call."
     },
     {
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "hn_link": "https://news.ycombinator.com/item?id=50909348",
-      "category": "Dev Tools",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "hn_link": "https://news.ycombinator.com/item?id=50921547",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by acossta · 407 points · 192 comments",
+      "blurb": "Google unveils Gemini Titanium, a frontier model aimed specifically at cyber defense — think automated vulnerability analysis, threat intelligence, and incident response at model scale. Pairing this with the Allstate AI-attack story below paints a vivid picture of the AI arms race in security. Worth watching if you're building anything customer-facing."
+    },
+    {
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "hn_link": "https://news.ycombinator.com/item?id=50917360",
+      "category": "Creative Software",
       "applies": false,
-      "byline": "by aghuang · 641 points · 247 comments",
-      "blurb": "comma.ai's open-source driver assistance system hits 1.0 after years of development — a genuine milestone for open-source autonomy. The 1.0 tag signals API stability and production-readiness for the thousands of cars already running it. A remarkable piece of engineering that democratizes ADAS research."
+      "byline": "by Ericuka · 383 points · 75 comments",
+      "blurb": "Drop-dead gorgeous real-time volumetric cloud rendering running entirely in WebGL 2 — no native app, no GPU cluster, just your browser tab. The technique is a masterclass in raymarching and noise functions. Open it on a big monitor and watch the HN comment thread for the shader breakdown."
     },
     {
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "hn_link": "https://news.ycombinator.com/item?id=50906074",
-      "category": "AI Tools",
-      "applies": true,
-      "byline": "by akapadia4 · 584 points · 425 comments",
-      "blurb": "The thread everyone in AI-assisted development is quietly thinking about: are we atrophying our problem-solving muscles by leaning on LLMs? 425 comments of genuine introspection from developers on maintaining sharp thinking in the age of coding assistants. Directly relevant if you live in Claude Code all day."
-    },
-    {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "hn_link": "https://news.ycombinator.com/item?id=50913048",
-      "category": "AI Tools",
-      "applies": true,
-      "byline": "by blueSky1989 · 408 points · 185 comments",
-      "blurb": "A coalition of researchers and orgs is pushing back against potential legislation that could restrict open-weight AI models. If you build with local LLMs or care about model sovereignty, this fight directly affects your toolchain. Worth reading and signing if you agree."
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "hn_link": "https://news.ycombinator.com/item?id=50905666",
-      "category": "AI Tools",
-      "applies": true,
-      "byline": "by technics256 · 354 points · 120 comments",
-      "blurb": "The Go team reflects on how LLM-generated contributions are changing the open-source contribution landscape — quality signals, review burden, and what it means for maintainers. A thoughtful first-party perspective on a problem every major project is quietly wrestling with. Pairs perfectly with the 'vibecoded tools' thread below."
-    },
-    {
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "hn_link": "https://news.ycombinator.com/item?id=50910525",
-      "category": "Privacy & Security",
-      "applies": true,
-      "byline": "by sklargh · 343 points · 100 comments",
-      "blurb": "HN is raging over Health100's privacy policy, which apparently reads like a data-broker's wishlist wrapped in health-app UX. Personal health records are the most sensitive data there is — 100 comments dissecting what this policy actually permits are worth your time before recommending any health app to anyone."
-    },
-    {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "hn_link": "https://news.ycombinator.com/item?id=50912948",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "hn_link": "https://news.ycombinator.com/item?id=50921426",
       "category": "Privacy & Security",
       "applies": false,
-      "byline": "by zdw · 269 points · 52 comments",
-      "blurb": "Rtings caught a TV manufacturer shipping firmware that detects when it's being benchmarked and boosts performance — a Volkswagen emissions moment for consumer displays. This is a devastating find for anyone who trusts third-party hardware reviews, and raises real questions about firmware-level deception."
+      "byline": "by malshe · 329 points · 112 comments",
+      "blurb": "The FTC lands a $1B settlement against Google over AI features pushed into school products without adequate consent controls. The opt-out provision for schools is the real headline — it sets a precedent for how AI mode defaults will be regulated going forward. Education-tech implications ripple well beyond Google Workspace."
     },
     {
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "url": "https://news.ycombinator.com/item?id=50908326",
-      "hn_link": "https://news.ycombinator.com/item?id=50908326",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "hn_link": "https://news.ycombinator.com/item?id=50914594",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by vedanshbhartia · 246 points · 101 comments",
+      "blurb": "A preprint claims a sub-exponential algorithm for the elliptic curve discrete log problem — the mathematical bedrock of ECDSA and TLS as we know it. If this holds up under peer review, it's a potential cryptopocalypse for ECC-based security. Read the HN thread for expert skepticism and context before panicking."
+    },
+    {
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "hn_link": "https://news.ycombinator.com/item?id=50917420",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by meysamazad · 101 points · 25 comments",
+      "blurb": "Troy Hunt launches Pwned Rewind, a year-in-review feature for HaveIBeenPwned that shows you a timeline of every breach your email has appeared in. It's immediately actionable: scroll your history, audit which passwords you've actually rotated, and spot patterns in what data keeps leaking. This is the kind of privacy tool you send to family members."
+    },
+    {
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "hn_link": "https://news.ycombinator.com/item?id=50920909",
       "category": "AI Tools",
       "applies": true,
-      "byline": "by ex-aws-dude · 251 points · 229 comments",
-      "blurb": "A surprisingly candid thread on what happens when AI-generated internal tooling proliferates across a team — debugging mystery code, trust issues, and the hidden maintenance tax. If you're in a team where Claude Code is shipping PRs, this is essential reading."
+      "byline": "by alfanick · 234 points · 71 comments",
+      "blurb": "Opensky is an open-source computer-use agent that lets you point any LLM at your screen and let it click around — a self-hostable answer to OpenAI's Skydive. For Claude Code users curious about agentic desktop automation without vendor lock-in, this is worth cloning today. The fact it hit 234 points suggests real developer appetite for an open alternative."
     },
     {
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "hn_link": "https://news.ycombinator.com/item?id=50911482",
-      "category": "AI Tools",
-      "applies": true,
-      "byline": "by ravenical · 246 points · 85 comments",
-      "blurb": "Google drops a sequel to its Gemini model reasoning benchmark series, pushing the frontier on multi-step decision tasks. Worth a close read if you're evaluating which LLM backbone to wire into your agent workflows. The benchmark methodology itself is as interesting as the results."
-    },
-    {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "hn_link": "https://news.ycombinator.com/item?id=50906767",
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "hn_link": "https://news.ycombinator.com/item?id=50918356",
       "category": "Dev Tools",
       "applies": true,
-      "byline": "by jo3_l · 175 points · 105 comments",
-      "blurb": "A developer traces exactly why importing the Anthropic or OpenAI Go SDKs turns a small binary into a 75 MB monster — and what you can do about it. Practical, well-documented investigation with real solutions. Required reading if you're shipping AI-integrated Go services."
+      "byline": "by reimertz · 220 points · 87 comments",
+      "blurb": "Ubiquiti drops a hardware KVM integrated into the UniFi ecosystem — out-of-band access to any machine on your network, BIOS-level, with no software agent on the target. For home-lab developers who already run UniFi switches this is an obvious buy. Competes directly with JetKVM but stays inside a familiar management UI."
     },
     {
-      "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
-      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "hn_link": "https://news.ycombinator.com/item?id=50920167",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "by frizlab · 266 points · 101 comments",
+      "blurb": "Apple officially announces an expanded Micron deal to source US-fabricated LPDDR memory — this is the supply-chain story behind future Apple Silicon chips and the unified memory architecture that makes M-series Macs so fast. For anyone building on macOS, understanding where the RAM comes from matters more than it used to in a tariff-volatile world."
+    },
+    {
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "hn_link": "https://news.ycombinator.com/item?id=50922254",
       "category": "AI Tools",
-      "applies": false,
-      "byline": "Pinboard Popular · tagged: Facebook, Books, Harm, Archive, AI, LLM, Technofeudalism",
-      "blurb": "404 Media reveals internal Meta plans to physically acquire and destroy books after scanning them — essentially a laundering scheme to avoid leaving a paper trail of copyright infringement at scale. The story is as alarming as it sounds, and the legal implications for training data sourcing are enormous."
+      "applies": true,
+      "byline": "by danvdb · 84 points · 26 comments",
+      "blurb": "Requesty's coding benchmark puts the new DeepSeek Flash model ahead of Anthropic's Sonnet 5.5 and OpenAI's GPT-6 Astra — remarkable given its size and cost. For Claude Code users, this is the kind of data point that shapes which model you reach for in your coding assistant config. Take third-party benchmarks with a grain of salt, but the trend is real."
     },
     {
-      "title": "Private Cloud Compute charts a narrow path to preserve privacy",
-      "url": "https://sixcolors.com/post/2026/12/private-cloud-compute-charts-a-narrow-path-to-preserve-privacy/",
+      "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: automation",
+      "blurb": "Freefall is a voice-driven screen agent for macOS that listens to your commands and operates your UI — think Skydive but open-source, model-agnostic, and running locally on your Mac. It's the most Apple-native answer to computer-use agents yet. If you're already using Claude Code for coding tasks, Freefall extends that agentic loop to your entire desktop."
+    },
+    {
+      "title": "Evidence from scaling agents at Anthropic Anthropic",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: GenAI, AI.agent, Anthropic",
+      "blurb": "Anthropic's research institute publishes empirical findings on how agent performance scales with compute, context length, and tool use — straight from the team that builds Claude. This is required reading if you're designing multi-step AI workflows or evaluating whether bigger models actually help in agentic settings. Dense but authoritative."
+    },
+    {
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, loop",
+      "blurb": "A thoughtful framework for designing reliable agent feedback loops — covering how to structure observations, actions, and termination conditions so your AI loops don't spin out or silently fail. Directly applicable if you're building agentic pipelines on top of Claude or any LLM. The principles are language-agnostic but the examples skew TypeScript-friendly."
+    },
+    {
+      "title": "https://appleinsider.com/articles/26/12/14/hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox",
+      "url": "https://appleinsider.com/articles/26/12/14/hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox",
       "category": "Privacy & Security",
       "applies": true,
       "byline": "Pinboard Popular · tagged: untagged",
-      "blurb": "Jason Snell at Six Colors digs into Apple's Private Cloud Compute architecture and whether it actually delivers on its privacy promises. This is the clearest lay-analysis of PCC's technical constraints yet — essential context for anyone in the Apple ecosystem who is thinking about where their Siri/AI queries actually go."
+      "blurb": "AppleInsider reports on 'hotd0g', a newly disclosed exploit that allows malicious iOS apps to escape Apple's sandbox — a serious threat to the security model iPhone users rely on. Apple's sandbox is the cornerstone of its privacy pitch; a working breakout is a big deal. Patch your devices and audit any sideloaded or enterprise-signed apps immediately."
     },
     {
-      "title": "How to set up a Mac mini or Mac Studio as a 24/7 home server for AI agents",
-      "url": "https://flaviocopes.com/mac-mini-agent-server/",
+      "title": "Khua Player — A media player built for speed",
+      "url": "https://khua.app/",
       "category": "New Apple Apps",
       "applies": true,
-      "byline": "Pinboard Popular · tagged: mac, ai",
-      "blurb": "A practical step-by-step guide to turning a Mac mini or Mac Studio into an always-on AI agent host — covering wake settings, SSH, Ollama, and agent scheduling. If you want a local AI server that fits in the Apple ecosystem and respects your privacy, this is the how-to you've been waiting for."
+      "byline": "Pinboard Popular · tagged: macos, video, player",
+      "blurb": "Khua is a fast, open-source media player for Apple Silicon Macs that handles damaged or partially-downloaded files, adds Motion+ and Brightness+ enhancement, and bakes in on-device subtitle generation. It's the IINA successor Apple Silicon deserves — native, lean, and built for the M-series performance envelope. Free and worth installing today."
     },
     {
-      "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤 | tonkotsuboy_com - Speaker Deck",
-      "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+      "title": "P-384 certificates from Let's Encrypt, client by client",
+      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: development, tool, tutorial, tools, certificates",
+      "blurb": "A practical guide to requesting P-384 ECC certificates from Let's Encrypt and which HTTP clients actually support them — timely given today's ECDLP preprint news. P-384 offers a bigger security margin than P-256 and is already supported by modern TLS stacks. This is an actionable ops upgrade you can ship before EOD."
+    },
+    {
+      "title": "PromptHub: An all-in-one AI toolbox for prompt, agent, and skills management.",
+      "url": "https://github.com/legeling/PromptHub",
       "category": "AI Tools",
       "applies": true,
-      "byline": "Pinboard Popular · tagged: untagged",
-      "blurb": "A Japanese engineer's Speaker Deck talk on strategies for humans to understand and review the flood of PRs Claude Code generates. Even without fluent Japanese, the diagrams and workflow patterns are legible — and the problem of reviewing AI-generated code at volume is immediately relevant to anyone using Claude Code heavily."
+      "byline": "Pinboard Popular · tagged: ai, llm, prompt-engineering, toolkit, programming, productivity, simplicity, minimalism, opensource",
+      "blurb": "PromptHub is an open-source desktop app for managing prompts, agent skills, and reusable AI assets with cloud sync, versioning, and one-click distribution. If you're maintaining a library of Claude prompts across projects, this fills the Obsidian-shaped hole for AI workflow assets. Pairs naturally with Claude Code and any multi-model setup."
     },
     {
-      "title": "Unblocking Code Review with Claude Managed Agents | Claude Cookbook",
-      "url": "https://platform.claude.com/cookbook/managed-agents-cma-review-pull-requests",
-      "category": "AI Tools",
-      "applies": true,
-      "byline": "Pinboard Popular · tagged: untagged",
-      "blurb": "Official Anthropic cookbook recipe for using Claude Managed Agents to automate and unblock PR review workflows. A concrete, copy-paste-ready pattern for integrating Claude into your team's code review pipeline — directly actionable for anyone already on Claude Code."
-    },
-    {
-      "title": "State of AI 2026 | OpenRouter",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "category": "AI Tools",
-      "applies": true,
-      "byline": "Pinboard Popular · tagged: lup",
-      "blurb": "OpenRouter crunches 3.1 quadrillion tokens of routing data to produce the definitive usage breakdown of the AI model landscape in 2026. Which models are actually being used for coding vs. chat vs. agents? This data-rich report cuts through the marketing noise with real adoption numbers."
-    },
-    {
-      "title": "GitHub - github/spec-kit: 💫 Toolkit to help you get started with Spec-Driven Development",
-      "url": "https://github.com/github/spec-kit",
+      "title": "automatically verifying software via loops of agony",
+      "url": "https://ghuntley.com/agony/",
       "category": "Dev Tools",
       "applies": true,
-      "byline": "Pinboard Popular · tagged: ai, llm, development, dev, tools, spec, sdd, software",
-      "blurb": "GitHub's own toolkit for Spec-Driven Development — writing detailed specs before coding so LLMs (and humans) build the right thing. This is the missing workflow layer for AI-assisted development, and coming from GitHub itself it's likely to become the standard. Try it today with your next feature."
+      "byline": "Pinboard Popular · tagged: testing, author:geoff_huntley, quickcheck, formal-verification, property-based-testing, antithesis, blogs, year:2026",
+      "blurb": "Geoff Huntley's deep dive into combining property-based testing (QuickCheck-style) with formal verification — specifically why falsification via random testing is an indispensable companion to proof systems. For .NET developers, this connects directly to tools like FsCheck and the broader question of when to test vs. prove. One of the more intellectually honest dev posts of the year."
     },
     {
-      "title": "Apple is delaying Siri Recap and Live Rewind | The Verge",
-      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "category": "New Apple Apps",
+      "title": "JetKVM - Control any computer remotely",
+      "url": "https://jetkvm.com/",
+      "category": "Dev Tools",
       "applies": true,
-      "byline": "Pinboard Popular · tagged: untagged",
-      "blurb": "Apple is pushing back two of its most anticipated AI-adjacent Siri features — Recap and Live Rewind — with no new ship date given. For Apple ecosystem power users who've been holding their breath for smarter Siri, this is a cold splash of water. The delay pattern is becoming a story in itself."
+      "byline": "Pinboard Popular · tagged: hardware, kvm, network",
+      "blurb": "JetKVM is a compact, affordable hardware KVM-over-IP device — plug it into any machine's USB and HDMI ports and get BIOS-level remote access from anywhere. While Ubiquiti's UniFi KVM targets existing UniFi users, JetKVM works with any machine on any network with no ecosystem lock-in. At its price point, every home-lab deserves one."
     },
     {
-      "title": "TinyHand: a tiny hand pointer for your Mac",
-      "url": "https://tinyhand.app/",
-      "category": "New Apple Apps",
-      "applies": true,
-      "byline": "Pinboard Popular · tagged: pointer, hand, presentation, demo, app, osx, stick",
-      "blurb": "TinyHand puts a cartoon hand-on-a-stick cursor on your Mac screen that taps when you click and draws when you drag — perfect for screen recordings, demos, and video calls. Free, open source, 37 pointer styles. This is the kind of delightful Mac utility that makes screencasts instantly more watchable."
-    },
-    {
-      "title": "I Write, AI Edits, I Decide - MacSparky",
-      "url": "https://www.macsparky.com/blog/2026/12/i-write-ai-edits-i-decide/",
+      "title": "GitHub - marswaveai/ColaMD: The Agent Native Markdown Editor.",
+      "url": "https://github.com/marswaveai/ColaMD",
       "category": "AI Tools",
       "applies": true,
-      "byline": "Pinboard Popular · tagged: untagged",
-      "blurb": "MacSparky's David Sparks describes a workflow where he retains full authorial voice while using AI as a targeted editing pass — not a ghostwriter. It's a mature, opinionated take on human-AI collaboration that applies equally well to writing docs, blog posts, or technical specs. A good counterpoint to the AI-anxiety pieces in today's issue."
+      "byline": "Pinboard Popular · tagged: markdown",
+      "blurb": "ColaMD is an open-source Markdown editor designed from the ground up for AI agents — think structured frontmatter, action blocks, and tool-call syntax baked into the editing experience rather than bolted on. For Obsidian power users who also run agentic workflows, this is a fascinating glimpse at what an AI-native note editor might look like. Worth watching the repo."
     }
   ]
 }
