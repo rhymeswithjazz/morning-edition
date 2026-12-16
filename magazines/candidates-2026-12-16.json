@@ -1,0 +1,1309 @@
+{
+  "date": "2026-12-16",
+  "fetched_at": "2026-12-16T03:34:03",
+  "candidates": {
+    "hn": [
+      {
+        "source": "hn",
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "hn_id": 50906571,
+        "hn_link": "https://news.ycombinator.com/item?id=50906571",
+        "score": 1864,
+        "author": "edent",
+        "comments": 955,
+        "byline_hint": "by edent · 1864 points · 955 comments"
+      },
+      {
+        "source": "hn",
+        "title": "OpenPilot 1.0",
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "hn_id": 50909348,
+        "hn_link": "https://news.ycombinator.com/item?id=50909348",
+        "score": 641,
+        "author": "aghuang",
+        "comments": 247,
+        "byline_hint": "by aghuang · 641 points · 247 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Ask HN: How do I stop getting dumber",
+        "url": "https://news.ycombinator.com/item?id=50906074",
+        "hn_id": 50906074,
+        "hn_link": "https://news.ycombinator.com/item?id=50906074",
+        "score": 584,
+        "author": "akapadia4",
+        "comments": 425,
+        "byline_hint": "by akapadia4 · 584 points · 425 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Principles of Loop Engineering",
+        "url": "https://jonathannen.com/principles-of-loop-engineering/",
+        "hn_id": 50903585,
+        "hn_link": "https://news.ycombinator.com/item?id=50903585",
+        "score": 541,
+        "author": "goatley",
+        "comments": 354,
+        "byline_hint": "by goatley · 541 points · 354 comments"
+      },
+      {
+        "source": "hn",
+        "title": "We call upon Congress to protect open source and open-weight A.I.",
+        "url": "https://openintelligence.foundation/protect-open-models/",
+        "hn_id": 50913048,
+        "hn_link": "https://news.ycombinator.com/item?id=50913048",
+        "score": 408,
+        "author": "blueSky1989",
+        "comments": 185,
+        "byline_hint": "by blueSky1989 · 408 points · 185 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Go Contributions in the LLM Era",
+        "url": "https://go.dev/blog/llm-era",
+        "hn_id": 50905666,
+        "hn_link": "https://news.ycombinator.com/item?id=50905666",
+        "score": 354,
+        "author": "technics256",
+        "comments": 120,
+        "byline_hint": "by technics256 · 354 points · 120 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+        "url": "https://www.health100.com/phr_privacy_policy",
+        "hn_id": 50910525,
+        "hn_link": "https://news.ycombinator.com/item?id=50910525",
+        "score": 343,
+        "author": "sklargh",
+        "comments": 100,
+        "byline_hint": "by sklargh · 343 points · 100 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+        "hn_id": 50912948,
+        "hn_link": "https://news.ycombinator.com/item?id=50912948",
+        "score": 269,
+        "author": "zdw",
+        "comments": 52,
+        "byline_hint": "by zdw · 269 points · 52 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+        "url": "https://news.ycombinator.com/item?id=50908326",
+        "hn_id": 50908326,
+        "hn_link": "https://news.ycombinator.com/item?id=50908326",
+        "score": 251,
+        "author": "ex-aws-dude",
+        "comments": 229,
+        "byline_hint": "by ex-aws-dude · 251 points · 229 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Gemini Decision 2",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "hn_id": 50911482,
+        "hn_link": "https://news.ycombinator.com/item?id=50911482",
+        "score": 246,
+        "author": "ravenical",
+        "comments": 85,
+        "byline_hint": "by ravenical · 246 points · 85 comments"
+      },
+      {
+        "source": "hn",
+        "title": "ZRuby: A Ruby Implementation in Zig",
+        "url": "https://github.com/tenderlove/zruby",
+        "hn_id": 50906148,
+        "hn_link": "https://news.ycombinator.com/item?id=50906148",
+        "score": 213,
+        "author": "ksec",
+        "comments": 41,
+        "byline_hint": "by ksec · 213 points · 41 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Ask HN: Is Hacker News getting slower?",
+        "url": "https://news.ycombinator.com/item?id=50910683",
+        "hn_id": 50910683,
+        "hn_link": "https://news.ycombinator.com/item?id=50910683",
+        "score": 208,
+        "author": "ijidak",
+        "comments": 115,
+        "byline_hint": "by ijidak · 208 points · 115 comments"
+      },
+      {
+        "source": "hn",
+        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "url": "https://jo3-l.dev/posts/chonky-sdk/",
+        "hn_id": 50906767,
+        "hn_link": "https://news.ycombinator.com/item?id=50906767",
+        "score": 175,
+        "author": "jo3_l",
+        "comments": 105,
+        "byline_hint": "by jo3_l · 175 points · 105 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+        "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+        "hn_id": 50870037,
+        "hn_link": "https://news.ycombinator.com/item?id=50870037",
+        "score": 173,
+        "author": "1659447091",
+        "comments": 77,
+        "byline_hint": "by 1659447091 · 173 points · 77 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Owl attacks persist outside Boston, despite capture of top suspect",
+        "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+        "hn_id": 50872035,
+        "hn_link": "https://news.ycombinator.com/item?id=50872035",
+        "score": 155,
+        "author": "bookofjoe",
+        "comments": 111,
+        "byline_hint": "by bookofjoe · 155 points · 111 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+        "url": "https://github.com/rfgplk/fibmalloc",
+        "hn_id": 50907779,
+        "hn_link": "https://news.ycombinator.com/item?id=50907779",
+        "score": 151,
+        "author": "rfgplk",
+        "comments": 45,
+        "byline_hint": "by rfgplk · 151 points · 45 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Polish Diacritics: How To?",
+        "url": "https://www.twardoch.com/download/polishhowto/index.html",
+        "hn_id": 50887502,
+        "hn_link": "https://news.ycombinator.com/item?id=50887502",
+        "score": 126,
+        "author": "pndy",
+        "comments": 91,
+        "byline_hint": "by pndy · 126 points · 91 comments"
+      },
+      {
+        "source": "hn",
+        "title": "This weight does not spark joy",
+        "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+        "hn_id": 50905672,
+        "hn_link": "https://news.ycombinator.com/item?id=50905672",
+        "score": 118,
+        "author": "hasheddan",
+        "comments": 16,
+        "byline_hint": "by hasheddan · 118 points · 16 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Sprites 2",
+        "url": "https://docs.fly.io/sprites/sprites-2/overview",
+        "hn_id": 50906969,
+        "hn_link": "https://news.ycombinator.com/item?id=50906969",
+        "score": 116,
+        "author": "tosh",
+        "comments": 78,
+        "byline_hint": "by tosh · 116 points · 78 comments"
+      },
+      {
+        "source": "hn",
+        "title": "AI was cheap until we couldn't work without it",
+        "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+        "hn_id": 50911359,
+        "hn_link": "https://news.ycombinator.com/item?id=50911359",
+        "score": 112,
+        "author": "syntheticheart",
+        "comments": 160,
+        "byline_hint": "by syntheticheart · 112 points · 160 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+        "url": "https://github.com/cleett/amda",
+        "hn_id": 50906026,
+        "hn_link": "https://news.ycombinator.com/item?id=50906026",
+        "score": 111,
+        "author": "cleett",
+        "comments": 26,
+        "byline_hint": "by cleett · 111 points · 26 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+        "url": "https://news.ycombinator.com/item?id=50905886",
+        "hn_id": 50905886,
+        "hn_link": "https://news.ycombinator.com/item?id=50905886",
+        "score": 102,
+        "author": "windsor",
+        "comments": 52,
+        "byline_hint": "by windsor · 102 points · 52 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Browser in the Agent API",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+        "hn_id": 50905922,
+        "hn_link": "https://news.ycombinator.com/item?id=50905922",
+        "score": 91,
+        "author": "gmays",
+        "comments": 55,
+        "byline_hint": "by gmays · 91 points · 55 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Why scientists can't recreate the sound of Stradivarius violins",
+        "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+        "hn_id": 50901760,
+        "hn_link": "https://news.ycombinator.com/item?id=50901760",
+        "score": 87,
+        "author": "1659447091",
+        "comments": 155,
+        "byline_hint": "by 1659447091 · 87 points · 155 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Lyria 4: Evolving music generation into co-production",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+        "hn_id": 50908817,
+        "hn_link": "https://news.ycombinator.com/item?id=50908817",
+        "score": 82,
+        "author": "aanet",
+        "comments": 80,
+        "byline_hint": "by aanet · 82 points · 80 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Statement on Blacklight Findings",
+        "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+        "hn_id": 50910904,
+        "hn_link": "https://news.ycombinator.com/item?id=50910904",
+        "score": 79,
+        "author": "nradov",
+        "comments": 21,
+        "byline_hint": "by nradov · 79 points · 21 comments"
+      },
+      {
+        "source": "hn",
+        "title": "I found a bird in Gaussian primes",
+        "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+        "hn_id": 50877143,
+        "hn_link": "https://news.ycombinator.com/item?id=50877143",
+        "score": 72,
+        "author": "garyrob",
+        "comments": 8,
+        "byline_hint": "by garyrob · 72 points · 8 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Pwned Rewind",
+        "url": "https://rewind.haveibeenpwned.com/",
+        "hn_id": 50909809,
+        "hn_link": "https://news.ycombinator.com/item?id=50909809",
+        "score": 69,
+        "author": "weinzierl",
+        "comments": 23,
+        "byline_hint": "by weinzierl · 69 points · 23 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Why devs shouldn't concatenate translated strings",
+        "url": "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
+        "hn_id": 50857466,
+        "hn_link": "https://news.ycombinator.com/item?id=50857466",
+        "score": 66,
+        "author": "LikeAnElephant",
+        "comments": 63,
+        "byline_hint": "by LikeAnElephant · 66 points · 63 comments"
+      },
+      {
+        "source": "hn",
+        "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+        "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+        "hn_id": 50865383,
+        "hn_link": "https://news.ycombinator.com/item?id=50865383",
+        "score": 61,
+        "author": "tokepi",
+        "comments": 48,
+        "byline_hint": "by tokepi · 61 points · 48 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+        "hn_id": 50912733,
+        "hn_link": "https://news.ycombinator.com/item?id=50912733",
+        "score": 57,
+        "author": "brandonb",
+        "comments": 47,
+        "byline_hint": "by brandonb · 57 points · 47 comments"
+      },
+      {
+        "source": "hn",
+        "title": "SoundSource 6.3 and New macOS Permissions",
+        "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+        "hn_id": 50870561,
+        "hn_link": "https://news.ycombinator.com/item?id=50870561",
+        "score": 54,
+        "author": "leonaves",
+        "comments": 50,
+        "byline_hint": "by leonaves · 54 points · 50 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Cornell-born detector that sees atoms now on the market",
+        "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+        "hn_id": 50910359,
+        "hn_link": "https://news.ycombinator.com/item?id=50910359",
+        "score": 53,
+        "author": "PaulHoule",
+        "comments": 13,
+        "byline_hint": "by PaulHoule · 53 points · 13 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+        "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+        "hn_id": 50913292,
+        "hn_link": "https://news.ycombinator.com/item?id=50913292",
+        "score": 41,
+        "author": "jonbaer",
+        "comments": 33,
+        "byline_hint": "by jonbaer · 41 points · 33 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Way faster lossless compression with LLMs",
+        "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+        "hn_id": 50913660,
+        "hn_link": "https://news.ycombinator.com/item?id=50913660",
+        "score": 31,
+        "author": "fzliu",
+        "comments": 7,
+        "byline_hint": "by fzliu · 31 points · 7 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Trisecting an Angle with Origami",
+        "url": "https://plus.maths.org/trisecting-angle-origami",
+        "hn_id": 50888524,
+        "hn_link": "https://news.ycombinator.com/item?id=50888524",
+        "score": 15,
+        "author": "vismit2000",
+        "comments": 4,
+        "byline_hint": "by vismit2000 · 15 points · 4 comments"
+      },
+      {
+        "source": "hn",
+        "title": "The Delian-Hyperborean Mythos (2023)",
+        "url": "https://storymaps.arcgis.com/stories/b946e7c8e0a94ba0b676168030527ea5",
+        "hn_id": 50878118,
+        "hn_link": "https://news.ycombinator.com/item?id=50878118",
+        "score": 11,
+        "author": "bryanrasmussen",
+        "comments": 0,
+        "byline_hint": "by bryanrasmussen · 11 points · 0 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Understanding the limits of Python function inspection",
+        "url": "https://dhruvahuja.me/posts/python-function-inspection/",
+        "hn_id": 50889673,
+        "hn_link": "https://news.ycombinator.com/item?id=50889673",
+        "score": 7,
+        "author": "dhruv_ahuja",
+        "comments": 1,
+        "byline_hint": "by dhruv_ahuja · 7 points · 1 comments"
+      },
+      {
+        "source": "hn",
+        "title": "Reverse Engineering an USB mouse (2024)",
+        "url": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
+        "hn_id": 50873534,
+        "hn_link": "https://news.ycombinator.com/item?id=50873534",
+        "score": 5,
+        "author": "germanrabbit",
+        "comments": 1,
+        "byline_hint": "by germanrabbit · 5 points · 1 comments"
+      },
+      {
+        "source": "hn",
+        "title": "AI Attack Tools Are Making Margin Calls on Tech Debt",
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "hn_id": 50914441,
+        "hn_link": "https://news.ycombinator.com/item?id=50914441",
+        "score": 3,
+        "author": "notfried",
+        "comments": 0,
+        "byline_hint": "by notfried · 3 points · 0 comments"
+      }
+    ],
+    "pinboard": [
+      {
+        "source": "pinboard",
+        "title": "The Ed's Up - Ugh, Fine, Let’s Talk About AI • Buttondown",
+        "url": "https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai/",
+        "description": "",
+        "tags": [
+          "ai-backlash"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: ai-backlash"
+      },
+      {
+        "source": "pinboard",
+        "title": "How Diplomats See the World—Asterisk",
+        "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+        "description": "The accurate version of a story is usually the complicated one. The rules of the job force diplomats to capture complexity. A diplomatic cable has to get sign-off from different embassy offices — including the political or economic sections who see the same host-country issues from a different angle — as well as the ambassador, who might see people in the sector you wrote about at a reception later that week. Back in DC, many more offices will read it: labor and population desks, the economic growth teams, human rights offices. If your account is one-sided, you look out of touch. You must write the version that holds up from every angle.\n\nJournalists and advocacy groups don’t always aim to write that way. I noticed this during coverage of one of my favorite companies, Samasource, previously known as Sama. The late social entrepreneur Leila Janah built Samasource to fight poverty by hiring people in low-income countries to do data work like annotation, validation, and model evaluation. Samasource inverted the usual hiring apparatus. Rather than screening out people because they were poor, unemployed, or lacked formal work experience, Samasource specifically sought to recruit from those communities. Janah was inspired by call centers in India, which mostly hired people who were already middle class, because they already had the English and computer skills. She wanted the workers those jobs skipped: people earning under $2 a day in the informal economy, picking up odd jobs and sometimes dangerous ones.\n\nSamasource workers in Kenya made around $9 a day, rates set by the local labor market and more than four times Kenya’s minimum wage for an unskilled worker in 2018, though still below what a Kenyan nurse or attorney makes. By American standards $9 is almost nothing, and some coverage implied that these wages, coupled with allegedly poor working conditions, exploited workers.\n\nBut this skips over local conditions: If you pay data annotators well above what nurses and teachers earn, you pull people out of hospitals and classrooms to do data entry. Janah was trying to create sustainable economic opportunity without distorting the labor market she was working to improve. She didn’t want Samasource’s arrival to hollow out higher-paid employment.\n\nA journalist might write about Samasource mostly in light of the trope of tech companies behaving badly, rather than in a way that adds context, for example that of the local medical field which might struggle to retain staff. An advocate might use it to push a campaign, perhaps for more aid or tighter rules on multinationals, a warning about Big Tech, or a push for donations. A diplomat would flag an unusual model, note the several offices and agencies that would want to know about it, and not highlight any particular verdict.\n\n[...]\n\nThe most famous such example is the 2002 Iraq WMD assessment, where most of the national security and intelligence community concluded Saddam Hussein had an active nuclear program. He didn’t. The one exception was the State Department’s Bureau of Intelligence and Research, which got it right, in part because INR analysts were structurally more insulated from pressure to reach a particular conclusion. INR analysts are longtime experts who typically spend over 14 years on a single portfolio, and they write individual assessments rather than negotiating consensus documents. But the broader State position held that Iraq was armed.",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Hundreds of papers report randomly generated numbers as data · Blacklight",
+        "url": "https://blacklight.science/posts/papers-report-rng-data/",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "iPhone Emulator — Original iPhone OS 1.0 | 2007.mobile",
+        "url": "https://2007.mobile/",
+        "description": "via Daring Fireball https://ift.tt/XiHSbkD",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "TinyHand: a tiny hand pointer for your Mac",
+        "url": "https://tinyhand.app/",
+        "description": "TinyHand puts a toy hand on a stick on your Mac screen. It points at things, taps when you click and draws when you drag. Great for screen recordings, demos and calls. Free, open source, 37 pointers.",
+        "tags": [
+          "pointer",
+          "hand",
+          "presentation",
+          "demo",
+          "app",
+          "osx",
+          "stick"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: pointer, hand, presentation, demo, app, osx, stick"
+      },
+      {
+        "source": "pinboard",
+        "title": "What are your favorite niche books? | Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50865757",
+        "description": "",
+        "tags": [
+          "books"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: books"
+      },
+      {
+        "source": "pinboard",
+        "title": "Opinion | I Enrolled an A.I. Agent in College. It Just Graduated. - The New York Times",
+        "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
+        "description": "",
+        "tags": [
+          "ai"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: ai"
+      },
+      {
+        "source": "pinboard",
+        "title": "www.ff.bio",
+        "url": "https://www.ff.bio/ui/evangelion",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "17. Ask HN: Best Podcasts of 2026? | Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50876124",
+        "description": "",
+        "tags": [
+          "podcasts"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: podcasts"
+      },
+      {
+        "source": "pinboard",
+        "title": "The AI Avalanche Continues to Sweep Over Math | Quanta Magazine",
+        "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+        "description": "",
+        "tags": [
+          "AI_madness"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: AI_madness"
+      },
+      {
+        "source": "pinboard",
+        "title": "The political economy of multi-agent governance Anthropic",
+        "url": "https://www.anthropic.com/research/multi-agent-governance",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+        "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+        "description": "Back in October, I was scrolling job listings, looking for part-time work to cure some recent boredom. Somehow \"Rural mail carrier\" at my local post office kept?",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "猫撫でシミュレーター",
+        "url": "https://pet-the-cat.pages.dev/",
+        "description": "pet the cat app via matt muir",
+        "tags": [
+          "web",
+          "awesome"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: web, awesome"
+      },
+      {
+        "source": "pinboard",
+        "title": "I upgraded my home network to 10 Gb/s for 8 Gb/s internet",
+        "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth",
+        "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+        "description": "”For spotting police cars, this could be a great companion to a radar detector. A modern police car is loaded with electronics: body cams, dash cams, in-car routers, laptops, fleet telematics, and all the docks and gateways that tie it together. Plenty of that gear is constantly announcing itself over Bluetooth and Wi-Fi so it can pair with everything else. An unmarked Charger can look like any other Charger, but it can’t easily hide that it’s broadcasting like a rolling IT closet.”",
+        "tags": [
+          "police",
+          "bluetooth",
+          "security"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: police, bluetooth, security"
+      },
+      {
+        "source": "pinboard",
+        "title": "Turkey Dinner | Dan Sanderson",
+        "url": "https://dansanderson.com/articles/turkey-dinner/",
+        "description": "THIS!!!!!!!!!!!!!",
+        "tags": [
+          "this",
+          "yes",
+          "true",
+          "sotrue",
+          "truth",
+          "AI"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: this, yes, true, sotrue, truth, AI"
+      },
+      {
+        "source": "pinboard",
+        "title": "She Believed a MAHA Influencer Who Warned Against Vitamin K Shots. Her Son Nearly Died.",
+        "url": "https://www.propublica.org/article/vitamin-k-shots-maha-misinformation-influencers",
+        "description": "",
+        "tags": [
+          "baby",
+          "care",
+          "health",
+          "maha",
+          "USA",
+          "influencer",
+          "vitamine"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: baby, care, health, maha, USA, influencer, vitamine"
+      },
+      {
+        "source": "pinboard",
+        "title": "NASA SVS | NASA Climate Spiral 1880-Present",
+        "url": "https://svs.gsfc.nasa.gov/5190/",
+        "description": "",
+        "tags": [
+          "climate"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: climate"
+      },
+      {
+        "source": "pinboard",
+        "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+        "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+        "description": "",
+        "tags": [
+          "Facebook",
+          "Books",
+          "Harm",
+          "Archive",
+          "AI",
+          "LLM",
+          "Technofeudalism"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: Facebook, Books, Harm, Archive, AI, LLM, Technofeudalism"
+      },
+      {
+        "source": "pinboard",
+        "title": "Ask HN: How do you deal with AI anxiety? | Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50890747",
+        "description": "",
+        "tags": [
+          ".oy_ai",
+          "ai-bubble",
+          "ai-anxiety"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: .oy_ai, ai-bubble, ai-anxiety"
+      },
+      {
+        "source": "pinboard",
+        "title": "A brief explainer of cryptography terms | The Verge",
+        "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+        "description": "via The Verge https://ift.tt/JZmFOvz",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "No home. — Ethan Marcotte",
+        "url": "https://ethanmarcotte.com/wrote/no-home/",
+        "description": "",
+        "tags": [
+          "technology",
+          "privacy",
+          "work",
+          "programming",
+          "software",
+          "ai",
+          "productivity",
+          "design"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: technology, privacy, work, programming, software, ai, productivity, design"
+      },
+      {
+        "source": "pinboard",
+        "title": "come get your honey - spelling__bee - Game Changers | Heated Rivalry - All Media Types [Archive of Our Own]",
+        "url": "https://archiveofourown.org/works/97834971",
+        "description": "In the twelve hours since Shane had lost his dick, he had made his way efficiently through denial, anger, bargaining, and depression. Ilya seemed to have skipped straight ahead to acceptance, leaving Shane to freak out with his head in his hands while Ilya sat next to him scrolling through graphic genital diagrams on Wikipedia.\n\n\"Fuck,\" Shane moaned, covering his eyes. \"Why did this have to happen right before we play fucking Montreal?\"",
+        "tags": [
+          "category:fanfiction",
+          "fandom:heated_rivalry",
+          "pairing:shane.hollander/ilya.rozanov",
+          "genre:slash",
+          "genre:established_relationship",
+          "genre:pwp",
+          "rating:explicit",
+          "content:multiple_orgasms",
+          "content:sexswap"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: category:fanfiction, fandom:heated_rivalry, pairing:shane.hollander/ilya.rozanov, genre:slash, genre:established_relationship, genre:pwp, rating:explicit, content:multiple_orgasms, content:sexswap"
+      },
+      {
+        "source": "pinboard",
+        "title": "The Regret Economy - Derek Thompson",
+        "url": "https://www.derekthompson.org/p/the-regret-economy",
+        "description": "",
+        "tags": [
+          "sociology",
+          "socialmedia"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: sociology, socialmedia"
+      },
+      {
+        "source": "pinboard",
+        "title": "Roman Space Telescope — Wallpaper — kottke.org",
+        "url": "https://kottke.org/wallpaper/roman",
+        "description": "",
+        "tags": [
+          "mobile",
+          "photography",
+          "images"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: mobile, photography, images"
+      },
+      {
+        "source": "pinboard",
+        "title": "[no title]",
+        "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Underlay",
+        "url": "https://seg6.space/underlay/",
+        "description": "Arch on macOS",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Rebuild What, Exactly? · Sam Henri Gold",
+        "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+        "description": "via Daring Fireball https://ift.tt/oxYuSvr",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "The LLMentalist Effect: how chat-based Large Language Models rep…",
+        "url": "https://softwarecrisis.dev/letters/llmentalist/",
+        "description": "For the past year or so I’ve been spending most of my time researching the use of language and diffusion models in software businesses. One of the issues in…",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "UnWall | Read Full Articles Without Paywalls",
+        "url": "https://unwall.app/",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Jon's Arm Reference",
+        "url": "https://arm.jonpalmisc.com/",
+        "description": "so much easier to navigate than the official docs!",
+        "tags": [
+          "arm",
+          "architecture",
+          "isa",
+          "assembly",
+          "reference"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: arm, architecture, isa, assembly, reference"
+      },
+      {
+        "source": "pinboard",
+        "title": "OpenBridge Design System",
+        "url": "https://www.openbridge.no/",
+        "description": "",
+        "tags": [
+          "design",
+          "design-system",
+          "ci",
+          "marketing",
+          "smashing-magazine"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: design, design-system, ci, marketing, smashing-magazine"
+      },
+      {
+        "source": "pinboard",
+        "title": "I Get No Mail and It’s Glorious",
+        "url": "https://ironicsans.ghost.io/i-get-no-mail-and-its-glorious/",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Nicole Filippone | Autistic Advocate",
+        "url": "https://www.nicolefilippone.com/",
+        "description": "",
+        "tags": [
+          "autism",
+          "health",
+          "disability",
+          "advocacy"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: autism, health, disability, advocacy"
+      },
+      {
+        "source": "pinboard",
+        "title": "ARM project shows how the Hackintosh could make a comeback | Macworld",
+        "url": "https://www.macworld.com/article/3311750/arm-project-shows-how-the-hackintosh-could-make-a-comeback.html",
+        "description": "via Macworld https://ift.tt/VDTLf5U",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Apple is delaying Siri Recap and Live Rewind | The Verge",
+        "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+        "description": "via The Verge https://ift.tt/Z5viUDO",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Private Cloud Compute charts a narrow path to preserve privacy",
+        "url": "https://sixcolors.com/post/2026/12/private-cloud-compute-charts-a-narrow-path-to-preserve-privacy/",
+        "description": "The erosion of privacy has been a steady concern for decades. Today, our figurative houses of private data teeter on the brink, about to plunge into the ocean,?",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤 | tonkotsuboy_com - Speaker Deck",
+        "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Voyager 1 is Talking Again - 512 Pixels",
+        "url": "https://512pixels.net/2026/12/voyager-1-is-talking-again/",
+        "description": "via 512 Pixels https://512pixels.net/",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Deft AI Writing That Doesn't Sound Like AI",
+        "url": "https://deftwriting.com/",
+        "description": "But it’s bad writing.",
+        "tags": [
+          "writing",
+          "ai",
+          "companies",
+          "style",
+          "awesome"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: writing, ai, companies, style, awesome"
+      },
+      {
+        "source": "pinboard",
+        "title": "Robi Möller",
+        "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Hard Drive Simulator: How It Works, Sounds and Fails · bitrotlab",
+        "url": "https://bitrotlab.com/hdd-simulator/",
+        "description": "Inside a hard drive.\n\nAn interactive cutaway of a simulated 10-platter hard drive. It never touches your own files.",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "tldrTLS: TLS in plain English",
+        "url": "https://tldrtls.com/",
+        "description": "",
+        "tags": [
+          "security"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: security"
+      },
+      {
+        "source": "pinboard",
+        "title": "Where does P-256 live in a passport? | Unmitigated Risk",
+        "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "OpenAI claims of water and electricity use",
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+        "description": "fwiw",
+        "tags": [
+          "s"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: s"
+      },
+      {
+        "source": "pinboard",
+        "title": "Fred Hutch researcher accuses OpenAI's GPT-6.3 Astra of passing off synthetic data as real",
+        "url": "https://runtimewire.com/article/fred-hutch-researcher-accuses-openai-s-gpt-6-3-astra-of-passing-off-synthetic",
+        "description": "A day after OpenAI released GPT-6.3 Astra, Aaron Ring (@aaronmring), an associate professor and immunologist at Fred Hutch Cancer Center in Seattle, accused the?",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles | The Verge",
+        "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+        "description": "via The Verge https://ift.tt/Z5viUDO",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "ADSB.lol ✈ Globe",
+        "url": "https://adsb.lol/",
+        "description": "",
+        "tags": [
+          "adsb"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: adsb"
+      },
+      {
+        "source": "pinboard",
+        "title": "lovisdotio/cloud-lab: Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+        "url": "https://github.com/lovisdotio/cloud-lab",
+        "description": "",
+        "tags": [
+          "clouds",
+          "animation",
+          "three.js"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: clouds, animation, three.js"
+      },
+      {
+        "source": "pinboard",
+        "title": "Emotion semantics show both cultural variation and universal structure",
+        "url": "https://www.science.org/doi/10.1126/science.aaw8160",
+        "description": "",
+        "tags": [
+          "Linguistics"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: Linguistics"
+      },
+      {
+        "source": "pinboard",
+        "title": "Historia welcomes you: Running Local AI on a Laptop: What Actually Happens When You Try Ollama and OpenCode",
+        "url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
+        "description": "",
+        "tags": [
+          "llm",
+          "ai-coding"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: llm, ai-coding"
+      },
+      {
+        "source": "pinboard",
+        "title": "16-year-old’s AI side hustle brought in $23K in one day",
+        "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
+        "description": "Ride FX is down to roughly $400 in sales per day and likely to keep dwindling, Coxon says. Consumers may not find the videos so novel anymore — once you’ve seen one e-bike in your favorite video game, you’ve seen them all.",
+        "tags": [
+          "ai",
+          "coding"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: ai, coding"
+      },
+      {
+        "source": "pinboard",
+        "title": "First Steps on a New Server | Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50876802",
+        "description": "",
+        "tags": [
+          "linux"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: linux"
+      },
+      {
+        "source": "pinboard",
+        "title": "Researchers derailed AI cyberattacks with video games | The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "description": "via The Verge https://ift.tt/idCwPns",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Has the tech industry just gone mad? | Samuel Lissner",
+        "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Kagi Search - A Premium Search Engine",
+        "url": "https://kagi.com/welcome",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "How to set up a Mac mini or Mac Studio as a 24/7 home server for AI agents",
+        "url": "https://flaviocopes.com/mac-mini-agent-server/",
+        "description": "",
+        "tags": [
+          "mac",
+          "ai"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: mac, ai"
+      },
+      {
+        "source": "pinboard",
+        "title": "Recalculating How We Use WebAssembly",
+        "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "I Write, AI Edits, I Decide - MacSparky",
+        "url": "https://www.macsparky.com/blog/2026/12/i-write-ai-edits-i-decide/",
+        "description": "via MacSparky https://ift.tt/pXiUR1y",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Life has seven secrets but I can only remember one at a time",
+        "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+        "description": "1. “I wish I’d had the courage to live a life true to myself, not the life others expected of me.”\n\n2. “I wish I hadn’t worked so hard.”2\n\n3. “I wish I’d had the courage to express my feelings.”\n\n4. “I wish I had stayed in touch with my friends.”\n\n5. “I wish that I had let myself be happier.”",
+        "tags": [
+          "life",
+          "blogs",
+          "year:2026"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: life, blogs, year:2026"
+      },
+      {
+        "source": "pinboard",
+        "title": "rokartur/rscode: Visual Studio Code, rebuilt in Rust",
+        "url": "https://github.com/rokartur/rscode",
+        "description": "",
+        "tags": [
+          "vscode",
+          "rust",
+          "rscode"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: vscode, rust, rscode"
+      },
+      {
+        "source": "pinboard",
+        "title": "Falls can be fatal. Here is how to reduce your risks – however late you’ve left it | Health & wellbeing | The Guardian",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/13/falls-can-be-fatal-here-is-how-to-reduce-your-risks-however-late-youve-left-it",
+        "description": "",
+        "tags": [
+          "health",
+          "fitness",
+          "exercise",
+          "balance"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: health, fitness, exercise, balance"
+      },
+      {
+        "source": "pinboard",
+        "title": "UniFiGuide - Ubiquiti UniFi Network Setup",
+        "url": "https://unifiguide.com/",
+        "description": "",
+        "tags": [
+          "network"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: network"
+      },
+      {
+        "source": "pinboard",
+        "title": "Why Did DOGE Exist? Now We Know. | The New Republic",
+        "url": "https://newrepublic.com/article/216532/elon-musk-doge-employees-government-contracts",
+        "description": "",
+        "tags": [
+          "DOGE",
+          "government-data",
+          "elon-musk",
+          "white-collar-crime",
+          "fraud",
+          "surveillance/privacy"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: DOGE, government-data, elon-musk, white-collar-crime, fraud, surveillance/privacy"
+      },
+      {
+        "source": "pinboard",
+        "title": "heygen-com/hyperframes: Write HTML. Render video. Built for agents.",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "description": "for presentations as video?",
+        "tags": [
+          "ai",
+          "web",
+          "video",
+          "tools",
+          "awesome"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: ai, web, video, tools, awesome"
+      },
+      {
+        "source": "pinboard",
+        "title": "Unblocking Code Review with Claude Managed Agents | Claude Cookbook",
+        "url": "https://platform.claude.com/cookbook/managed-agents-cma-review-pull-requests",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "How healthy are Brussels sprouts? | The New York Times (Judy Simon, Nutrition)",
+        "url": "https://www.nytimes.com/2026/12/14/well/eat/brussels-sprouts-health-benefits-recipes.html",
+        "description": "“They’re kind of a vitamin C superstar,” said Judy Simon, a clinical dietitian and instructor at the University of Washington Medical Center in Seattle.",
+        "tags": [
+          "Area:Nutrition",
+          "diet",
+          "microbiome"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: Area:Nutrition, diet, microbiome"
+      },
+      {
+        "source": "pinboard",
+        "title": "Dirty Little Zine — Free 8-Page Printable Zine Maker",
+        "url": "https://dirtylittlezine.com/",
+        "description": "",
+        "tags": [
+          "2026",
+          "product",
+          "software"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: 2026, product, software"
+      },
+      {
+        "source": "pinboard",
+        "title": "An analysis of 52,109 letters to Santa",
+        "url": "https://pudding.cool/2026/12/santa/",
+        "description": "",
+        "tags": [
+          "text",
+          "dj",
+          "exploratory",
+          "pudding",
+          "xmas"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: text, dj, exploratory, pudding, xmas"
+      },
+      {
+        "source": "pinboard",
+        "title": "gokayfem/shader-skills: Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an editable scene, change the lighting or geometry, and bundle it into a single shader. The skill includes 275 dist...",
+        "url": "https://github.com/gokayfem/shader-skills",
+        "description": "",
+        "tags": [
+          "shaders",
+          "awesome",
+          "skills",
+          "web",
+          "webgl"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: shaders, awesome, skills, web, webgl"
+      },
+      {
+        "source": "pinboard",
+        "title": "SciFi Book Awards Browser",
+        "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+        "description": "",
+        "tags": [
+          "books",
+          "reference",
+          "bestoflist"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: books, reference, bestoflist"
+      },
+      {
+        "source": "pinboard",
+        "title": "Afterlight · Piscine des Ormes",
+        "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+        "description": "",
+        "tags": [
+          "threejs",
+          "vibecoding",
+          "browser",
+          "3D",
+          "design",
+          "webdesign",
+          "openai",
+          "astra"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: threejs, vibecoding, browser, 3D, design, webdesign, openai, astra"
+      },
+      {
+        "source": "pinboard",
+        "title": "State of AI 2026 | OpenRouter",
+        "url": "https://openrouter.ai/state-of-ai/2026",
+        "description": "What 3.1 quadrillion tokens say about how the world used AI this year.",
+        "tags": [
+          "lup"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: lup"
+      },
+      {
+        "source": "pinboard",
+        "title": "GitHub - github/spec-kit: 💫 Toolkit to help you get started with Spec-Driven Development",
+        "url": "https://github.com/github/spec-kit",
+        "description": "",
+        "tags": [
+          "ai",
+          "llm",
+          "development",
+          "dev",
+          "tools",
+          "spec",
+          "sdd",
+          "software"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: ai, llm, development, dev, tools, spec, sdd, software"
+      },
+      {
+        "source": "pinboard",
+        "title": "Everything that hasn't changed",
+        "url": "https://lethain.com/everything-that-hasnt-changed/",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Some things I noticed TAing - by bugs in astroturf",
+        "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+        "description": "",
+        "tags": [
+          "advice"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: advice"
+      },
+      {
+        "source": "pinboard",
+        "title": "AI has cracked Russia's doomsday radio, the world's most famous numbers station",
+        "url": "https://100toolkit.com/blog/uvb-76/",
+        "description": "",
+        "tags": [
+          "spying",
+          "Russia",
+          "communications",
+          "cryptography"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: spying, Russia, communications, cryptography"
+      },
+      {
+        "source": "pinboard",
+        "title": "UK accuses Russia of launching major cyber-attack on energy sector | Cyberwar | The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+        "description": "blockquote>kind against Britain by hacking group linked to FSB",
+        "tags": [
+          "bcmnews"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: bcmnews"
+      },
+      {
+        "source": "pinboard",
+        "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs | by Netflix Technology Blog | Dec, 2026 | Netflix TechBlog",
+        "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+        "description": "",
+        "tags": [],
+        "byline_hint": "Pinboard Popular · tagged: untagged"
+      },
+      {
+        "source": "pinboard",
+        "title": "Worse on Purpose | How Corporate Greed Killed Product Quality | Worse on Purpose",
+        "url": "https://www.worseonpurpose.com/",
+        "description": "Worse on Purpose | Worse on Purpose https://ift.tt/9c17qX6 newsletters, business, companies, ethics, brands",
+        "tags": [
+          "newsletters",
+          "business",
+          "companies",
+          "ethics",
+          "brands"
+        ],
+        "byline_hint": "Pinboard Popular · tagged: newsletters, business, companies, ethics, brands"
+      }
+    ]
+  },
+  "stats": {
+    "hn_fetched": 40,
+    "hn_after_dedup": 40,
+    "pinboard_fetched": 100,
+    "pinboard_after_dedup": 80
+  }
+}

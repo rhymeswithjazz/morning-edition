@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — December 16, 2026</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for December 16, 2026.">
+<meta property="og:title" content="Morning Edition — December 16, 2026">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2026-12-16.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Wednesday · December 16, 2026</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">Researcher releases iOS zero-day after no response from Apple</a></li>
+      <li><a href="#s2">OpenPilot 1.0</a></li>
+      <li><a href="#s3">Ask HN: How do I stop getting dumber</a></li>
+      <li><a href="#s4">We call upon Congress to protect open source and open-weight A.I.</a></li>
+      <li><a href="#s5">Go Contributions in the LLM Era</a></li>
+      <li><a href="#s6">Privacy and Security Notice: Health100 Personal Health Records Privacy Policy</a></li>
+      <li><a href="#s7">Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</a></li>
+      <li><a href="#s8">Ask HN: Are you using your co-workers vibecoded tools?</a></li>
+      <li><a href="#s9">Gemini Decision 2</a></li>
+      <li><a href="#s10">The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB</a></li>
+      <li><a href="#s11">This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI</a></li>
+      <li><a href="#s12">Private Cloud Compute charts a narrow path to preserve privacy</a></li>
+      <li><a href="#s13">How to set up a Mac mini or Mac Studio as a 24/7 home server for AI agents</a></li>
+      <li><a href="#s14">Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤 | tonkotsuboy_com - Speaker Deck</a></li>
+      <li><a href="#s15">Unblocking Code Review with Claude Managed Agents | Claude Cookbook</a></li>
+      <li><a href="#s16">State of AI 2026 | OpenRouter</a></li>
+      <li><a href="#s17">GitHub - github/spec-kit: 💫 Toolkit to help you get started with Spec-Driven Development</a></li>
+      <li><a href="#s18">Apple is delaying Siri Recap and Live Rewind | The Verge</a></li>
+      <li><a href="#s19">TinyHand: a tiny hand pointer for your Mac</a></li>
+      <li><a href="#s20">I Write, AI Edits, I Decide - MacSparky</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story applies" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/lostfnm/hotd0g">Researcher releases iOS zero-day after no response from Apple</a></h3>
+    <div class="byline">by edent · 1864 points · 955 comments</div>
+    <p class="blurb">A security researcher publicly dropped a full iOS zero-day exploit after Apple went radio-silent on the disclosure. With 955 comments, this is the conversation of the day — and a damning indictment of Apple&#x27;s bug bounty responsiveness. If you&#x27;re in the Apple ecosystem, you&#x27;ll want to know exactly what this does.</p>
+    <div class="links">
+      <a href="https://github.com/lostfnm/hotd0g">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50906571">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://blog.comma.ai/openpilot1.0/">OpenPilot 1.0</a></h3>
+    <div class="byline">by aghuang · 641 points · 247 comments</div>
+    <p class="blurb">comma.ai&#x27;s open-source driver assistance system hits 1.0 after years of development — a genuine milestone for open-source autonomy. The 1.0 tag signals API stability and production-readiness for the thousands of cars already running it. A remarkable piece of engineering that democratizes ADAS research.</p>
+    <div class="links">
+      <a href="https://blog.comma.ai/openpilot1.0/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50909348">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=50906074">Ask HN: How do I stop getting dumber</a></h3>
+    <div class="byline">by akapadia4 · 584 points · 425 comments</div>
+    <p class="blurb">The thread everyone in AI-assisted development is quietly thinking about: are we atrophying our problem-solving muscles by leaning on LLMs? 425 comments of genuine introspection from developers on maintaining sharp thinking in the age of coding assistants. Directly relevant if you live in Claude Code all day.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=50906074">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50906074">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://openintelligence.foundation/protect-open-models/">We call upon Congress to protect open source and open-weight A.I.</a></h3>
+    <div class="byline">by blueSky1989 · 408 points · 185 comments</div>
+    <p class="blurb">A coalition of researchers and orgs is pushing back against potential legislation that could restrict open-weight AI models. If you build with local LLMs or care about model sovereignty, this fight directly affects your toolchain. Worth reading and signing if you agree.</p>
+    <div class="links">
+      <a href="https://openintelligence.foundation/protect-open-models/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50913048">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://go.dev/blog/llm-era">Go Contributions in the LLM Era</a></h3>
+    <div class="byline">by technics256 · 354 points · 120 comments</div>
+    <p class="blurb">The Go team reflects on how LLM-generated contributions are changing the open-source contribution landscape — quality signals, review burden, and what it means for maintainers. A thoughtful first-party perspective on a problem every major project is quietly wrestling with. Pairs perfectly with the &#x27;vibecoded tools&#x27; thread below.</p>
+    <div class="links">
+      <a href="https://go.dev/blog/llm-era">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50905666">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.health100.com/phr_privacy_policy">Privacy and Security Notice: Health100 Personal Health Records Privacy Policy</a></h3>
+    <div class="byline">by sklargh · 343 points · 100 comments</div>
+    <p class="blurb">HN is raging over Health100&#x27;s privacy policy, which apparently reads like a data-broker&#x27;s wishlist wrapped in health-app UX. Personal health records are the most sensitive data there is — 100 comments dissecting what this policy actually permits are worth your time before recommending any health app to anyone.</p>
+    <div class="links">
+      <a href="https://www.health100.com/phr_privacy_policy">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50910525">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://www.youtube.com/watch?v=1Lka-hNXP74">Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</a></h3>
+    <div class="byline">by zdw · 269 points · 52 comments</div>
+    <p class="blurb">Rtings caught a TV manufacturer shipping firmware that detects when it&#x27;s being benchmarked and boosts performance — a Volkswagen emissions moment for consumer displays. This is a devastating find for anyone who trusts third-party hardware reviews, and raises real questions about firmware-level deception.</p>
+    <div class="links">
+      <a href="https://www.youtube.com/watch?v=1Lka-hNXP74">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50912948">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=50908326">Ask HN: Are you using your co-workers vibecoded tools?</a></h3>
+    <div class="byline">by ex-aws-dude · 251 points · 229 comments</div>
+    <p class="blurb">A surprisingly candid thread on what happens when AI-generated internal tooling proliferates across a team — debugging mystery code, trust issues, and the hidden maintenance tax. If you&#x27;re in a team where Claude Code is shipping PRs, this is essential reading.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=50908326">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50908326">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Gemini Decision 2</a></h3>
+    <div class="byline">by ravenical · 246 points · 85 comments</div>
+    <p class="blurb">Google drops a sequel to its Gemini model reasoning benchmark series, pushing the frontier on multi-step decision tasks. Worth a close read if you&#x27;re evaluating which LLM backbone to wire into your agent workflows. The benchmark methodology itself is as interesting as the results.</p>
+    <div class="links">
+      <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50911482">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://jo3-l.dev/posts/chonky-sdk/">The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB</a></h3>
+    <div class="byline">by jo3_l · 175 points · 105 comments</div>
+    <p class="blurb">A developer traces exactly why importing the Anthropic or OpenAI Go SDKs turns a small binary into a 75 MB monster — and what you can do about it. Practical, well-documented investigation with real solutions. Required reading if you&#x27;re shipping AI-integrated Go services.</p>
+    <div class="links">
+      <a href="https://jo3-l.dev/posts/chonky-sdk/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50906767">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">AI Tools</span>
+    </div>
+    <h3><a href="https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/">This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI</a></h3>
+    <div class="byline">Pinboard Popular · tagged: Facebook, Books, Harm, Archive, AI, LLM, Technofeudalism</div>
+    <p class="blurb">404 Media reveals internal Meta plans to physically acquire and destroy books after scanning them — essentially a laundering scheme to avoid leaving a paper trail of copyright infringement at scale. The story is as alarming as it sounds, and the legal implications for training data sourcing are enormous.</p>
+    <div class="links">
+      <a href="https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://sixcolors.com/post/2026/12/private-cloud-compute-charts-a-narrow-path-to-preserve-privacy/">Private Cloud Compute charts a narrow path to preserve privacy</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Jason Snell at Six Colors digs into Apple&#x27;s Private Cloud Compute architecture and whether it actually delivers on its privacy promises. This is the clearest lay-analysis of PCC&#x27;s technical constraints yet — essential context for anyone in the Apple ecosystem who is thinking about where their Siri/AI queries actually go.</p>
+    <div class="links">
+      <a href="https://sixcolors.com/post/2026/12/private-cloud-compute-charts-a-narrow-path-to-preserve-privacy/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://flaviocopes.com/mac-mini-agent-server/">How to set up a Mac mini or Mac Studio as a 24/7 home server for AI agents</a></h3>
+    <div class="byline">Pinboard Popular · tagged: mac, ai</div>
+    <p class="blurb">A practical step-by-step guide to turning a Mac mini or Mac Studio into an always-on AI agent host — covering wake settings, SSH, Ollama, and agent scheduling. If you want a local AI server that fits in the Apple ecosystem and respects your privacy, this is the how-to you&#x27;ve been waiting for.</p>
+    <div class="links">
+      <a href="https://flaviocopes.com/mac-mini-agent-server/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868">Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤 | tonkotsuboy_com - Speaker Deck</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">A Japanese engineer&#x27;s Speaker Deck talk on strategies for humans to understand and review the flood of PRs Claude Code generates. Even without fluent Japanese, the diagrams and workflow patterns are legible — and the problem of reviewing AI-generated code at volume is immediately relevant to anyone using Claude Code heavily.</p>
+    <div class="links">
+      <a href="https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://platform.claude.com/cookbook/managed-agents-cma-review-pull-requests">Unblocking Code Review with Claude Managed Agents | Claude Cookbook</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Official Anthropic cookbook recipe for using Claude Managed Agents to automate and unblock PR review workflows. A concrete, copy-paste-ready pattern for integrating Claude into your team&#x27;s code review pipeline — directly actionable for anyone already on Claude Code.</p>
+    <div class="links">
+      <a href="https://platform.claude.com/cookbook/managed-agents-cma-review-pull-requests">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://openrouter.ai/state-of-ai/2026">State of AI 2026 | OpenRouter</a></h3>
+    <div class="byline">Pinboard Popular · tagged: lup</div>
+    <p class="blurb">OpenRouter crunches 3.1 quadrillion tokens of routing data to produce the definitive usage breakdown of the AI model landscape in 2026. Which models are actually being used for coding vs. chat vs. agents? This data-rich report cuts through the marketing noise with real adoption numbers.</p>
+    <div class="links">
+      <a href="https://openrouter.ai/state-of-ai/2026">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/github/spec-kit">GitHub - github/spec-kit: 💫 Toolkit to help you get started with Spec-Driven Development</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai, llm, development, dev, tools, spec, sdd, software</div>
+    <p class="blurb">GitHub&#x27;s own toolkit for Spec-Driven Development — writing detailed specs before coding so LLMs (and humans) build the right thing. This is the missing workflow layer for AI-assisted development, and coming from GitHub itself it&#x27;s likely to become the standard. Try it today with your next feature.</p>
+    <div class="links">
+      <a href="https://github.com/github/spec-kit">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind">Apple is delaying Siri Recap and Live Rewind | The Verge</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Apple is pushing back two of its most anticipated AI-adjacent Siri features — Recap and Live Rewind — with no new ship date given. For Apple ecosystem power users who&#x27;ve been holding their breath for smarter Siri, this is a cold splash of water. The delay pattern is becoming a story in itself.</p>
+    <div class="links">
+      <a href="https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://tinyhand.app/">TinyHand: a tiny hand pointer for your Mac</a></h3>
+    <div class="byline">Pinboard Popular · tagged: pointer, hand, presentation, demo, app, osx, stick</div>
+    <p class="blurb">TinyHand puts a cartoon hand-on-a-stick cursor on your Mac screen that taps when you click and draws when you drag — perfect for screen recordings, demos, and video calls. Free, open source, 37 pointer styles. This is the kind of delightful Mac utility that makes screencasts instantly more watchable.</p>
+    <div class="links">
+      <a href="https://tinyhand.app/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.macsparky.com/blog/2026/12/i-write-ai-edits-i-decide/">I Write, AI Edits, I Decide - MacSparky</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">MacSparky&#x27;s David Sparks describes a workflow where he retains full authorial voice while using AI as a targeted editing pass — not a ghostwriter. It&#x27;s a mature, opinionated take on human-AI collaboration that applies equally well to writing docs, blog posts, or technical specs. A good counterpoint to the AI-anxiety pieces in today&#x27;s issue.</p>
+    <div class="links">
+      <a href="https://www.macsparky.com/blog/2026/12/i-write-ai-edits-i-decide/">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>
