@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-17",
+  "stories": [
+    {
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "hn_link": "https://news.ycombinator.com/item?id=50924202",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by jarboot · 3585 points · 905 comments",
+      "blurb": "The world's largest shadow library — aggregating books from Library Genesis, Sci-Hub, Z-Library, and more — is signaling its end. With 3,585 upvotes and nearly 1,000 comments, this is the biggest story on HN today. The implications for open access to knowledge are enormous, and the timing alongside Meta's book-scanning scandal makes it all the more pointed."
+    },
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "hn_link": "https://news.ycombinator.com/item?id=50927980",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by slopinthebag · 2128 points · 854 comments",
+      "blurb": "Canada's Bill C-22 is being described as a generational privacy catastrophe — mandatory backdoors, mass surveillance provisions, the works. VPN provider Windscribe is already pulling out of the country. If you operate infrastructure or have users in Canada, this is worth understanding immediately."
+    },
+    {
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "hn_link": "https://news.ycombinator.com/item?id=50925154",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by todsacerdoti · 1508 points · 425 comments",
+      "blurb": "A new campaign/resource pushing back against carrier lock-in, OS-level surveillance, and the erosion of user control over personal devices. With over 1,500 upvotes, it's clearly resonating. Essential reading for anyone who cares about the Apple/Android privacy debate."
+    },
+    {
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "hn_link": "https://news.ycombinator.com/item?id=50926931",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by sdko · 651 points · 143 comments",
+      "blurb": "Popular VPN provider Windscribe announces it's shutting down Canadian operations in direct response to Bill C-22. This is a concrete, real-world consequence of the new law — not just advocacy noise. The post lays out exactly which provisions made operating a privacy service legally untenable."
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "hn_link": "https://news.ycombinator.com/item?id=50921804",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by eigenBasis · 563 points · 234 comments",
+      "blurb": "Fast.ai's Jeremy Howard argues that AI coding assistants are optimizing for problem-solving while atrophying the more important skill of problem-finding. A sharp critique aimed squarely at Claude Code and Copilot users: when the tool answers every question instantly, do you stop asking better questions? Essential reading for anyone building with AI tools."
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "hn_link": "https://news.ycombinator.com/item?id=50928210",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by MarcScott · 543 points · 226 comments",
+      "blurb": "A new local privilege escalation vulnerability affects every Linux kernel since version 4.20 — that's nearly a decade of releases. If you run any Linux servers or containers, patch immediately. The oss-security post includes technical details and PoC references."
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "hn_link": "https://news.ycombinator.com/item?id=50924548",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "by MrFinch · 533 points · 142 comments",
+      "blurb": "CVE-2026-86990: a researcher discovered that explicitly tapping \"Don't Allow\" in iOS's camera permission dialog didn't actually prevent a CMCapture-based app from accessing the camera. This is a fundamental trust violation in iOS's permission model. If you ship iOS apps or care about the Apple security story, read this."
+    },
+    {
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "hn_link": "https://news.ycombinator.com/item?id=50933107",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by busssard · 409 points · 183 comments",
+      "blurb": "Users are finding that Claude Opus 5.5 triggers safety refusals when asked about Huawei AI hardware and running local LLMs — apparently treating these as sensitive geopolitical topics. This has significant implications for developers using Claude Code who work with local model setups, and raises hard questions about where the safeguard boundaries are drawn."
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "hn_link": "https://news.ycombinator.com/item?id=50923985",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by wondersky · 404 points · 99 comments",
+      "blurb": "Redis has confirmed a breach of its development systems, with attackers exfiltrating backups from 26 customer databases. Official disclosure is out with technical details. If you use Redis Cloud or managed Redis, check your exposure and rotate credentials now."
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "hn_link": "https://news.ycombinator.com/item?id=50928992",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by wondersky · 256 points · 77 comments",
+      "blurb": "PgBouncer drops a critical security release fixing 10 CVEs — including one that let anyone authenticate using the literal string 'MD5' as a password. If you're running a .NET or any backend stack with Postgres behind a bouncer, update immediately. The changelog has the full CVE breakdown."
+    },
+    {
+      "title": "TinyHand: a tiny hand pointer for your Mac",
+      "url": "https://tinyhand.app/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: pointer, hand, presentation, demo, app, osx, stick",
+      "blurb": "A free, open-source macOS utility that puts an animated toy hand cursor on your screen — it taps on click, draws on drag, and comes with 37 pointer styles. Perfect for screen recordings, demos, and dev talks. Zero fluff, ships immediately useful."
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: go, ai, llm",
+      "blurb": "The official Go team blog addresses how LLM-generated code is changing the contribution landscape — quality signals, review burden, and what it means to maintain a standard library when AI can generate plausible-looking but subtly wrong patches. A thoughtful take from people who have to live with the consequences."
+    },
+    {
+      "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+      "category": "AI Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: Facebook, Books, Harm, Archive, AI, LLM, Technofeudalism",
+      "blurb": "404 Media's investigation reveals that Meta's \"Project Vellum\" planned to physically purchase and destroy millions of books after scanning them, specifically to prevent those copies from being used by competitors. The legal and ethical dimensions here are staggering — and directly tied to today's Anna's Archive story."
+    },
+    {
+      "title": "ChatGPT's Skydive desktop voice control is a wild glimpse of the future | The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "OpenAI's Skydive lets ChatGPT control your entire desktop via voice — not just a browser tab, but apps, files, windows, the whole thing. The Verge's hands-on is both impressive and unsettling. Directly relevant to anyone thinking about where AI coding assistants are headed next."
+    },
+    {
+      "title": "Just the Links: Giving You Control Over AI Overviews | Electronic Frontier Foundation",
+      "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, browser, extensions",
+      "blurb": "EFF launches \"Just the Links\" — a free browser extension that strips AI Overviews from Google and Bing results, giving you plain search results back. Actionable right now: install it and reclaim your search UX. A rare case of digital rights advocacy shipping actual software."
+    },
+    {
+      "title": "How to set up a Mac mini or Mac Studio as a 24/7 home server for AI agents",
+      "url": "https://flaviocopes.com/mac-mini-agent-server/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: mac, ai",
+      "blurb": "A practical, step-by-step guide to turning a Mac mini or Mac Studio into an always-on AI agent server — covering wake settings, SSH, running local models, and scheduling. If you're already in the Apple ecosystem and building with AI tools, this is the home-lab setup guide you've been waiting for."
+    },
+    {
+      "title": "Private Cloud Compute charts a narrow path to preserve privacy",
+      "url": "https://sixcolors.com/post/2026/12/private-cloud-compute-charts-a-narrow-path-to-preserve-privacy/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Six Colors' Jason Snell digs into Apple's Private Cloud Compute architecture — how Apple Intelligence offloads queries without exposing data to Apple's servers. A clear-eyed, technically grounded explainer of a genuinely novel privacy approach. Must-read context for understanding what Apple's AI play actually means for user data."
+    },
+    {
+      "title": "Index — A Finder that finds things for you",
+      "url": "https://index.bzgapps.com/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: macapps, software, productivity, utility",
+      "blurb": "Index is a macOS Finder replacement/companion that uses AI-assisted search to surface files by content, context, and meaning — not just filename. For heavy Obsidian users and developers who live in the filesystem, this could replace a lot of Spotlight workarounds. Free to try."
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "category": "Creative Software",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: browser, diffusers, huggingface",
+      "blurb": "Hugging Face ships Diffusers.js, bringing local image, video, and music generation directly to the browser via WebGPU — no server, no API key, no cost. For developers building creative tools or experimenting with generative AI, this is a significant new primitive that runs entirely on-device."
+    },
+    {
+      "title": "gokayfem/shader-skills: Shader Skills helps coding agents write, debug and optimize procedural GLSL",
+      "url": "https://github.com/gokayfem/shader-skills",
+      "category": "Creative Software",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: shaders, awesome, skills, web, webgl",
+      "blurb": "A GitHub repo packaging 275 GLSL distance function snippets and scene scaffolds as a \"skill\" that coding agents (like Claude Code) can use to write, debug, and optimize Shadertoy/WebGL2 shaders. If you do any creative coding or generative graphics work, this is a genuinely useful tool to drop into your AI workflow today."
+    }
+  ]
+}

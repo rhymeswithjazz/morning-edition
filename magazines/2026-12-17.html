@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — December 17, 2026</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for December 17, 2026.">
+<meta property="og:title" content="Morning Edition — December 17, 2026">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2026-12-17.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Thursday · December 17, 2026</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">The end of Anna&#x27;s Archive</a></li>
+      <li><a href="#s2">Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</a></li>
+      <li><a href="#s3">Own Your Phone</a></li>
+      <li><a href="#s4">Windscribe Is Leaving Canada</a></li>
+      <li><a href="#s5">AI undermines decades of research on effective problem solving</a></li>
+      <li><a href="#s6">Linux privilege escalation on every kernel from v4.20</a></li>
+      <li><a href="#s7">Tapping Don&#x27;t Allow did not stop an app from accessing camera in iOS</a></li>
+      <li><a href="#s8">Opus5.5 safeguards trigger when asking about Huawei GPU and local models</a></li>
+      <li><a href="#s9">Redis confirms breach: 8.4 MB of backups from 26 customer databases taken</a></li>
+      <li><a href="#s10">PgBouncer 1.26.2 fixes 10 CVEs, including login with the password &#x27;MD5&#x27;</a></li>
+      <li><a href="#s11">TinyHand: a tiny hand pointer for your Mac</a></li>
+      <li><a href="#s12">Go Contributions in the LLM Era</a></li>
+      <li><a href="#s13">This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI</a></li>
+      <li><a href="#s14">ChatGPT&#x27;s Skydive desktop voice control is a wild glimpse of the future | The Verge</a></li>
+      <li><a href="#s15">Just the Links: Giving You Control Over AI Overviews | Electronic Frontier Foundation</a></li>
+      <li><a href="#s16">How to set up a Mac mini or Mac Studio as a 24/7 home server for AI agents</a></li>
+      <li><a href="#s17">Private Cloud Compute charts a narrow path to preserve privacy</a></li>
+      <li><a href="#s18">Index — A Finder that finds things for you</a></li>
+      <li><a href="#s19">Introducing Diffusers.js: local image, video and music generation in your browser</a></li>
+      <li><a href="#s20">gokayfem/shader-skills: Shader Skills helps coding agents write, debug and optimize procedural GLSL</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://annas-archive.gl/">The end of Anna&#x27;s Archive</a></h3>
+    <div class="byline">by jarboot · 3585 points · 905 comments</div>
+    <p class="blurb">The world&#x27;s largest shadow library — aggregating books from Library Genesis, Sci-Hub, Z-Library, and more — is signaling its end. With 3,585 upvotes and nearly 1,000 comments, this is the biggest story on HN today. The implications for open access to knowledge are enormous, and the timing alongside Meta&#x27;s book-scanning scandal makes it all the more pointed.</p>
+    <div class="links">
+      <a href="https://annas-archive.gl/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50924202">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=50927980">Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</a></h3>
+    <div class="byline">by slopinthebag · 2128 points · 854 comments</div>
+    <p class="blurb">Canada&#x27;s Bill C-22 is being described as a generational privacy catastrophe — mandatory backdoors, mass surveillance provisions, the works. VPN provider Windscribe is already pulling out of the country. If you operate infrastructure or have users in Canada, this is worth understanding immediately.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=50927980">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50927980">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.ownyourphone.org/">Own Your Phone</a></h3>
+    <div class="byline">by todsacerdoti · 1508 points · 425 comments</div>
+    <p class="blurb">A new campaign/resource pushing back against carrier lock-in, OS-level surveillance, and the erosion of user control over personal devices. With over 1,500 upvotes, it&#x27;s clearly resonating. Essential reading for anyone who cares about the Apple/Android privacy debate.</p>
+    <div class="links">
+      <a href="https://www.ownyourphone.org/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50925154">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://windscribe.com/blog/windscribe-is-leaving-canada/">Windscribe Is Leaving Canada</a></h3>
+    <div class="byline">by sdko · 651 points · 143 comments</div>
+    <p class="blurb">Popular VPN provider Windscribe announces it&#x27;s shutting down Canadian operations in direct response to Bill C-22. This is a concrete, real-world consequence of the new law — not just advocacy noise. The post lays out exactly which provisions made operating a privacy service legally untenable.</p>
+    <div class="links">
+      <a href="https://windscribe.com/blog/windscribe-is-leaving-canada/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50926931">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.fast.ai/posts/2026-12-09-problem-finding/">AI undermines decades of research on effective problem solving</a></h3>
+    <div class="byline">by eigenBasis · 563 points · 234 comments</div>
+    <p class="blurb">Fast.ai&#x27;s Jeremy Howard argues that AI coding assistants are optimizing for problem-solving while atrophying the more important skill of problem-finding. A sharp critique aimed squarely at Claude Code and Copilot users: when the tool answers every question instantly, do you stop asking better questions? Essential reading for anyone building with AI tools.</p>
+    <div class="links">
+      <a href="https://www.fast.ai/posts/2026-12-09-problem-finding/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50921804">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://seclists.org/oss-sec/2026/q4/1214">Linux privilege escalation on every kernel from v4.20</a></h3>
+    <div class="byline">by MarcScott · 543 points · 226 comments</div>
+    <p class="blurb">A new local privilege escalation vulnerability affects every Linux kernel since version 4.20 — that&#x27;s nearly a decade of releases. If you run any Linux servers or containers, patch immediately. The oss-security post includes technical details and PoC references.</p>
+    <div class="links">
+      <a href="https://seclists.org/oss-sec/2026/q4/1214">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50928210">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/">Tapping Don&#x27;t Allow did not stop an app from accessing camera in iOS</a></h3>
+    <div class="byline">by MrFinch · 533 points · 142 comments</div>
+    <p class="blurb">CVE-2026-86990: a researcher discovered that explicitly tapping &quot;Don&#x27;t Allow&quot; in iOS&#x27;s camera permission dialog didn&#x27;t actually prevent a CMCapture-based app from accessing the camera. This is a fundamental trust violation in iOS&#x27;s permission model. If you ship iOS apps or care about the Apple security story, read this.</p>
+    <div class="links">
+      <a href="https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50924548">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=50933107">Opus5.5 safeguards trigger when asking about Huawei GPU and local models</a></h3>
+    <div class="byline">by busssard · 409 points · 183 comments</div>
+    <p class="blurb">Users are finding that Claude Opus 5.5 triggers safety refusals when asked about Huawei AI hardware and running local LLMs — apparently treating these as sensitive geopolitical topics. This has significant implications for developers using Claude Code who work with local model setups, and raises hard questions about where the safeguard boundaries are drawn.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=50933107">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50933107">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://redis.io/blog/security-incident-redis-development-systems-122026/">Redis confirms breach: 8.4 MB of backups from 26 customer databases taken</a></h3>
+    <div class="byline">by wondersky · 404 points · 99 comments</div>
+    <p class="blurb">Redis has confirmed a breach of its development systems, with attackers exfiltrating backups from 26 customer databases. Official disclosure is out with technical details. If you use Redis Cloud or managed Redis, check your exposure and rotate credentials now.</p>
+    <div class="links">
+      <a href="https://redis.io/blog/security-incident-redis-development-systems-122026/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50923985">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.pgbouncer.org/changelog.html#pgbouncer-126x">PgBouncer 1.26.2 fixes 10 CVEs, including login with the password &#x27;MD5&#x27;</a></h3>
+    <div class="byline">by wondersky · 256 points · 77 comments</div>
+    <p class="blurb">PgBouncer drops a critical security release fixing 10 CVEs — including one that let anyone authenticate using the literal string &#x27;MD5&#x27; as a password. If you&#x27;re running a .NET or any backend stack with Postgres behind a bouncer, update immediately. The changelog has the full CVE breakdown.</p>
+    <div class="links">
+      <a href="https://www.pgbouncer.org/changelog.html#pgbouncer-126x">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50928992">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story applies" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://tinyhand.app/">TinyHand: a tiny hand pointer for your Mac</a></h3>
+    <div class="byline">Pinboard Popular · tagged: pointer, hand, presentation, demo, app, osx, stick</div>
+    <p class="blurb">A free, open-source macOS utility that puts an animated toy hand cursor on your screen — it taps on click, draws on drag, and comes with 37 pointer styles. Perfect for screen recordings, demos, and dev talks. Zero fluff, ships immediately useful.</p>
+    <div class="links">
+      <a href="https://tinyhand.app/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://go.dev/blog/llm-era">Go Contributions in the LLM Era</a></h3>
+    <div class="byline">Pinboard Popular · tagged: go, ai, llm</div>
+    <p class="blurb">The official Go team blog addresses how LLM-generated code is changing the contribution landscape — quality signals, review burden, and what it means to maintain a standard library when AI can generate plausible-looking but subtly wrong patches. A thoughtful take from people who have to live with the consequences.</p>
+    <div class="links">
+      <a href="https://go.dev/blog/llm-era">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">AI Tools</span>
+    </div>
+    <h3><a href="https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/">This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI</a></h3>
+    <div class="byline">Pinboard Popular · tagged: Facebook, Books, Harm, Archive, AI, LLM, Technofeudalism</div>
+    <p class="blurb">404 Media&#x27;s investigation reveals that Meta&#x27;s &quot;Project Vellum&quot; planned to physically purchase and destroy millions of books after scanning them, specifically to prevent those copies from being used by competitors. The legal and ethical dimensions here are staggering — and directly tied to today&#x27;s Anna&#x27;s Archive story.</p>
+    <div class="links">
+      <a href="https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on">ChatGPT&#x27;s Skydive desktop voice control is a wild glimpse of the future | The Verge</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">OpenAI&#x27;s Skydive lets ChatGPT control your entire desktop via voice — not just a browser tab, but apps, files, windows, the whole thing. The Verge&#x27;s hands-on is both impressive and unsettling. Directly relevant to anyone thinking about where AI coding assistants are headed next.</p>
+    <div class="links">
+      <a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews">Just the Links: Giving You Control Over AI Overviews | Electronic Frontier Foundation</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai, browser, extensions</div>
+    <p class="blurb">EFF launches &quot;Just the Links&quot; — a free browser extension that strips AI Overviews from Google and Bing results, giving you plain search results back. Actionable right now: install it and reclaim your search UX. A rare case of digital rights advocacy shipping actual software.</p>
+    <div class="links">
+      <a href="https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://flaviocopes.com/mac-mini-agent-server/">How to set up a Mac mini or Mac Studio as a 24/7 home server for AI agents</a></h3>
+    <div class="byline">Pinboard Popular · tagged: mac, ai</div>
+    <p class="blurb">A practical, step-by-step guide to turning a Mac mini or Mac Studio into an always-on AI agent server — covering wake settings, SSH, running local models, and scheduling. If you&#x27;re already in the Apple ecosystem and building with AI tools, this is the home-lab setup guide you&#x27;ve been waiting for.</p>
+    <div class="links">
+      <a href="https://flaviocopes.com/mac-mini-agent-server/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://sixcolors.com/post/2026/12/private-cloud-compute-charts-a-narrow-path-to-preserve-privacy/">Private Cloud Compute charts a narrow path to preserve privacy</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Six Colors&#x27; Jason Snell digs into Apple&#x27;s Private Cloud Compute architecture — how Apple Intelligence offloads queries without exposing data to Apple&#x27;s servers. A clear-eyed, technically grounded explainer of a genuinely novel privacy approach. Must-read context for understanding what Apple&#x27;s AI play actually means for user data.</p>
+    <div class="links">
+      <a href="https://sixcolors.com/post/2026/12/private-cloud-compute-charts-a-narrow-path-to-preserve-privacy/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://index.bzgapps.com/">Index — A Finder that finds things for you</a></h3>
+    <div class="byline">Pinboard Popular · tagged: macapps, software, productivity, utility</div>
+    <p class="blurb">Index is a macOS Finder replacement/companion that uses AI-assisted search to surface files by content, context, and meaning — not just filename. For heavy Obsidian users and developers who live in the filesystem, this could replace a lot of Spotlight workarounds. Free to try.</p>
+    <div class="links">
+      <a href="https://index.bzgapps.com/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">Creative Software</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://huggingface.co/blog/diffusersjs">Introducing Diffusers.js: local image, video and music generation in your browser</a></h3>
+    <div class="byline">Pinboard Popular · tagged: browser, diffusers, huggingface</div>
+    <p class="blurb">Hugging Face ships Diffusers.js, bringing local image, video, and music generation directly to the browser via WebGPU — no server, no API key, no cost. For developers building creative tools or experimenting with generative AI, this is a significant new primitive that runs entirely on-device.</p>
+    <div class="links">
+      <a href="https://huggingface.co/blog/diffusersjs">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">Creative Software</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/gokayfem/shader-skills">gokayfem/shader-skills: Shader Skills helps coding agents write, debug and optimize procedural GLSL</a></h3>
+    <div class="byline">Pinboard Popular · tagged: shaders, awesome, skills, web, webgl</div>
+    <p class="blurb">A GitHub repo packaging 275 GLSL distance function snippets and scene scaffolds as a &quot;skill&quot; that coding agents (like Claude Code) can use to write, debug, and optimize Shadertoy/WebGL2 shaders. If you do any creative coding or generative graphics work, this is a genuinely useful tool to drop into your AI workflow today.</p>
+    <div class="links">
+      <a href="https://github.com/gokayfem/shader-skills">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>
