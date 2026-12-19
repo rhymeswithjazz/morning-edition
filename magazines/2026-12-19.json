@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-19",
+  "stories": [
+    {
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "hn_link": "https://news.ycombinator.com/item?id=50953345",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by guybedo · 719 points · 402 comments",
+      "blurb": "Anthropic has open-sourced Rattle, a new language designed for structured AI reasoning and tool use. Coming directly from the makers of Claude, this is essential reading for anyone building AI-powered workflows. With 402 comments on HN, the community has a lot of opinions about where this fits alongside existing approaches."
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "hn_link": "https://news.ycombinator.com/item?id=50958822",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by modulovalue · 510 points · 129 comments",
+      "blurb": "Hot on the heels of Rattle's release, a developer has already found three bugs in its formally-verified parser — a sharp reminder that 'verified' doesn't mean bug-free. The post is a meticulous teardown that doubles as a great primer on the limits of formal methods. Must-read companion to the Rattle announcement above."
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "hn_link": "https://news.ycombinator.com/item?id=50953587",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by _hmj · 745 points · 610 comments",
+      "blurb": "Google announces Gemini Helium, a new lightweight model in the Gemini family. With 610 comments it's the most-discussed story today, suggesting something meaningfully different about its capabilities or pricing. Worth watching as a potential Claude alternative for cost-sensitive agentic tasks."
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "hn_link": "https://news.ycombinator.com/item?id=50953208",
+      "category": "AI Tools",
+      "applies": false,
+      "byline": "by ilkkao · 454 points · 203 comments",
+      "blurb": "OpenAI ships full-duplex video to GPT-Live-1.2, meaning the model can see and respond to video in real time without turn-taking delays. This is a capability step-change for multimodal AI interfaces. The race for real-time AI presence is heating up fast."
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "hn_link": "https://news.ycombinator.com/item?id=50960304",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by surprisetalk · 599 points · 621 comments",
+      "blurb": "Anthropic outlines expanded safety guardrails for AI research contexts — directly relevant to anyone using Claude Code or Claude APIs in a professional setting. The 621-comment thread is a proxy war between accelerationists and safety advocates. Know what your tooling is doing behind the scenes."
+    },
+    {
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "hn_link": "https://news.ycombinator.com/item?id=50957204",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by MadrasThorn · 310 points · 120 comments",
+      "blurb": "Attackers compromised GitHub accounts at Redis and got access to a package signing key — a supply-chain attack that should make every developer nervous about their dependency chain. If you use Redis in any project, audit your lockfiles now. This is the kind of breach that propagates silently for weeks."
+    },
+    {
+      "title": "\"Reject all\" didn't stop tracking on popular websites where the click worked",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "hn_link": "https://news.ycombinator.com/item?id=50961743",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by ravipatib · 322 points · 158 comments",
+      "blurb": "New research shows that even when consent banners correctly registered a 'Reject all' click, tracking continued on a significant portion of popular sites. The gap between legal compliance theater and actual privacy is wider than ever. Great data to bookmark next time someone claims GDPR solved anything."
+    },
+    {
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "hn_link": "https://news.ycombinator.com/item?id=50957123",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "by aghuang · 391 points · 242 comments",
+      "blurb": "CockroachDB joins the growing list of open-core databases pulling future versions behind a proprietary wall. If CockroachDB is in your stack or on your radar, now is the time to evaluate your options. The HN thread is a sharp discussion on the sustainability of open-source database businesses."
+    },
+    {
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "hn_link": "https://news.ycombinator.com/item?id=50961089",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by kuahyeow · 161 points · 21 comments",
+      "blurb": "GitLab becomes one of the first major dev platforms to support post-quantum SSH key types, future-proofing against harvest-now-decrypt-later attacks. Actionable today: generate a PQ key and add it to your GitLab account. The quantum threat timeline keeps moving closer."
+    },
+    {
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "hn_link": "https://news.ycombinator.com/item?id=50962809",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "by 0-day · 487 points · 120 comments",
+      "blurb": "A cautionary tale: Wix appears to have seized a domain during a failed transfer, locked the owner out, and refused to return it. If you have domains or sites on Wix, this thread is a cold reminder that platform lock-in carries real ownership risk. Move your domains to a registrar you control."
+    },
+    {
+      "title": "yetone/magpie: Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
+      "url": "https://github.com/yetone/magpie",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Magpie is a macOS menu bar app that lets you route different AI coding agents — Claude Code, Codex, etc. — to different backend models from a single interface. For anyone mixing and matching AI tools depending on cost and task, this is an immediately useful utility. Directly relevant to the Claude Code user."
+    },
+    {
+      "title": "Talk",
+      "url": "https://freefall.run/",
+      "category": "New Apple apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, app, mac",
+      "blurb": "Freefall is a free, open-source AI agent for Mac that takes voice commands and autonomously clicks, types, and scrolls through your apps using Claude, GPT, Gemini, or a local model. Think of it as a macOS automation layer powered by an LLM — and it's fully open source. Try it today."
+    },
+    {
+      "title": "iPhone 18 Pro Review: The Everywhere Camera",
+      "url": "https://www.lux.camera/iphone-18-pro-review/",
+      "category": "New Apple apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: via:feedbin",
+      "blurb": "Lux (makers of Halide) deliver their signature deep-dive into the iPhone 18 Pro camera system, dubbing it 'The Everywhere Camera.' This is the most technically rigorous iPhone camera review you'll find, covering sensor, computational photography, and real-world shooting. Essential for the Apple ecosystem reader."
+    },
+    {
+      "title": "Lyria 4: AI music generation and co-production",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "category": "Creative software",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: music, generation, google",
+      "blurb": "Google DeepMind ships Lyria 4, its latest AI music generation model with significant gains in co-production capabilities — think stems, style control, and longer coherent compositions. The creative AI space is moving as fast as the language model space now. Worth a listen."
+    },
+    {
+      "title": "Jonas Hietala: Pixel art for an incompetent artist",
+      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+      "category": "Creative software",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: textart, pixelart",
+      "blurb": "A developer with no art background documents their journey learning pixel art from scratch — tools, workflow, and hard-won lessons. It's a charming, practical post that doubles as a resource guide. Good weekend reading for anyone who's always wanted to make game sprites."
+    },
+    {
+      "title": "Just the Links – EFF's AI Overview Blocker | Electronic Frontier Foundation",
+      "url": "https://www.eff.org/pages/just-links",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: searchengine, ai, browser, addon, eff",
+      "blurb": "The EFF has shipped 'Just the Links,' a free browser extension that strips AI-generated summaries from Google and Bing search results, giving you back a clean list of links. Install it in two minutes if you're tired of hallucinated overviews burying real sources. A direct, actionable tool from a trusted org."
+    },
+    {
+      "title": "Some final thoughts for the students in my grad PL class - decomposition ∘ al",
+      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+      "category": "AI Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: programming, programming-languages, design, culture, ai, llm",
+      "blurb": "A PL professor's parting thoughts to grad students grappling with LLMs and programming language design — thoughtful, opinionated, and outside the usual hype loop. Addresses how AI changes what it means to learn and practice language design. Worth slow reading."
+    },
+    {
+      "title": "Go vs Rust: What happens under the hood — PlanetScale",
+      "url": "https://planetscale.com/blog/go-vs-rust",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: go, rust, vs",
+      "blurb": "PlanetScale digs into the runtime mechanics of Go and Rust — memory models, GC pauses, stack management — with practical benchmarks showing where each shines. Not a superficial comparison: this is the kind of under-the-hood analysis that actually helps you make an architectural decision."
+    },
+    {
+      "title": "Pirate Face — Turn AI into torrents that live forever",
+      "url": "https://pirateface.co/",
+      "category": "AI Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: bittorrent, ai, preservation",
+      "blurb": "Pirate Face distributes open-source AI models — LLMs, image generators, datasets — as magnet links via BitTorrent, with no single owner or point of failure. It's a clever preservation play: if a model gets taken down from HuggingFace, it lives on in the swarm. Interesting infrastructure for AI model resilience."
+    },
+    {
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "by rendx · 1280 points · 345 comments",
+      "blurb": "The top HN story today: a web tool for triaging and prioritizing which torrents in Anna's Archive's massive swarm most need seeding. It's a crowd-sourced library resilience project dressed up as a BitTorrent dashboard. If you care about open access to knowledge, this is worth seeding."
+    }
+  ]
+}

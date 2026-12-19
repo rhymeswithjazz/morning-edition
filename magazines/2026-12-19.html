@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — December 19, 2026</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for December 19, 2026.">
+<meta property="og:title" content="Morning Edition — December 19, 2026">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2026-12-19.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Saturday · December 19, 2026</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">Anthropic&#x27;s Rattle Language</a></li>
+      <li><a href="#s2">Three bugs in Anthropic&#x27;s verified Rattle parser</a></li>
+      <li><a href="#s3">Gemini Helium</a></li>
+      <li><a href="#s4">GPT‑Live‑1.2 with full-duplex video</a></li>
+      <li><a href="#s5">Expanding our safeguards on AI research</a></li>
+      <li><a href="#s6">Redis confirms GitHub breach: Hijacked accounts hit signing key</a></li>
+      <li><a href="#s7">&quot;Reject all&quot; didn&#x27;t stop tracking on popular websites where the click worked</a></li>
+      <li><a href="#s8">New versions of CockroachDB are going to be closed source</a></li>
+      <li><a href="#s9">Gitlab.com now supports post-quantum SSH keys</a></li>
+      <li><a href="#s10">Wix refunded my com domain transfer, locked my account, and now claims ownership</a></li>
+      <li><a href="#s11">yetone/magpie: Every agent&#x27;s model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.</a></li>
+      <li><a href="#s12">Talk</a></li>
+      <li><a href="#s13">iPhone 18 Pro Review: The Everywhere Camera</a></li>
+      <li><a href="#s14">Lyria 4: AI music generation and co-production</a></li>
+      <li><a href="#s15">Jonas Hietala: Pixel art for an incompetent artist</a></li>
+      <li><a href="#s16">Just the Links – EFF&#x27;s AI Overview Blocker | Electronic Frontier Foundation</a></li>
+      <li><a href="#s17">Some final thoughts for the students in my grad PL class - decomposition ∘ al</a></li>
+      <li><a href="#s18">Go vs Rust: What happens under the hood — PlanetScale</a></li>
+      <li><a href="#s19">Pirate Face — Turn AI into torrents that live forever</a></li>
+      <li><a href="#s20">Anna&#x27;s Archive Torrent Swarm Triage</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story applies" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/anthropics/rattle">Anthropic&#x27;s Rattle Language</a></h3>
+    <div class="byline">by guybedo · 719 points · 402 comments</div>
+    <p class="blurb">Anthropic has open-sourced Rattle, a new language designed for structured AI reasoning and tool use. Coming directly from the makers of Claude, this is essential reading for anyone building AI-powered workflows. With 402 comments on HN, the community has a lot of opinions about where this fits alongside existing approaches.</p>
+    <div class="links">
+      <a href="https://github.com/anthropics/rattle">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50953345">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">Three bugs in Anthropic&#x27;s verified Rattle parser</a></h3>
+    <div class="byline">by modulovalue · 510 points · 129 comments</div>
+    <p class="blurb">Hot on the heels of Rattle&#x27;s release, a developer has already found three bugs in its formally-verified parser — a sharp reminder that &#x27;verified&#x27; doesn&#x27;t mean bug-free. The post is a meticulous teardown that doubles as a great primer on the limits of formal methods. Must-read companion to the Rattle announcement above.</p>
+    <div class="links">
+      <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50958822">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium</a></h3>
+    <div class="byline">by _hmj · 745 points · 610 comments</div>
+    <p class="blurb">Google announces Gemini Helium, a new lightweight model in the Gemini family. With 610 comments it&#x27;s the most-discussed story today, suggesting something meaningfully different about its capabilities or pricing. Worth watching as a potential Claude alternative for cost-sensitive agentic tasks.</p>
+    <div class="links">
+      <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50953587">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">AI Tools</span>
+    </div>
+    <h3><a href="https://openai.com/index/introducing-gpt-live-1-2/">GPT‑Live‑1.2 with full-duplex video</a></h3>
+    <div class="byline">by ilkkao · 454 points · 203 comments</div>
+    <p class="blurb">OpenAI ships full-duplex video to GPT-Live-1.2, meaning the model can see and respond to video in real time without turn-taking delays. This is a capability step-change for multimodal AI interfaces. The race for real-time AI presence is heating up fast.</p>
+    <div class="links">
+      <a href="https://openai.com/index/introducing-gpt-live-1-2/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50953208">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Expanding our safeguards on AI research</a></h3>
+    <div class="byline">by surprisetalk · 599 points · 621 comments</div>
+    <p class="blurb">Anthropic outlines expanded safety guardrails for AI research contexts — directly relevant to anyone using Claude Code or Claude APIs in a professional setting. The 621-comment thread is a proxy war between accelerationists and safety advocates. Know what your tooling is doing behind the scenes.</p>
+    <div class="links">
+      <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50960304">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://knoxcall.com/blog/article/redis-github-breach-package-signing-key">Redis confirms GitHub breach: Hijacked accounts hit signing key</a></h3>
+    <div class="byline">by MadrasThorn · 310 points · 120 comments</div>
+    <p class="blurb">Attackers compromised GitHub accounts at Redis and got access to a package signing key — a supply-chain attack that should make every developer nervous about their dependency chain. If you use Redis in any project, audit your lockfiles now. This is the kind of breach that propagates silently for weeks.</p>
+    <div class="links">
+      <a href="https://knoxcall.com/blog/article/redis-github-breach-package-signing-key">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50957204">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://opendingo.com/research/2026-11-popular-websites">&quot;Reject all&quot; didn&#x27;t stop tracking on popular websites where the click worked</a></h3>
+    <div class="byline">by ravipatib · 322 points · 158 comments</div>
+    <p class="blurb">New research shows that even when consent banners correctly registered a &#x27;Reject all&#x27; click, tracking continued on a significant portion of popular sites. The gap between legal compliance theater and actual privacy is wider than ever. Great data to bookmark next time someone claims GDPR solved anything.</p>
+    <div class="links">
+      <a href="https://opendingo.com/research/2026-11-popular-websites">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50961743">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://www.cockroachlabs.com/blog/source-code-protection/">New versions of CockroachDB are going to be closed source</a></h3>
+    <div class="byline">by aghuang · 391 points · 242 comments</div>
+    <p class="blurb">CockroachDB joins the growing list of open-core databases pulling future versions behind a proprietary wall. If CockroachDB is in your stack or on your radar, now is the time to evaluate your options. The HN thread is a sharp discussion on the sustainability of open-source database businesses.</p>
+    <div class="links">
+      <a href="https://www.cockroachlabs.com/blog/source-code-protection/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50957123">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/">Gitlab.com now supports post-quantum SSH keys</a></h3>
+    <div class="byline">by kuahyeow · 161 points · 21 comments</div>
+    <p class="blurb">GitLab becomes one of the first major dev platforms to support post-quantum SSH key types, future-proofing against harvest-now-decrypt-later attacks. Actionable today: generate a PQ key and add it to your GitLab account. The quantum threat timeline keeps moving closer.</p>
+    <div class="links">
+      <a href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50961089">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=50962809">Wix refunded my com domain transfer, locked my account, and now claims ownership</a></h3>
+    <div class="byline">by 0-day · 487 points · 120 comments</div>
+    <p class="blurb">A cautionary tale: Wix appears to have seized a domain during a failed transfer, locked the owner out, and refused to return it. If you have domains or sites on Wix, this thread is a cold reminder that platform lock-in carries real ownership risk. Move your domains to a registrar you control.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=50962809">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50962809">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story applies" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/yetone/magpie">yetone/magpie: Every agent&#x27;s model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Magpie is a macOS menu bar app that lets you route different AI coding agents — Claude Code, Codex, etc. — to different backend models from a single interface. For anyone mixing and matching AI tools depending on cost and task, this is an immediately useful utility. Directly relevant to the Claude Code user.</p>
+    <div class="links">
+      <a href="https://github.com/yetone/magpie">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">New Apple apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://freefall.run/">Talk</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai, app, mac</div>
+    <p class="blurb">Freefall is a free, open-source AI agent for Mac that takes voice commands and autonomously clicks, types, and scrolls through your apps using Claude, GPT, Gemini, or a local model. Think of it as a macOS automation layer powered by an LLM — and it&#x27;s fully open source. Try it today.</p>
+    <div class="links">
+      <a href="https://freefall.run/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">New Apple apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.lux.camera/iphone-18-pro-review/">iPhone 18 Pro Review: The Everywhere Camera</a></h3>
+    <div class="byline">Pinboard Popular · tagged: via:feedbin</div>
+    <p class="blurb">Lux (makers of Halide) deliver their signature deep-dive into the iPhone 18 Pro camera system, dubbing it &#x27;The Everywhere Camera.&#x27; This is the most technically rigorous iPhone camera review you&#x27;ll find, covering sensor, computational photography, and real-world shooting. Essential for the Apple ecosystem reader.</p>
+    <div class="links">
+      <a href="https://www.lux.camera/iphone-18-pro-review/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">Creative software</span>
+    </div>
+    <h3><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">Lyria 4: AI music generation and co-production</a></h3>
+    <div class="byline">Pinboard Popular · tagged: music, generation, google</div>
+    <p class="blurb">Google DeepMind ships Lyria 4, its latest AI music generation model with significant gains in co-production capabilities — think stems, style control, and longer coherent compositions. The creative AI space is moving as fast as the language model space now. Worth a listen.</p>
+    <div class="links">
+      <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">Creative software</span>
+    </div>
+    <h3><a href="https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/">Jonas Hietala: Pixel art for an incompetent artist</a></h3>
+    <div class="byline">Pinboard Popular · tagged: textart, pixelart</div>
+    <p class="blurb">A developer with no art background documents their journey learning pixel art from scratch — tools, workflow, and hard-won lessons. It&#x27;s a charming, practical post that doubles as a resource guide. Good weekend reading for anyone who&#x27;s always wanted to make game sprites.</p>
+    <div class="links">
+      <a href="https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.eff.org/pages/just-links">Just the Links – EFF&#x27;s AI Overview Blocker | Electronic Frontier Foundation</a></h3>
+    <div class="byline">Pinboard Popular · tagged: searchengine, ai, browser, addon, eff</div>
+    <p class="blurb">The EFF has shipped &#x27;Just the Links,&#x27; a free browser extension that strips AI-generated summaries from Google and Bing search results, giving you back a clean list of links. Install it in two minutes if you&#x27;re tired of hallucinated overviews burying real sources. A direct, actionable tool from a trusted org.</p>
+    <div class="links">
+      <a href="https://www.eff.org/pages/just-links">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">AI Tools</span>
+    </div>
+    <h3><a href="https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/">Some final thoughts for the students in my grad PL class - decomposition ∘ al</a></h3>
+    <div class="byline">Pinboard Popular · tagged: programming, programming-languages, design, culture, ai, llm</div>
+    <p class="blurb">A PL professor&#x27;s parting thoughts to grad students grappling with LLMs and programming language design — thoughtful, opinionated, and outside the usual hype loop. Addresses how AI changes what it means to learn and practice language design. Worth slow reading.</p>
+    <div class="links">
+      <a href="https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://planetscale.com/blog/go-vs-rust">Go vs Rust: What happens under the hood — PlanetScale</a></h3>
+    <div class="byline">Pinboard Popular · tagged: go, rust, vs</div>
+    <p class="blurb">PlanetScale digs into the runtime mechanics of Go and Rust — memory models, GC pauses, stack management — with practical benchmarks showing where each shines. Not a superficial comparison: this is the kind of under-the-hood analysis that actually helps you make an architectural decision.</p>
+    <div class="links">
+      <a href="https://planetscale.com/blog/go-vs-rust">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">AI Tools</span>
+    </div>
+    <h3><a href="https://pirateface.co/">Pirate Face — Turn AI into torrents that live forever</a></h3>
+    <div class="byline">Pinboard Popular · tagged: bittorrent, ai, preservation</div>
+    <p class="blurb">Pirate Face distributes open-source AI models — LLMs, image generators, datasets — as magnet links via BitTorrent, with no single owner or point of failure. It&#x27;s a clever preservation play: if a model gets taken down from HuggingFace, it lives on in the swarm. Interesting infrastructure for AI model resilience.</p>
+    <div class="links">
+      <a href="https://pirateface.co/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://project-elyx.github.io/ATor/">Anna&#x27;s Archive Torrent Swarm Triage</a></h3>
+    <div class="byline">by rendx · 1280 points · 345 comments</div>
+    <p class="blurb">The top HN story today: a web tool for triaging and prioritizing which torrents in Anna&#x27;s Archive&#x27;s massive swarm most need seeding. It&#x27;s a crowd-sourced library resilience project dressed up as a BitTorrent dashboard. If you care about open access to knowledge, this is worth seeding.</p>
+    <div class="links">
+      <a href="https://project-elyx.github.io/ATor/">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>
