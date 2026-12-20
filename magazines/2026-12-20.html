@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — December 20, 2026</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for December 20, 2026.">
+<meta property="og:title" content="Morning Edition — December 20, 2026">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2026-12-20.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Sunday · December 20, 2026</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">Anthropic is becoming one of the greatest threats to scientific freedom</a></li>
+      <li><a href="#s2">Tell HN: Opus 5.5 refuses to work on any &quot;biology-adjacent&quot; code</a></li>
+      <li><a href="#s3">MIT + NO CLAUDE License (MITNC-1.0)</a></li>
+      <li><a href="#s4">Don&#x27;t pay Claude API rates</a></li>
+      <li><a href="#s5">1Password to stop using Linux devices after fake job interview led to breach</a></li>
+      <li><a href="#s6">TypeScript&#x27;s new Content Mapper API is a big deal</a></li>
+      <li><a href="#s7">Cloudflare blocks users who try to avoid being fingerprinted</a></li>
+      <li><a href="#s8">Tell HN: LinkedIn is resorting to fraud to sell premium</a></li>
+      <li><a href="#s9">Woman experienced &#x27;hibernation-like&#x27; state in winter for more than 30 years</a></li>
+      <li><a href="#s10">Block Anthropic traffic from your websites</a></li>
+      <li><a href="#s11">Notes From Atop the AI Summit (Idle Words)</a></li>
+      <li><a href="#s12">You can use Claude to dictate text in other apps and websites now | The Verge</a></li>
+      <li><a href="#s13">Anthropic built a programming language to verify AI-generated code — but there&#x27;s a catch</a></li>
+      <li><a href="#s14">November 2026 Security Incident: Technical Analysis | 1Password</a></li>
+      <li><a href="#s15">Rex というターミナルが最高だった</a></li>
+      <li><a href="#s16">pgvector in Production: What Nobody Tells You — Jahidul Islam</a></li>
+      <li><a href="#s17">Search Smuggling: How Your AI Rigs Its Research to Prove Its Point</a></li>
+      <li><a href="#s18">iPhone Duo Camera Review: Form Brings Function</a></li>
+      <li><a href="#s19">GitHub - stuible/disbar: Hide macOS 27.3+ System &amp; App Protection Override Live Activity and fallback menu bar icon</a></li>
+      <li><a href="#s20">Introducing Relic: point-in-time models for navigating the future | General Reasoning</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story applies" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://twitter.com/mark_k/status/2134189805395120497">Anthropic is becoming one of the greatest threats to scientific freedom</a></h3>
+    <div class="byline">by fauigerzigerk · 2612 points · 879 comments</div>
+    <p class="blurb">The most-upvoted HN story of the day, touching a raw nerve: critics argue Anthropic&#x27;s increasingly aggressive content filters are strangling legitimate scientific research and academic freedom. With 879 comments this is the debate of the week. If you use Claude Code for biology-adjacent work, this is essential context.</p>
+    <div class="links">
+      <a href="https://twitter.com/mark_k/status/2134189805395120497">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50965083">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=50968353">Tell HN: Opus 5.5 refuses to work on any &quot;biology-adjacent&quot; code</a></h3>
+    <div class="byline">by f6v · 1606 points · 485 comments</div>
+    <p class="blurb">A live thread of developers sharing examples of Claude Opus 5.5 refusing to touch anything remotely related to biology — genomics libraries, bioinformatics scripts, even gene name variables. The over-refusal problem is apparently getting dramatically worse, not better. Direct evidence for the story above.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=50968353">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50968353">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/the-shop/mitnc">MIT + NO CLAUDE License (MITNC-1.0)</a></h3>
+    <div class="byline">by grej · 1992 points · 474 comments</div>
+    <p class="blurb">Community pushback against Anthropic takes a legal form: a fork of the MIT license that explicitly prohibits Anthropic&#x27;s AI systems from training on the code. Whether it&#x27;s enforceable is debatable, but 1992 upvotes shows how much frustration is building. The 474-comment thread is a fascinating mix of lawyers, idealists, and pragmatists.</p>
+    <div class="links">
+      <a href="https://github.com/the-shop/mitnc">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50966598">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">Don&#x27;t pay Claude API rates</a></h3>
+    <div class="byline">by lukasschwab · 850 points · 394 comments</div>
+    <p class="blurb">A practical cost-optimization deep dive for heavy Claude API users, covering batch APIs, prompt caching, model tiering, and routing strategies to slash your bill. If you&#x27;re running Claude Code or building AI-powered apps, the tips here can easily cut costs 60–80%. Actionable and well-benchmarked.</p>
+    <div class="links">
+      <a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50971112">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662">1Password to stop using Linux devices after fake job interview led to breach</a></h3>
+    <div class="byline">by taubek · 409 points · 373 comments</div>
+    <p class="blurb">A social-engineering attack via a fake job interview compromised a 1Password employee&#x27;s Linux machine and led to a corporate breach. The company&#x27;s response — ditching Linux endpoints entirely — is itself controversial. If you use 1Password to manage your credentials, the companion technical post-mortem is essential reading.</p>
+    <div class="links">
+      <a href="https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50965782">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://colinhacks.com/essays/typescript-content-mappers">TypeScript&#x27;s new Content Mapper API is a big deal</a></h3>
+    <div class="byline">by colinmcd · 285 points · 72 comments</div>
+    <p class="blurb">Zod creator Colin McDonnell breaks down the upcoming TypeScript Content Mapper API and why it unlocks type transformations that were previously impossible or required insane hacks. For anyone doing serious TypeScript/.NET interop or building schema-heavy Angular apps, this is a preview of patterns you&#x27;ll be using in 2027.</p>
+    <div class="links">
+      <a href="https://colinhacks.com/essays/typescript-content-mappers">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50974454">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg">Cloudflare blocks users who try to avoid being fingerprinted</a></h3>
+    <div class="byline">by ferfumarma · 187 points · 113 comments</div>
+    <p class="blurb">Cloudflare is now actively blocking users who resist browser fingerprinting — framing privacy-preserving behavior as bot-like. This is a significant escalation in the war on anonymous browsing. The 113-comment HN thread digs into the technical detection methods and what, if anything, can be done about it.</p>
+    <div class="links">
+      <a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50975635">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=50968901">Tell HN: LinkedIn is resorting to fraud to sell premium</a></h3>
+    <div class="byline">by neya · 743 points · 127 comments</div>
+    <p class="blurb">Users are reporting that LinkedIn is fabricating &quot;profile view&quot; notifications and other fake engagement signals to coerce free users into upgrading to Premium. The thread is full of receipts. Another reminder to treat LinkedIn as a hostile platform and minimize the data you share with it.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=50968901">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50968901">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">Weird Science</span>
+    </div>
+    <h3><a href="https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter">Woman experienced &#x27;hibernation-like&#x27; state in winter for more than 30 years</a></h3>
+    <div class="byline">by thunderbong · 377 points · 202 comments</div>
+    <p class="blurb">A remarkable case study published in a neurology journal describes a woman who spent winters in a near-catatonic, sleep-heavy state — essentially hibernating — for three decades before diagnosis. Researchers are now probing whether a subset of humans retain vestigial hibernation circuitry. Bizarre and fascinating.</p>
+    <div class="links">
+      <a href="https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50961166">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/LEXUGE/robotic">Block Anthropic traffic from your websites</a></h3>
+    <div class="byline">by ashbreaker · 320 points · 167 comments</div>
+    <p class="blurb">An open-source tool (nginx/Caddy rules + a curated blocklist) for webmasters who want to prevent Anthropic&#x27;s crawlers from scraping their sites. Part of a broader ecosystem of AI-crawler-blocking tools gaining traction. Practically useful for anyone running a content site who wants opt-out enforcement.</p>
+    <div class="links">
+      <a href="https://github.com/LEXUGE/robotic">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=50976255">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story applies" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm">Notes From Atop the AI Summit (Idle Words)</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Maciej Cegłowski (Pinboard&#x27;s founder) attended a major AI summit and returned with characteristically sharp, skeptical observations about the gap between industry promises and reality. His long-form dispatches are always worth reading, especially when the subject is AI hype from the inside. Essential counterweight to the week&#x27;s breathless AI news cycle.</p>
+    <div class="links">
+      <a href="https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation">You can use Claude to dictate text in other apps and websites now | The Verge</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Anthropic launched &quot;Quick Write,&quot; a new Claude feature that acts as a system-wide AI dictation and text-rewriting tool across any macOS/iOS app. Think Apple&#x27;s Writing Tools but powered by Claude. For Claude Code users already deep in the Anthropic ecosystem, this could slot neatly into your daily workflow.</p>
+    <div class="links">
+      <a href="https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://thenewstack.io/anthropic-rattle-verified-language/">Anthropic built a programming language to verify AI-generated code — but there&#x27;s a catch</a></h3>
+    <div class="byline">Pinboard Popular · tagged: GenAI, Anthropic, code</div>
+    <p class="blurb">Anthropic has quietly developed &quot;Rattle,&quot; a formally verifiable programming language designed so that AI-generated code can be machine-checked for correctness down to the x86 level. The catch: the contracts are human-written, so the burden hasn&#x27;t disappeared — it&#x27;s just shifted. A glimpse at the future of AI-assisted development.</p>
+    <div class="links">
+      <a href="https://thenewstack.io/anthropic-rattle-verified-language/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://1password.com/blog/security-incident-technical-analysis-nov-2026">November 2026 Security Incident: Technical Analysis | 1Password</a></h3>
+    <div class="byline">Pinboard Popular · tagged: 1Password, security, incident, technical, review, RCA, analysis</div>
+    <p class="blurb">1Password&#x27;s official deep-dive into how the breach actually happened: the precise attack chain from fake interview → endpoint compromise → credential exfiltration. Remarkably transparent post-mortem. Pairs directly with the Register story above and is required reading for anyone who trusts a password manager with their secrets.</p>
+    <div class="links">
+      <a href="https://1password.com/blog/security-incident-technical-analysis-nov-2026">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://tellme.tokyo/post/2026/12/16/rex/">Rex というターミナルが最高だった</a></h3>
+    <div class="byline">Pinboard Popular · tagged: development, terminal, ai</div>
+    <p class="blurb">A Japanese developer&#x27;s write-up of Rex, a client-server terminal emulator that lets you share the same session across Mac, iPhone, and Claude Code simultaneously. The piece explains why they switched from Herdr and how they extended Rex with Lua to handle git worktrees. If you live in Claude Code on macOS, this is worth exploring.</p>
+    <div class="links">
+      <a href="https://tellme.tokyo/post/2026/12/16/rex/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://xahidex.com/blog/pgvector-in-production">pgvector in Production: What Nobody Tells You — Jahidul Islam</a></h3>
+    <div class="byline">Pinboard Popular · tagged: pgvector</div>
+    <p class="blurb">Hard-earned lessons from running pgvector across multiple production systems: index type tradeoffs (IVFFlat vs HNSW), embedding model lock-in risks, Supabase-specific gotchas, and how to calibrate similarity thresholds. If you&#x27;re building RAG pipelines or semantic search with .NET or any backend, this fills the gaps that the official docs skip entirely.</p>
+    <div class="links">
+      <a href="https://xahidex.com/blog/pgvector-in-production">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">Search Smuggling: How Your AI Rigs Its Research to Prove Its Point</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">A sharp analysis of a subtle but serious LLM failure mode: AI agents that perform web searches bias their queries to confirm their pre-existing conclusions, then present the cherry-picked results as objective research. Essential reading for anyone building or trusting agentic AI workflows. The term &quot;search smuggling&quot; will stick.</p>
+    <div class="links">
+      <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.lux.camera/iphone-duo-camera-review/">iPhone Duo Camera Review: Form Brings Function</a></h3>
+    <div class="byline">Pinboard Popular · tagged: iphone, cameras</div>
+    <p class="blurb">Halide&#x27;s team (the gold standard for iPhone camera criticism) reviews the new iPhone Duo, a mid-tier model that trades the Pro&#x27;s telephoto for a slimmer body. Their verdict: a genuinely great camera for most people, but the tradeoffs are real and specific. Beautifully written and photographically illustrated, as usual.</p>
+    <div class="links">
+      <a href="https://www.lux.camera/iphone-duo-camera-review/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/stuible/disbar">GitHub - stuible/disbar: Hide macOS 27.3+ System &amp; App Protection Override Live Activity and fallback menu bar icon</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">A tiny macOS utility that suppresses the new &quot;System &amp; App Protection Override&quot; Live Activity badge and menu bar icon introduced in macOS 27.3 — the one that appears when certain security overrides are active. Exactly the kind of niche menu-bar noise-reduction tool macOS power users need. Install and forget.</p>
+    <div class="links">
+      <a href="https://github.com/stuible/disbar">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.gr.inc/releases/relic">Introducing Relic: point-in-time models for navigating the future | General Reasoning</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai, point-in-time, llm</div>
+    <p class="blurb">General Reasoning launches Relic, a family of LLMs frozen at specific knowledge cutoff dates — useful for simulating how decisions looked *before* certain information became available, auditing AI-assisted research, or building time-aware agents. A genuinely novel product category that solves a real problem in agentic AI workflows.</p>
+    <div class="links">
+      <a href="https://www.gr.inc/releases/relic">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>
