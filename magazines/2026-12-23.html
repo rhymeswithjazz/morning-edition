@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — December 23, 2026</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for December 23, 2026.">
+<meta property="og:title" content="Morning Edition — December 23, 2026">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2026-12-23.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Wednesday · December 23, 2026</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">Starship Caught</a></li>
+      <li><a href="#s2">Mistral Discovery: Frontier AI in the hands of scientists</a></li>
+      <li><a href="#s3">Tell HN: Claude Is Stopping My Everything</a></li>
+      <li><a href="#s4">Cloudflare&#x27;s Responsible AI page stops saying they don&#x27;t train LLMs on your data</a></li>
+      <li><a href="#s5">Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</a></li>
+      <li><a href="#s6">UTM 5 brings snapshots and disposable VMs to Apple Virtualization</a></li>
+      <li><a href="#s7">Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</a></li>
+      <li><a href="#s8">Moonshot Kimi 3.2 Flash</a></li>
+      <li><a href="#s9">Targeted model compression leads to compute multipliers</a></li>
+      <li><a href="#s10">Undocumented Hacker News Features</a></li>
+      <li><a href="#s11">opencode</a></li>
+      <li><a href="#s12">Does Software Architecture Still Matter When AI Writes All the Code | RexIDE</a></li>
+      <li><a href="#s13">Meta allegedly seeded 82 TB of pirated books via Anna&#x27;s Archive in largest known piracy operation in history — lawsuit claims 2,000 AWS servers ran torrents for 21 months | Tom&#x27;s Hardware</a></li>
+      <li><a href="#s14">AI agents look a lot like malware, says Signal&#x27;s Meredith Whittaker - YouTube</a></li>
+      <li><a href="#s15">Personal Cybersecurity Guide</a></li>
+      <li><a href="#s16">hronro/nativewarden - Native Bitwarden desktop client for macOS (AppKit) and Windows (WinUI 3)</a></li>
+      <li><a href="#s17">Boris Cherny&#x27;s Blog</a></li>
+      <li><a href="#s18">I spent three months investigating Pangram&#x27;s false positives, built my own AI detector, and found more than I bargained for</a></li>
+      <li><a href="#s19">SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI</a></li>
+      <li><a href="#s20">Martel: A Persistent 3D World Generator</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">Weird Science</span>
+    </div>
+    <h3><a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt">Starship Caught</a></h3>
+    <div class="byline">by iamronaldo · 1605 points · 878 comments</div>
+    <p class="blurb">SpaceX pulled off a double booster catch on Starship Flight 16 — both the Super Heavy and the Ship recovered by the mechazilla arms. The 878-comment HN thread is full of engineers losing their minds in the best way. History happened yesterday.</p>
+    <div class="links">
+      <a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51012156">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://mistral.ai/news/mistral-discovery/">Mistral Discovery: Frontier AI in the hands of scientists</a></h3>
+    <div class="byline">by notfried · 1538 points · 315 comments</div>
+    <p class="blurb">Mistral is launching a research-focused frontier model aimed at accelerating scientific discovery — think protein folding, materials science, and mathematical reasoning. If you build AI-augmented workflows, this positions Mistral as a serious alternative to Claude/GPT for structured reasoning tasks.</p>
+    <div class="links">
+      <a href="https://mistral.ai/news/mistral-discovery/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51008586">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=51019938">Tell HN: Claude Is Stopping My Everything</a></h3>
+    <div class="byline">by cik · 1058 points · 412 comments</div>
+    <p class="blurb">A sprawling community thread about Claude&#x27;s refusals and guardrails getting in the way of legitimate developer work — including security audits and code generation. Directly relevant if you use Claude Code daily: the 412 comments include workarounds, comparisons to competitors, and a lot of cathartic venting.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=51019938">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51019938">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=51016411">Cloudflare&#x27;s Responsible AI page stops saying they don&#x27;t train LLMs on your data</a></h3>
+    <div class="byline">by brushfoot · 696 points · 78 comments</div>
+    <p class="blurb">A quiet but significant policy page edit: Cloudflare removed the explicit promise that they don&#x27;t train AI models on customer data. If you route traffic or use Cloudflare Workers for your projects, this is worth noting. The HN thread dissects what changed and what it means in practice.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=51016411">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51016411">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html">Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</a></h3>
+    <div class="byline">by cromka · 147 points · 53 comments</div>
+    <p class="blurb">Claude 5.6 drops the structured JSON output guarantee — meaning your app can get billed for a failed generation. For anyone building .NET or TypeScript apps that rely on constrained outputs from the Anthropic API, this is a potentially breaking change to your error-handling logic. Plan accordingly.</p>
+    <div class="links">
+      <a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51022703">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/utmapp/UTM/releases/tag/v5.0.8">UTM 5 brings snapshots and disposable VMs to Apple Virtualization</a></h3>
+    <div class="byline">by BOOSTERHIDROGEN · 291 points · 30 comments</div>
+    <p class="blurb">UTM 5 adds VM snapshots and one-shot disposable VMs using Apple&#x27;s Virtualization framework on macOS — perfect for sandboxed testing without the overhead of Parallels or VMware. This is the kind of power-user macOS tool that belongs in every developer&#x27;s toolkit.</p>
+    <div class="links">
+      <a href="https://github.com/utmapp/UTM/releases/tag/v5.0.8">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51018472">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/erfanzar/inferrex">Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</a></h3>
+    <div class="byline">by erfanzar · 87 points · 13 comments</div>
+    <p class="blurb">A Rust + Apple Metal 4.1 inference engine that runs a 95B parameter MoE model in just 23 GiB of unified memory — meaning this targets the high-end Mac Studio/Pro tier. If you&#x27;ve been itching to run frontier-class models locally on Apple Silicon, this project is worth watching closely.</p>
+    <div class="links">
+      <a href="https://github.com/erfanzar/inferrex">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51022963">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart">Moonshot Kimi 3.2 Flash</a></h3>
+    <div class="byline">by ma2kx · 316 points · 99 comments</div>
+    <p class="blurb">Kimi K3.2 Flash is Moonshot&#x27;s new fast, cheap model with strong coding benchmarks — the HN thread has hands-on comparisons against Gemini Flash and Claude Haiku. If you&#x27;re building cost-sensitive AI features, this is a new contender worth benchmarking in your stack.</p>
+    <div class="links">
+      <a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51019176">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">AI Tools</span>
+    </div>
+    <h3><a href="https://www.doubleai.com/research/compression-and-mechanistic-intervention">Targeted model compression leads to compute multipliers</a></h3>
+    <div class="byline">by ifiamyourllm · 95 points · 19 comments</div>
+    <p class="blurb">DoubleAI&#x27;s research shows that mechanistically-informed model compression — pruning weights based on circuit-level understanding — can yield surprising compute efficiency gains without the usual accuracy losses. A meaningful step toward making large models viable at smaller hardware budgets.</p>
+    <div class="links">
+      <a href="https://www.doubleai.com/research/compression-and-mechanistic-intervention">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51019239">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://github.com/minimaxir/hacker-news-undocumented">Undocumented Hacker News Features</a></h3>
+    <div class="byline">by matheusmoreira · 246 points · 70 comments</div>
+    <p class="blurb">A well-maintained GitHub repo cataloguing all the hidden API endpoints, search operators, and UI tricks that HN never officially documented. Surprisingly deep — there are RSS feeds, search filters, and user-level flags most people have never encountered.</p>
+    <div class="links">
+      <a href="https://github.com/minimaxir/hacker-news-undocumented">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51022690">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story applies" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://opencode.ai/">opencode</a></h3>
+    <div class="byline">Pinboard Popular · tagged: TOOLS, editors, coding, tui, terminal, cli, subject:cs.CL</div>
+    <p class="blurb">OpenCode is an open-source, terminal-native AI coding assistant — think Claude Code but self-hostable and model-agnostic, with a TUI interface. For developers who want the Claude Code experience without vendor lock-in, or who want to point it at local models, this is a direct drop-in to evaluate.</p>
+    <div class="links">
+      <a href="https://opencode.ai/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code">Does Software Architecture Still Matter When AI Writes All the Code | RexIDE</a></h3>
+    <div class="byline">Pinboard Popular · tagged: subject:cs.AI, subject:cs.CL, blogs, agents, year:2026, software-architecture, subject:cs.SE</div>
+    <p class="blurb">A sharp argument that as AI agents write more code, micro-level style matters less but system architecture, domain models, and security boundaries matter more. Essential reading for anyone using Claude Code on real production systems — the bar shifts up one abstraction layer, not away.</p>
+    <div class="links">
+      <a href="https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months">Meta allegedly seeded 82 TB of pirated books via Anna&#x27;s Archive in largest known piracy operation in history — lawsuit claims 2,000 AWS servers ran torrents for 21 months | Tom&#x27;s Hardware</a></h3>
+    <div class="byline">Pinboard Popular · tagged: facebook, book-piracy, machine-learning</div>
+    <p class="blurb">A lawsuit alleges Meta ran 2,000 AWS servers as torrenting infrastructure for 21 months to seed 82 TB of pirated books for LLM training — dwarfing any previously known piracy operation. This is shaping up to be the defining AI copyright case of the decade.</p>
+    <div class="links">
+      <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.youtube.com/watch?v=YgsgyhA4LpU">AI agents look a lot like malware, says Signal&#x27;s Meredith Whittaker - YouTube</a></h3>
+    <div class="byline">Pinboard Popular · tagged: tech, AI</div>
+    <p class="blurb">Signal president Meredith Whittaker makes a pointed argument: AI agents that have persistent access to your files, comms, and APIs are structurally indistinguishable from malware. For developers building or using agentic tools, this is an important framing for thinking about trust and permission scoping.</p>
+    <div class="links">
+      <a href="https://www.youtube.com/watch?v=YgsgyhA4LpU">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.accidentalciso.net/post/personal-cybersecurity-guide">Personal Cybersecurity Guide</a></h3>
+    <div class="byline">Pinboard Popular · tagged: security, privacy</div>
+    <p class="blurb">A practical, opinionated guide to personal digital security from a former CISO — covering password managers, 2FA, device encryption, and network hygiene. No scare tactics, just actionable steps you can implement today. Bookmark this and work through it over the holidays.</p>
+    <div class="links">
+      <a href="https://www.accidentalciso.net/post/personal-cybersecurity-guide">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/hronro/nativewarden">hronro/nativewarden - Native Bitwarden desktop client for macOS (AppKit) and Windows (WinUI 3)</a></h3>
+    <div class="byline">Pinboard Popular · tagged: Git开源精选, windows, Mac</div>
+    <p class="blurb">NativeWarden is a genuinely native Bitwarden client for macOS built with AppKit — not Electron — with Touch ID/Apple Watch unlock, Safari autofill, TOTP, SSH agent support, and a CLI. If you use Bitwarden and care about first-class macOS integration, this is the client you&#x27;ve been waiting for.</p>
+    <div class="links">
+      <a href="https://github.com/hronro/nativewarden">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">Boris Cherny&#x27;s Blog</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">TypeScript co-author Boris Cherny traces the arc from machine code to prompts-as-programs, arguing we&#x27;re crossing a genuine software singularity. Dense, thoughtful, and grounded in real programming history — essential reading for anyone who thinks about where AI coding tools are actually headed.</p>
+    <div class="links">
+      <a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/">I spent three months investigating Pangram&#x27;s false positives, built my own AI detector, and found more than I bargained for</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai</div>
+    <p class="blurb">An XDA journalist discovers that changing a year from 2026 to 2019 drops an AI detection score from 74% to 13% — then spends three months reverse-engineering why AI detectors are fundamentally broken. If you write documentation, blog posts, or any text in an AI-adjacent world, understand why these tools will falsely accuse you.</p>
+    <div class="links">
+      <a href="https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models">SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI</a></h3>
+    <div class="byline">Pinboard Popular · tagged: GenAI</div>
+    <p class="blurb">Axios reports OpenAI and Anthropic are quietly approaching enterprises with early-access deals for not-yet-released frontier models — think pre-GPT-5 and pre-Claude-6 access at premium pricing. The API pricing and capability dynamics of 2027 are being set right now in these negotiations.</p>
+    <div class="links">
+      <a href="https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">Creative Software</span>
+    </div>
+    <h3><a href="https://worldlabs.ai/blog/martel">Martel: A Persistent 3D World Generator</a></h3>
+    <div class="byline">Pinboard Popular · tagged: world, 3d, generation, awesome</div>
+    <p class="blurb">World Labs&#x27; Martel generates persistent, explorable 3D environments from a single image, outputting either 3D Gaussian splats or textured meshes. The demo quality is striking — this is the kind of generative 3D tool that closes the gap between concept art and game-ready assets fast.</p>
+    <div class="links">
+      <a href="https://worldlabs.ai/blog/martel">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-23",
+  "stories": [
+    {
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "hn_link": "https://news.ycombinator.com/item?id=51012156",
+      "category": "Weird Science",
+      "applies": false,
+      "byline": "by iamronaldo · 1605 points · 878 comments",
+      "blurb": "SpaceX pulled off a double booster catch on Starship Flight 16 — both the Super Heavy and the Ship recovered by the mechazilla arms. The 878-comment HN thread is full of engineers losing their minds in the best way. History happened yesterday."
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "hn_link": "https://news.ycombinator.com/item?id=51008586",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by notfried · 1538 points · 315 comments",
+      "blurb": "Mistral is launching a research-focused frontier model aimed at accelerating scientific discovery — think protein folding, materials science, and mathematical reasoning. If you build AI-augmented workflows, this positions Mistral as a serious alternative to Claude/GPT for structured reasoning tasks."
+    },
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "hn_link": "https://news.ycombinator.com/item?id=51019938",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by cik · 1058 points · 412 comments",
+      "blurb": "A sprawling community thread about Claude's refusals and guardrails getting in the way of legitimate developer work — including security audits and code generation. Directly relevant if you use Claude Code daily: the 412 comments include workarounds, comparisons to competitors, and a lot of cathartic venting."
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "hn_link": "https://news.ycombinator.com/item?id=51016411",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by brushfoot · 696 points · 78 comments",
+      "blurb": "A quiet but significant policy page edit: Cloudflare removed the explicit promise that they don't train AI models on customer data. If you route traffic or use Cloudflare Workers for your projects, this is worth noting. The HN thread dissects what changed and what it means in practice."
+    },
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "hn_link": "https://news.ycombinator.com/item?id=51022703",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by cromka · 147 points · 53 comments",
+      "blurb": "Claude 5.6 drops the structured JSON output guarantee — meaning your app can get billed for a failed generation. For anyone building .NET or TypeScript apps that rely on constrained outputs from the Anthropic API, this is a potentially breaking change to your error-handling logic. Plan accordingly."
+    },
+    {
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "hn_link": "https://news.ycombinator.com/item?id=51018472",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "by BOOSTERHIDROGEN · 291 points · 30 comments",
+      "blurb": "UTM 5 adds VM snapshots and one-shot disposable VMs using Apple's Virtualization framework on macOS — perfect for sandboxed testing without the overhead of Parallels or VMware. This is the kind of power-user macOS tool that belongs in every developer's toolkit."
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "hn_link": "https://news.ycombinator.com/item?id=51022963",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by erfanzar · 87 points · 13 comments",
+      "blurb": "A Rust + Apple Metal 4.1 inference engine that runs a 95B parameter MoE model in just 23 GiB of unified memory — meaning this targets the high-end Mac Studio/Pro tier. If you've been itching to run frontier-class models locally on Apple Silicon, this project is worth watching closely."
+    },
+    {
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "hn_link": "https://news.ycombinator.com/item?id=51019176",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by ma2kx · 316 points · 99 comments",
+      "blurb": "Kimi K3.2 Flash is Moonshot's new fast, cheap model with strong coding benchmarks — the HN thread has hands-on comparisons against Gemini Flash and Claude Haiku. If you're building cost-sensitive AI features, this is a new contender worth benchmarking in your stack."
+    },
+    {
+      "title": "Targeted model compression leads to compute multipliers",
+      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "hn_link": "https://news.ycombinator.com/item?id=51019239",
+      "category": "AI Tools",
+      "applies": false,
+      "byline": "by ifiamyourllm · 95 points · 19 comments",
+      "blurb": "DoubleAI's research shows that mechanistically-informed model compression — pruning weights based on circuit-level understanding — can yield surprising compute efficiency gains without the usual accuracy losses. A meaningful step toward making large models viable at smaller hardware budgets."
+    },
+    {
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "hn_link": "https://news.ycombinator.com/item?id=51022690",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "by matheusmoreira · 246 points · 70 comments",
+      "blurb": "A well-maintained GitHub repo cataloguing all the hidden API endpoints, search operators, and UI tricks that HN never officially documented. Surprisingly deep — there are RSS feeds, search filters, and user-level flags most people have never encountered."
+    },
+    {
+      "title": "opencode",
+      "url": "https://opencode.ai/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: TOOLS, editors, coding, tui, terminal, cli, subject:cs.CL",
+      "blurb": "OpenCode is an open-source, terminal-native AI coding assistant — think Claude Code but self-hostable and model-agnostic, with a TUI interface. For developers who want the Claude Code experience without vendor lock-in, or who want to point it at local models, this is a direct drop-in to evaluate."
+    },
+    {
+      "title": "Does Software Architecture Still Matter When AI Writes All the Code | RexIDE",
+      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: subject:cs.AI, subject:cs.CL, blogs, agents, year:2026, software-architecture, subject:cs.SE",
+      "blurb": "A sharp argument that as AI agents write more code, micro-level style matters less but system architecture, domain models, and security boundaries matter more. Essential reading for anyone using Claude Code on real production systems — the bar shifts up one abstraction layer, not away."
+    },
+    {
+      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation in history — lawsuit claims 2,000 AWS servers ran torrents for 21 months | Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: facebook, book-piracy, machine-learning",
+      "blurb": "A lawsuit alleges Meta ran 2,000 AWS servers as torrenting infrastructure for 21 months to seed 82 TB of pirated books for LLM training — dwarfing any previously known piracy operation. This is shaping up to be the defining AI copyright case of the decade."
+    },
+    {
+      "title": "AI agents look a lot like malware, says Signal's Meredith Whittaker - YouTube",
+      "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: tech, AI",
+      "blurb": "Signal president Meredith Whittaker makes a pointed argument: AI agents that have persistent access to your files, comms, and APIs are structurally indistinguishable from malware. For developers building or using agentic tools, this is an important framing for thinking about trust and permission scoping."
+    },
+    {
+      "title": "Personal Cybersecurity Guide",
+      "url": "https://www.accidentalciso.net/post/personal-cybersecurity-guide",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: security, privacy",
+      "blurb": "A practical, opinionated guide to personal digital security from a former CISO — covering password managers, 2FA, device encryption, and network hygiene. No scare tactics, just actionable steps you can implement today. Bookmark this and work through it over the holidays."
+    },
+    {
+      "title": "hronro/nativewarden - Native Bitwarden desktop client for macOS (AppKit) and Windows (WinUI 3)",
+      "url": "https://github.com/hronro/nativewarden",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: Git开源精选, windows, Mac",
+      "blurb": "NativeWarden is a genuinely native Bitwarden client for macOS built with AppKit — not Electron — with Touch ID/Apple Watch unlock, Safari autofill, TOTP, SSH agent support, and a CLI. If you use Bitwarden and care about first-class macOS integration, this is the client you've been waiting for."
+    },
+    {
+      "title": "Boris Cherny's Blog",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "TypeScript co-author Boris Cherny traces the arc from machine code to prompts-as-programs, arguing we're crossing a genuine software singularity. Dense, thoughtful, and grounded in real programming history — essential reading for anyone who thinks about where AI coding tools are actually headed."
+    },
+    {
+      "title": "I spent three months investigating Pangram's false positives, built my own AI detector, and found more than I bargained for",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai",
+      "blurb": "An XDA journalist discovers that changing a year from 2026 to 2019 drops an AI detection score from 74% to 13% — then spends three months reverse-engineering why AI detectors are fundamentally broken. If you write documentation, blog posts, or any text in an AI-adjacent world, understand why these tools will falsely accuse you."
+    },
+    {
+      "title": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
+      "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: GenAI",
+      "blurb": "Axios reports OpenAI and Anthropic are quietly approaching enterprises with early-access deals for not-yet-released frontier models — think pre-GPT-5 and pre-Claude-6 access at premium pricing. The API pricing and capability dynamics of 2027 are being set right now in these negotiations."
+    },
+    {
+      "title": "Martel: A Persistent 3D World Generator",
+      "url": "https://worldlabs.ai/blog/martel",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: world, 3d, generation, awesome",
+      "blurb": "World Labs' Martel generates persistent, explorable 3D environments from a single image, outputting either 3D Gaussian splats or textured meshes. The demo quality is striking — this is the kind of generative 3D tool that closes the gap between concept art and game-ready assets fast."
+    }
+  ]
+}
