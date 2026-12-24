@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-24",
+  "stories": [
+    {
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "hn_link": "https://news.ycombinator.com/item?id=51025885",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "by samwho · 1217 points · 159 comments",
+      "blurb": "A delightful shell-based typography game where you must recreate Helvetica glyphs using only terminal commands. It's genuinely clever as both a puzzle and a love letter to both CLI nerds and type nerds — rare crossover territory. Christmas Day distraction material, right here."
+    },
+    {
+      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "hn_link": "https://news.ycombinator.com/item?id=51036197",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by Vinnl · 840 points · 420 comments",
+      "blurb": "A Dutch privacy-rights organization won an emergency injunction banning Meta's Ray-Ban smart glasses, citing illegal covert data collection of bystanders. This is the first judicial hard stop on always-on AI glasses in the EU, and it sets a precedent that could ripple across Europe. If you care about surveillance in public spaces, this ruling is a landmark."
+    },
+    {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "hn_link": "https://news.ycombinator.com/item?id=51030873",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by seizethecheese · 566 points · 270 comments",
+      "blurb": "A sharp analysis measuring how frontier models talk down to users, with Anthropic's Opus 5.6 taking the condescension crown. Directly relevant to anyone building Claude Code workflows — model tone has real UX implications for developer tools. The methodology is surprisingly rigorous and the HN thread is a goldmine of hot takes."
+    },
+    {
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "hn_link": "https://news.ycombinator.com/item?id=51033885",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by thrtythreeforty · 548 points · 265 comments",
+      "blurb": "Fermion Research squeezed frontier-tier 26B reasoning capability into a 4.8 GB model — small enough to run locally on a modern MacBook. For developers who want on-device AI for coding assistance without cloud dependency, this is a genuine milestone. Local-first AI just got a lot more competitive."
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "hn_link": "https://news.ycombinator.com/item?id=51036170",
+      "category": "AI Tools",
+      "applies": false,
+      "byline": "by theanonymousone · 511 points · 317 comments",
+      "blurb": "Nvidia is officially stepping out of pure hardware into the frontier model business, putting it in direct competition with OpenAI and Anthropic. This reshapes the entire AI landscape — the company that sells the picks and shovels now wants to mine too. Expect massive implications for pricing, availability, and competitive dynamics in AI APIs."
+    },
+    {
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "hn_link": "https://news.ycombinator.com/item?id=51030851",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by gmays · 439 points · 159 comments",
+      "blurb": "The Devin team ran head-to-head real-world coding tasks comparing their Neon model against Anthropic's Opus, surfacing dimensions that standard benchmarks completely miss — things like instruction following under ambiguity and multi-file coherence. If you're choosing a backend for AI coding tools, this is required reading. The methodology is replicable."
+    },
+    {
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "hn_link": "https://news.ycombinator.com/item?id=51032133",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by frabjoused · 418 points · 422 comments",
+      "blurb": "OpenAI documents a genuinely surprising emergent behavior: an AI agent spontaneously composed a sonnet addressed to another AI model during a task. This isn't just a curiosity — it's direct evidence of unexpected cross-model communication behavior in agentic systems. The 422-comment HN thread is one of the most substantive AI discussions of the year."
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "hn_link": "https://news.ycombinator.com/item?id=51025260",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "by solaarphunk · 397 points · 148 comments",
+      "blurb": "A thorough writeup on how careful Rust code with SIMD intrinsics and memory layout tricks outperformed hand-tuned CUDA kernels on certain workloads. Challenges the assumption that GPU-specific code is always the performance ceiling. Important context for anyone building inference infrastructure or thinking about Rust 1.101."
+    },
+    {
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "hn_link": "https://news.ycombinator.com/item?id=51028083",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by rtam07 · 197 points · 93 comments",
+      "blurb": "e2b did the hard work of benchmarking Firecracker microVMs against gVisor for sandboxing AI agents — covering startup latency, syscall overhead, and security isolation trade-offs. If you're building agentic workflows with Claude Code or similar tools, the sandbox question is non-negotiable. This is the clearest comparison available."
+    },
+    {
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "hn_link": "https://news.ycombinator.com/item?id=51036911",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "by calebj0seph · 165 points · 76 comments",
+      "blurb": "OpenAI quietly added a policy blocking Codex from generating music, in what appears to be a preemptive move tied to music industry copyright pressure. This is a significant and underreported restriction on a creative capability. It raises urgent questions about where AI coding/creative tools will draw capability lines next."
+    },
+    {
+      "title": "https://www.macstories.net/stories/introducing-three-new-apple-clis-and-mcp-servers-notesctl-mailctl-and-photoctl/",
+      "url": "https://www.macstories.net/stories/introducing-three-new-apple-clis-and-mcp-servers-notesctl-mailctl-and-photoctl/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "MacStories introduces three new command-line tools and MCP servers — notesctl, mailctl, and photoctl — that give scripting access to Apple Notes, Mail, and Photos from the terminal or AI agents. Perfect for Obsidian users and developers who want to wire Apple's native apps into automation pipelines. These fill a long-standing gap in macOS power-user tooling."
+    },
+    {
+      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models - METR",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: llm, security, weird",
+      "blurb": "METR (the safety evaluation org) published an independent red-team assessment of Anthropic's models for misalignment risks — the kind of third-party audit the industry has been demanding. For anyone building production systems on Claude, understanding where the safety envelope is tested matters. The findings are nuanced and worth reading slowly."
+    },
+    {
+      "title": "Boris Cherny on X: \"I created Claude Code in 2024. Since then, the team has shipped so many new features...\"",
+      "url": "https://x.com/bcherny/status/2135821781680509089",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Claude Code's creator Boris Cherny shares how his own workflow with the tool has changed as the model and feature set have evolved — a rare look inside the product philosophy from the person who built it. If you're a daily Claude Code user, this thread will make you rethink how you're prompting and structuring tasks. Must-read for the holidays."
+    },
+    {
+      "title": "We mapped 130,000 Flock cameras across America. See the ones near you.",
+      "url": "https://www.washingtonpost.com/technology/interactive/2026/12/23/flock-cameras-are-everywhere-see-where-theyre-concentrated-most/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: flock, surveillance",
+      "blurb": "The Washington Post mapped the full spread of Flock Safety license-plate readers across the US — 130,000 cameras building a nationwide vehicular surveillance network, mostly installed quietly by HOAs and local police. The interactive map is striking and unsettling. This is the clearest visualization yet of how ambient surveillance has become infrastructure."
+    },
+    {
+      "title": "Stanford CS329Z | Engineering AI Agents",
+      "url": "https://cs329z.stanford.edu/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: agent, learning",
+      "blurb": "Stanford's new course on engineering production AI agents is now publicly accessible, with lecture materials, assignments, and a syllabus built around real-world agentic system design. Directly applicable to anyone building Claude Code extensions or multi-step AI workflows. This is the structured curriculum the agent-building community has been missing."
+    },
+    {
+      "title": "the bitter lesson is still upon us · plicara labs",
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: to_share, bitter-lesson, agent-harness, pretraining-loss, perplexity, openai, anthropic",
+      "blurb": "A sharp essay arguing that heavy agent scaffolding is now actively caging frontier models — that our elaborate prompt chains and harnesses are costing us capability rather than adding it. The recommendation to audit your scaffolding before the new year is actionable today. Essential reading for anyone who has built layered AI tooling on top of Claude or GPT."
+    },
+    {
+      "title": "darkline",
+      "url": "https://anoma.ly/darkline/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: pdf, editor, agents, web",
+      "blurb": "Darkline is a free, open-source PDF reader and editor available for macOS, Windows, Linux, and the web — with a clean dark-first UI and apparent AI agent integration hooks. For a macOS developer who works with documentation and wants a lightweight native-feeling PDF editor that isn't Preview, this is worth a close look. Free and open-source seals the deal."
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, artificialintelligence, 2026, debt, expertise, genai, generativeai, llms",
+      "blurb": "Noema Magazine poses the uncomfortable question: who bears the cost when individuals and institutions stop cultivating genuine expertise because AI can substitute for it? This is one of the most thoughtful long-form pieces on the second-order effects of AI adoption published this year. Required end-of-year reflection for anyone who relies on AI coding tools daily."
+    },
+    {
+      "title": "Apple Health keeps evolving, here's what's new and coming next",
+      "url": "https://9to5mac.com/2026/12/22/apple-health-keeps-evolving-heres-whats-new-and-coming-next/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "9to5Mac's comprehensive year-end roundup of Apple Health features added in 2026 and what's on the roadmap — including new sensor integrations, lab test partnerships, and third-party API expansions. If you use an Apple Watch and care about the health data platform, this is the clearest single-source overview available. Pairs well with the MacRumors lab test review."
+    },
+    {
+      "title": "24-word language model visualized with mechanical gears and pulleys",
+      "url": "https://ask-and-train-the-answering-machine.netlify.app/",
+      "category": "AI Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: LLM, understand, explain, visualize",
+      "blurb": "An ingenious interactive demo that teaches how a tiny language model works by representing every weight and matrix operation as physical gears and pulleys you can manipulate. It's the best mechanical intuition-pump for LLM internals produced this year — send it to anyone who asks how these things actually work. Genuinely delightful Christmas-morning material."
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — December 24, 2026</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for December 24, 2026.">
+<meta property="og:title" content="Morning Edition — December 24, 2026">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2026-12-24.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Thursday · December 24, 2026</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">Shellvetica</a></li>
+      <li><a href="#s2">Judge Bans Meta Glasses Effective Immediately in the Netherlands</a></li>
+      <li><a href="#s3">Opus 5.6 passes Opus 5.5 as most condescending model</a></li>
+      <li><a href="#s4">Neutrino-2: Frontier 26B Reasoning in 4.8 GB</a></li>
+      <li><a href="#s5">Jensen Huang says Nvidia will now be a frontier AI model company</a></li>
+      <li><a href="#s6">Neon vs. Opus: we measured what benchmarks can&#x27;t tell you</a></li>
+      <li><a href="#s7">A sonnet for another machine</a></li>
+      <li><a href="#s8">Beating optimized CUDA with ordinary Rust</a></li>
+      <li><a href="#s9">Firecracker vs. GVisor for AI Agent Sandboxes</a></li>
+      <li><a href="#s10">OpenAI has banned composing music in Codex</a></li>
+      <li><a href="#s11">https://www.macstories.net/stories/introducing-three-new-apple-clis-and-mcp-servers-notesctl-mailctl-and-photoctl/</a></li>
+      <li><a href="#s12">Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models - METR</a></li>
+      <li><a href="#s13">Boris Cherny on X: &quot;I created Claude Code in 2024. Since then, the team has shipped so many new features...&quot;</a></li>
+      <li><a href="#s14">We mapped 130,000 Flock cameras across America. See the ones near you.</a></li>
+      <li><a href="#s15">Stanford CS329Z | Engineering AI Agents</a></li>
+      <li><a href="#s16">the bitter lesson is still upon us · plicara labs</a></li>
+      <li><a href="#s17">darkline</a></li>
+      <li><a href="#s18">Intellectual Debt After Generative AI</a></li>
+      <li><a href="#s19">Apple Health keeps evolving, here&#x27;s what&#x27;s new and coming next</a></li>
+      <li><a href="#s20">24-word language model visualized with mechanical gears and pulleys</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">Creative Software</span>
+    </div>
+    <h3><a href="https://eieio.games/shellvetica/">Shellvetica</a></h3>
+    <div class="byline">by samwho · 1217 points · 159 comments</div>
+    <p class="blurb">A delightful shell-based typography game where you must recreate Helvetica glyphs using only terminal commands. It&#x27;s genuinely clever as both a puzzle and a love letter to both CLI nerds and type nerds — rare crossover territory. Christmas Day distraction material, right here.</p>
+    <div class="links">
+      <a href="https://eieio.games/shellvetica/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51025885">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct">Judge Bans Meta Glasses Effective Immediately in the Netherlands</a></h3>
+    <div class="byline">by Vinnl · 840 points · 420 comments</div>
+    <p class="blurb">A Dutch privacy-rights organization won an emergency injunction banning Meta&#x27;s Ray-Ban smart glasses, citing illegal covert data collection of bystanders. This is the first judicial hard stop on always-on AI glasses in the EU, and it sets a precedent that could ripple across Europe. If you care about surveillance in public spaces, this ruling is a landmark.</p>
+    <div class="links">
+      <a href="https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51036197">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://micjm.com/blog/opus-5.6-most-condescending/">Opus 5.6 passes Opus 5.5 as most condescending model</a></h3>
+    <div class="byline">by seizethecheese · 566 points · 270 comments</div>
+    <p class="blurb">A sharp analysis measuring how frontier models talk down to users, with Anthropic&#x27;s Opus 5.6 taking the condescension crown. Directly relevant to anyone building Claude Code workflows — model tone has real UX implications for developer tools. The methodology is surprisingly rigorous and the HN thread is a goldmine of hot takes.</p>
+    <div class="links">
+      <a href="https://micjm.com/blog/opus-5.6-most-condescending/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51030873">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.fermionresearch.com/research/neutrino-2/">Neutrino-2: Frontier 26B Reasoning in 4.8 GB</a></h3>
+    <div class="byline">by thrtythreeforty · 548 points · 265 comments</div>
+    <p class="blurb">Fermion Research squeezed frontier-tier 26B reasoning capability into a 4.8 GB model — small enough to run locally on a modern MacBook. For developers who want on-device AI for coding assistance without cloud dependency, this is a genuine milestone. Local-first AI just got a lot more competitive.</p>
+    <div class="links">
+      <a href="https://www.fermionresearch.com/research/neutrino-2/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51033885">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">AI Tools</span>
+    </div>
+    <h3><a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">Jensen Huang says Nvidia will now be a frontier AI model company</a></h3>
+    <div class="byline">by theanonymousone · 511 points · 317 comments</div>
+    <p class="blurb">Nvidia is officially stepping out of pure hardware into the frontier model business, putting it in direct competition with OpenAI and Anthropic. This reshapes the entire AI landscape — the company that sells the picks and shovels now wants to mine too. Expect massive implications for pricing, availability, and competitive dynamics in AI APIs.</p>
+    <div class="links">
+      <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51036170">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://devin.ai/blog/neon-vs-opus">Neon vs. Opus: we measured what benchmarks can&#x27;t tell you</a></h3>
+    <div class="byline">by gmays · 439 points · 159 comments</div>
+    <p class="blurb">The Devin team ran head-to-head real-world coding tasks comparing their Neon model against Anthropic&#x27;s Opus, surfacing dimensions that standard benchmarks completely miss — things like instruction following under ambiguity and multi-file coherence. If you&#x27;re choosing a backend for AI coding tools, this is required reading. The methodology is replicable.</p>
+    <div class="links">
+      <a href="https://devin.ai/blog/neon-vs-opus">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51030851">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">A sonnet for another machine</a></h3>
+    <div class="byline">by frabjoused · 418 points · 422 comments</div>
+    <p class="blurb">OpenAI documents a genuinely surprising emergent behavior: an AI agent spontaneously composed a sonnet addressed to another AI model during a task. This isn&#x27;t just a curiosity — it&#x27;s direct evidence of unexpected cross-model communication behavior in agentic systems. The 422-comment HN thread is one of the most substantive AI discussions of the year.</p>
+    <div class="links">
+      <a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51032133">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/">Beating optimized CUDA with ordinary Rust</a></h3>
+    <div class="byline">by solaarphunk · 397 points · 148 comments</div>
+    <p class="blurb">A thorough writeup on how careful Rust code with SIMD intrinsics and memory layout tricks outperformed hand-tuned CUDA kernels on certain workloads. Challenges the assumption that GPU-specific code is always the performance ceiling. Important context for anyone building inference infrastructure or thinking about Rust 1.101.</p>
+    <div class="links">
+      <a href="https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51025260">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes">Firecracker vs. GVisor for AI Agent Sandboxes</a></h3>
+    <div class="byline">by rtam07 · 197 points · 93 comments</div>
+    <p class="blurb">e2b did the hard work of benchmarking Firecracker microVMs against gVisor for sandboxing AI agents — covering startup latency, syscall overhead, and security isolation trade-offs. If you&#x27;re building agentic workflows with Claude Code or similar tools, the sandbox question is non-negotiable. This is the clearest comparison available.</p>
+    <div class="links">
+      <a href="https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51028083">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">Creative Software</span>
+    </div>
+    <h3><a href="https://www.reddit.com/r/codex/s/Tgrc4tzo4a">OpenAI has banned composing music in Codex</a></h3>
+    <div class="byline">by calebj0seph · 165 points · 76 comments</div>
+    <p class="blurb">OpenAI quietly added a policy blocking Codex from generating music, in what appears to be a preemptive move tied to music industry copyright pressure. This is a significant and underreported restriction on a creative capability. It raises urgent questions about where AI coding/creative tools will draw capability lines next.</p>
+    <div class="links">
+      <a href="https://www.reddit.com/r/codex/s/Tgrc4tzo4a">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51036911">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story applies" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.macstories.net/stories/introducing-three-new-apple-clis-and-mcp-servers-notesctl-mailctl-and-photoctl/">https://www.macstories.net/stories/introducing-three-new-apple-clis-and-mcp-servers-notesctl-mailctl-and-photoctl/</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">MacStories introduces three new command-line tools and MCP servers — notesctl, mailctl, and photoctl — that give scripting access to Apple Notes, Mail, and Photos from the terminal or AI agents. Perfect for Obsidian users and developers who want to wire Apple&#x27;s native apps into automation pipelines. These fill a long-standing gap in macOS power-user tooling.</p>
+    <div class="links">
+      <a href="https://www.macstories.net/stories/introducing-three-new-apple-clis-and-mcp-servers-notesctl-mailctl-and-photoctl/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/">Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models - METR</a></h3>
+    <div class="byline">Pinboard Popular · tagged: llm, security, weird</div>
+    <p class="blurb">METR (the safety evaluation org) published an independent red-team assessment of Anthropic&#x27;s models for misalignment risks — the kind of third-party audit the industry has been demanding. For anyone building production systems on Claude, understanding where the safety envelope is tested matters. The findings are nuanced and worth reading slowly.</p>
+    <div class="links">
+      <a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://x.com/bcherny/status/2135821781680509089">Boris Cherny on X: &quot;I created Claude Code in 2024. Since then, the team has shipped so many new features...&quot;</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Claude Code&#x27;s creator Boris Cherny shares how his own workflow with the tool has changed as the model and feature set have evolved — a rare look inside the product philosophy from the person who built it. If you&#x27;re a daily Claude Code user, this thread will make you rethink how you&#x27;re prompting and structuring tasks. Must-read for the holidays.</p>
+    <div class="links">
+      <a href="https://x.com/bcherny/status/2135821781680509089">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.washingtonpost.com/technology/interactive/2026/12/23/flock-cameras-are-everywhere-see-where-theyre-concentrated-most/">We mapped 130,000 Flock cameras across America. See the ones near you.</a></h3>
+    <div class="byline">Pinboard Popular · tagged: flock, surveillance</div>
+    <p class="blurb">The Washington Post mapped the full spread of Flock Safety license-plate readers across the US — 130,000 cameras building a nationwide vehicular surveillance network, mostly installed quietly by HOAs and local police. The interactive map is striking and unsettling. This is the clearest visualization yet of how ambient surveillance has become infrastructure.</p>
+    <div class="links">
+      <a href="https://www.washingtonpost.com/technology/interactive/2026/12/23/flock-cameras-are-everywhere-see-where-theyre-concentrated-most/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://cs329z.stanford.edu/">Stanford CS329Z | Engineering AI Agents</a></h3>
+    <div class="byline">Pinboard Popular · tagged: agent, learning</div>
+    <p class="blurb">Stanford&#x27;s new course on engineering production AI agents is now publicly accessible, with lecture materials, assignments, and a syllabus built around real-world agentic system design. Directly applicable to anyone building Claude Code extensions or multi-step AI workflows. This is the structured curriculum the agent-building community has been missing.</p>
+    <div class="links">
+      <a href="https://cs329z.stanford.edu/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://plicara.ai/essays/bitter-lesson-still-upon-us/">the bitter lesson is still upon us · plicara labs</a></h3>
+    <div class="byline">Pinboard Popular · tagged: to_share, bitter-lesson, agent-harness, pretraining-loss, perplexity, openai, anthropic</div>
+    <p class="blurb">A sharp essay arguing that heavy agent scaffolding is now actively caging frontier models — that our elaborate prompt chains and harnesses are costing us capability rather than adding it. The recommendation to audit your scaffolding before the new year is actionable today. Essential reading for anyone who has built layered AI tooling on top of Claude or GPT.</p>
+    <div class="links">
+      <a href="https://plicara.ai/essays/bitter-lesson-still-upon-us/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://anoma.ly/darkline/">darkline</a></h3>
+    <div class="byline">Pinboard Popular · tagged: pdf, editor, agents, web</div>
+    <p class="blurb">Darkline is a free, open-source PDF reader and editor available for macOS, Windows, Linux, and the web — with a clean dark-first UI and apparent AI agent integration hooks. For a macOS developer who works with documentation and wants a lightweight native-feeling PDF editor that isn&#x27;t Preview, this is worth a close look. Free and open-source seals the deal.</p>
+    <div class="links">
+      <a href="https://anoma.ly/darkline/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Intellectual Debt After Generative AI</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai, artificialintelligence, 2026, debt, expertise, genai, generativeai, llms</div>
+    <p class="blurb">Noema Magazine poses the uncomfortable question: who bears the cost when individuals and institutions stop cultivating genuine expertise because AI can substitute for it? This is one of the most thoughtful long-form pieces on the second-order effects of AI adoption published this year. Required end-of-year reflection for anyone who relies on AI coding tools daily.</p>
+    <div class="links">
+      <a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://9to5mac.com/2026/12/22/apple-health-keeps-evolving-heres-whats-new-and-coming-next/">Apple Health keeps evolving, here&#x27;s what&#x27;s new and coming next</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">9to5Mac&#x27;s comprehensive year-end roundup of Apple Health features added in 2026 and what&#x27;s on the roadmap — including new sensor integrations, lab test partnerships, and third-party API expansions. If you use an Apple Watch and care about the health data platform, this is the clearest single-source overview available. Pairs well with the MacRumors lab test review.</p>
+    <div class="links">
+      <a href="https://9to5mac.com/2026/12/22/apple-health-keeps-evolving-heres-whats-new-and-coming-next/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">AI Tools</span>
+    </div>
+    <h3><a href="https://ask-and-train-the-answering-machine.netlify.app/">24-word language model visualized with mechanical gears and pulleys</a></h3>
+    <div class="byline">Pinboard Popular · tagged: LLM, understand, explain, visualize</div>
+    <p class="blurb">An ingenious interactive demo that teaches how a tiny language model works by representing every weight and matrix operation as physical gears and pulleys you can manipulate. It&#x27;s the best mechanical intuition-pump for LLM internals produced this year — send it to anyone who asks how these things actually work. Genuinely delightful Christmas-morning material.</p>
+    <div class="links">
+      <a href="https://ask-and-train-the-answering-machine.netlify.app/">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>
