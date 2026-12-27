@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-27",
+  "stories": [
+    {
+      "title": "State of Obsidian 2026",
+      "url": "https://obsidian.md/2026/",
+      "hn_link": "https://news.ycombinator.com/item?id=51067212",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by kepano · 210 points · 127 comments",
+      "blurb": "The official annual retrospective from the Obsidian team, covering everything that shipped in 2026. Essential reading for anyone who lives in Obsidian — new plugin APIs, sync improvements, and the team's roadmap thinking are all here. If you're a daily Obsidian user, this is your year-end changelog."
+    },
+    {
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "hn_link": "https://news.ycombinator.com/item?id=51072633",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by quantumauditlab · 240 points · 75 comments",
+      "blurb": "Cryptographers have pushed practical SHA-512 collision attacks further than ever, reaching 37- and 38-step collisions. SHA-512 isn't broken in practice yet, but each incremental advance tightens the timeline for migration planning. Worth flagging to any team still treating SHA-512 as a long-term safe bet."
+    },
+    {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "hn_link": "https://news.ycombinator.com/item?id=51063954",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by acossta · 210 points · 87 comments",
+      "blurb": "A nasty privilege-escalation bug in Proxmox VE's SPICE terminal lets anyone with container console access break out to root on the host. If you're running Proxmox homelabs or prod infrastructure, patch now. The write-up is detailed and the attack path is straightforward."
+    },
+    {
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "hn_link": "https://news.ycombinator.com/item?id=51065904",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "by ndr · 446 points · 32 comments",
+      "blurb": "MIT Media Lab researchers built an algorithm that packs procedurally generated floral motifs into arbitrary 2D shapes with zero overlap. The visual results are stunning — think intricate Persian tilework generated on demand. A goldmine for generative artists and UI designers chasing ornamental aesthetics."
+    },
+    {
+      "title": "The bitter lesson of biology: Compute doesn't always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "hn_link": "https://news.ycombinator.com/item?id=51061657",
+      "category": "Weird Science",
+      "applies": false,
+      "byline": "by JohnHammersley · 435 points · 436 comments",
+      "blurb": "A sharp counter-argument to the AI scaling maximalists: biology solved intelligence over millions of years with severe energy constraints, not brute compute. The essay draws provocative parallels between neural architecture search and evolution, arguing efficiency and structure matter as much as scale. Huge discussion thread worth diving into."
+    },
+    {
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "hn_link": "https://news.ycombinator.com/item?id=51066798",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by dguard · 188 points · 42 comments",
+      "blurb": "A careful empirical test of whether Qwen3-32B can reliably detect buffer overflow vulnerabilities — the kind of security-critical task where AI coding assistants need to be trustworthy. The findings have direct implications for anyone using LLMs in code review or security workflows. Pairs nicely with the SHA-512 story above."
+    },
+    {
+      "title": "C/C++: Faster Than Light Compiler",
+      "url": "https://rysana.com/ftlc",
+      "hn_link": "https://news.ycombinator.com/item?id=51066178",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "by magoghm · 187 points · 162 comments",
+      "blurb": "FTLC is a new C23/C++23 compiler with its own runtime and standard library, targeting dramatically faster compile times than Clang or GCC. Early benchmarks are eyebrow-raising. The HN thread is full of skepticism and deep dives — worth reading both the marketing page and the comments together."
+    },
+    {
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "url": "https://roughlyhere.com/",
+      "hn_link": "https://news.ycombinator.com/item?id=51053815",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by theanonymousone · 337 points · 143 comments",
+      "blurb": "This demo geolocates you using only TCP round-trip times to known servers — no IP lookup, no GPS, no browser APIs. It's a clever reminder that network topology leaks physical location, and a sobering data point for anyone building privacy-sensitive infrastructure. Try it and prepare to be unsettled."
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "hn_link": "https://news.ycombinator.com/item?id=51072023",
+      "category": "AI Tools",
+      "applies": false,
+      "byline": "by DeepLogin · 274 points · 171 comments",
+      "blurb": "Japan's linguistic community has coined a word for AI-driven job displacement — a cultural signal that the anxiety is now mainstream enough to need vocabulary. The piece traces how the term emerged from white-collar workers in translation and customer service. A useful cultural bookmark for anyone thinking about AI's societal trajectory."
+    },
+    {
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "hn_link": "https://news.ycombinator.com/item?id=51070142",
+      "category": "Creative Software",
+      "applies": true,
+      "byline": "by droidjj · 140 points · 31 comments",
+      "blurb": "Dither is a new domain-specific language designed from the ground up for creative coding — think Processing or p5.js but with a fresh syntax and first-class support for visual and generative art primitives. If you enjoy creative coding as a side pursuit, this is worth an afternoon of experimentation."
+    },
+    {
+      "title": "Software reaches the \"End of an Era\"",
+      "url": "https://sixcolors.com/link/2026/12/software-reaches-the-end-of-an-era/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Six Colors links to developer Steve Troughton-Smith's verdict after a year immersed in AI-driven coding: everything is about to change. It's a punchy, opinionated take from someone deep in the Apple/developer ecosystem who has actually shipped with these tools. Essential perspective for the reader who builds with AI daily."
+    },
+    {
+      "title": "Model Internals · Matt Suiche · Weightless",
+      "url": "https://book.weightle.ss/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: llm",
+      "blurb": "A free online book by Matt Suiche (of Comae Technologies fame) dissecting LLM internals — weights, layers, attention mechanisms, and what actually happens inside these models. This is the \"how does it really work\" resource for developers who want to go deeper than prompt engineering. Genuinely rare quality for a freely available resource."
+    },
+    {
+      "title": "Local LLM Leaderboard - a Hugging Face Space by OpenEvals",
+      "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: llm-local",
+      "blurb": "A live leaderboard benchmarking quantized and fine-tuned open models on agentic tasks — exactly the comparison you need before committing to a local model for coding workflows. Updated continuously by the OpenEvals community. Bookmark this for the next time you're evaluating what to run in LM Studio or Ollama."
+    },
+    {
+      "title": "Introducing Lululink, the ultimate bookmarking app - BrettTerpstra.com",
+      "url": "https://brettterpstra.com/2026/12/23/introducing-lululink-the-ultimate-bookmarking-app/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Brett Terpstra — the Swiss Army knife of macOS productivity tools — has launched Lululink, a bookmark manager built for people with thousands of saved links who need a real keyboard-driven editor rather than a web app. Deeply native macOS feel with the scripting hooks you'd expect from Terpstra. Worth a look if Pinboard or Raindrop frustrates you."
+    },
+    {
+      "title": "Publishing Git repos with a static site generator – alexwlchan",
+      "url": "https://alexwlchan.net/2026/static-git/",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: git, hosting, self-hosting, static, ssg, howto",
+      "blurb": "A detailed walkthrough of moving personal code off GitHub and onto a self-hosted static site — no extra server software, no JavaScript, fast load times. The author covers commit history browsing, file trees, and tar snapshots, all as pure HTML. If you've been meaning to reduce your GitHub dependency, this is the practical blueprint."
+    },
+    {
+      "title": "GitHub - sidwebworks/nit: Code review for power users",
+      "url": "https://github.com/sidwebworks/nit",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: diff",
+      "blurb": "Nit is a local CLI tool for power-user code review: go-to-definition, repo-wide search, all from the keyboard inside any pull request. It runs entirely on your machine, so no cloud round-trips during review. Exactly the kind of keyboard-centric tool that makes PR review feel less like a chore."
+    },
+    {
+      "title": "How AI 'bad bots' are threatening public access to UK cultural archives",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: AI, web, politics, security, privacy, select",
+      "blurb": "AI crawlers are hammering UK cultural heritage sites into the ground — the National Archives went from 500K to nearly 2 billion monthly requests in two years. Institutions are going dark and open scholarship is dying as a side effect of model training pipelines. A concrete, human-cost story about what unchecked scraping actually destroys."
+    },
+    {
+      "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses - MacRumors",
+      "url": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "A Dutch court has banned Meta from selling its Ray-Ban and Oakley smart glasses in the Netherlands on privacy grounds. This is a significant precedent for covert AI-enabled surveillance in public — and a preview of the regulatory battles coming for every ambient-recording wearable. The MacRumors angle keeps it squarely in the Apple ecosystem reader's orbit."
+    },
+    {
+      "title": "nami: the declarative package manager for Linux and macOS",
+      "url": "https://namios.dev/#",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Nami is a declarative, Nix-inspired package manager that works on both Linux and macOS without Nix's steep learning curve or build complexity. Define your environment in a simple config file and reproduce it anywhere. For macOS developers who want reproducible toolchains without committing to Homebrew's chaos, this is worth evaluating."
+    },
+    {
+      "title": "leah blogs: Migrating off Gmail in 14 easy steps",
+      "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: smolnet",
+      "blurb": "A practical, step-by-step guide to escaping Gmail — covering mail hosting, DNS, client setup, and migration of existing archives. The author is a seasoned systems person and the advice is refreshingly free of hand-waving. If reclaiming email privacy has been on your to-do list, this is the guide to actually do it."
+    }
+  ]
+}
