@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-28",
+  "stories": [
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "hn_link": "https://news.ycombinator.com/item?id=51080837",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by stefan_ · 2362 points · 664 comments",
+      "blurb": "An Anthropic engineer has apparently confirmed the presence of a trojan in Claude Desktop — the app this reader uses daily. With 664 comments and the highest score of the day, this is the story everyone is talking about. If you use Claude Desktop, you need to know what's in it."
+    },
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "hn_link": "https://news.ycombinator.com/item?id=51086611",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by helsinkiandrew · 1201 points · 391 comments",
+      "blurb": "Allegations are flying that Anthropic has been lifting researchers' work and then banning their accounts — a serious trust and IP issue for anyone building on the Claude ecosystem. Coming the same day as the trojan story, this is a rough 24 hours for Anthropic's reputation. Worth reading the thread carefully."
+    },
+    {
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "hn_link": "https://news.ycombinator.com/item?id=51074546",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by joshstrange · 1617 points · 673 comments",
+      "blurb": "A developer's sharp essay on how incumbent AI labs are using regulation and safety rhetoric to pull up the ladder behind them. With nearly 700 comments it clearly struck a nerve. Essential reading if you're thinking about the AI policy landscape heading into 2027."
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "hn_link": "https://news.ycombinator.com/item?id=51080048",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "by cwaffles · 719 points · 346 comments",
+      "blurb": "Running Linux on Apple Silicon's M4 Max apparently yields dramatically better battery life than macOS in some workloads — a surprising finding that challenges Apple's power-efficiency narrative. Fascinating data point for anyone in the Apple ecosystem wondering what the hardware is actually capable of outside of macOS."
+    },
+    {
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "hn_link": "https://news.ycombinator.com/item?id=51090466",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by geerlingguy · 102 points · 23 comments",
+      "blurb": "Ansible Galaxy — the official hub for Ansible roles and collections — has been compromised in a significant breach, coinciding with its 24-hour-plus outage. If you've pulled any Ansible content recently, audit your automation pipelines now. This one has real supply-chain attack implications."
+    },
+    {
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "hn_link": "https://news.ycombinator.com/item?id=51087429",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by hellcow · 381 points · 92 comments",
+      "blurb": "OpenSSH 10.7 is out with a fresh set of security fixes and feature updates. As the backbone of nearly every dev's remote workflow, any OpenSSH release deserves attention — especially with supply-chain threats in the news. Update your systems."
+    },
+    {
+      "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "hn_link": "https://news.ycombinator.com/item?id=51085553",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by hannob · 163 points · 22 comments",
+      "blurb": "Security researcher Hanno Böck found that RSA keys in certificates used to issue Chinese passports are dangerously weak and in some cases share prime factors — a classic sign of broken random number generation. A sobering reminder that government PKI infrastructure is not always as hardened as you'd hope."
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "hn_link": "https://news.ycombinator.com/item?id=51075712",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "by matthewmatthew · 641 points · 108 comments",
+      "blurb": "A deep dive into parsing JSON using GPU parallelism with maps, monoids, and prefix scans — clever computer science that could massively accelerate data pipelines. Even if you never implement this yourself, the algorithmic thinking here is first-rate and genuinely eye-opening."
+    },
+    {
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "hn_link": "https://news.ycombinator.com/item?id=51086720",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by tiangolo · 129 points · 33 comments",
+      "blurb": "FastAPI now has first-class Model Context Protocol support, meaning you can expose any FastAPI endpoint as an MCP tool for Claude and other agents with minimal boilerplate. For developers building AI-augmented backends — especially those wiring up Claude Code to custom services — this is an instant workflow upgrade."
+    },
+    {
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "hn_link": "https://news.ycombinator.com/item?id=51086990",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by ersinesen · 191 points · 25 comments",
+      "blurb": "A 40C3 talk unpacking how researchers hacked the Starlink user terminal — covering firmware extraction, secure boot bypasses, and the hardware attack surface of a device millions now depend on. Essential viewing for security-minded engineers interested in satellite infrastructure."
+    },
+    {
+      "title": "Endings and Beginnings | Armin Ronacher's Thoughts and Writings",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: writing, ai, programming, computer, science",
+      "blurb": "Armin Ronacher — creator of Flask and Jinja — reflects on the year's end and what AI-assisted programming means for the craft of software. When one of open source's most thoughtful voices writes about the future of coding, it's worth your morning coffee. Expect honesty, not hype."
+    },
+    {
+      "title": "nami: the declarative package manager for Linux and macOS",
+      "url": "https://namios.dev/",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: packagemanagement, linux, apple, osx",
+      "blurb": "Nami is a declarative, Nix-inspired package manager that works on both macOS and Linux without Nix's steep learning curve. If you've been eyeing reproducible environments but dreading the nix language, this could be the on-ramp you've been waiting for. Doubly relevant for Apple Silicon users who want dotfile-driven system management."
+    },
+    {
+      "title": "November 2026 Security Incident: Technical Analysis | 1Password",
+      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: 1Password, security, incident, technical, review, RCA, analysis",
+      "blurb": "1Password's detailed post-mortem on its November security incident — covering root cause, attack vectors, and what was (and wasn't) exposed. If your credentials live in 1Password, this is mandatory reading. The technical depth here is unusually good for a corporate incident report."
+    },
+    {
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, software, tutorials, blog-posts",
+      "blurb": "A well-illustrated breakdown of how agent harnesses work — the scaffolding that connects LLMs to tools, memory, and other agents. If you're building agentic workflows with Claude Code or other AI tools, this is exactly the conceptual map you need. Clear diagrams make the abstract concrete."
+    },
+    {
+      "title": "How Did Tech Companies Show Us How We Should Use A.I. in 2026?",
+      "url": "https://pxlnv.com/blog/how-did-tech-companies-demo-ai-2026/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, slop, use-case, productivity, fav",
+      "blurb": "A sharp year-in-review of how Apple, Google, Microsoft, and others actually demonstrated AI features in 2026 — with a critical eye on what landed and what was vaporware. Great perspective piece as we head into 2027. The 'slop' tag in Pinboard tells you everything about the author's editorial stance."
+    },
+    {
+      "title": "Setting up a new Mac? My favorite settings and shortcuts",
+      "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "A timely 9to5Mac guide to essential macOS settings and keyboard shortcuts for anyone who unwrapped a new Mac over the holidays. Even experienced macOS users tend to find a few gems in these roundups. Bookmark this alongside your dotfiles."
+    },
+    {
+      "title": "FTLC (Faster than light C/C++ Compiler): a fast C23 and C++23 compiler with its own runtime and library",
+      "url": "https://github.com/rysana-os/ftlc",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: c, c++, compilers, linux, opensource, programming, performance, interesting",
+      "blurb": "FTLC is a from-scratch C23/C++23 compiler with its own runtime that claims significantly faster compilation than Clang or GCC. An ambitious project that challenges assumptions about compiler architecture. Worth watching even if you don't write C — competition drives everyone to improve."
+    },
+    {
+      "title": "GitHub - libracoder/kiri: A small, fast container runtime for macOS, Windows and Linux",
+      "url": "https://github.com/libracoder/kiri",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: docker, containers, ma",
+      "blurb": "Kiri is a lightweight container runtime that runs natively on macOS (not just in a VM like Docker Desktop) alongside Windows and Linux. For macOS developers who've wrestled with Docker Desktop's resource overhead, a native-feeling container runtime is a compelling proposition. Early days, but architecturally interesting."
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by pluc · 18 points · 2 comments",
+      "blurb": "Mistral AI has disclosed a breach of its Vibe sandbox environment and is urging users to rotate API keys and credentials. With AI provider security in the headlines multiple times today (Anthropic, Ansible, now Mistral), rotating your keys across all AI services is a reasonable holiday-week task. Do it now."
+    },
+    {
+      "title": "The Last Human Release of SQLite | HackerNoon",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: sqlite, history",
+      "blurb": "An elegiac piece marking what may be the last SQLite release authored entirely by humans, as AI-assisted development reshapes even the most carefully maintained open-source projects. SQLite is embedded in practically every app ever written — this reflection on its development philosophy is both touching and historically significant."
+    }
+  ]
+}
