@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-29",
+  "stories": [
+    {
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "hn_link": "https://news.ycombinator.com/item?id=51093837",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by hdjY28 · 1949 points · 484 comments",
+      "blurb": "The day's biggest story: a community revolt against Anthropic after discovery that Claude Desktop was silently running a device-scanning module called 'Umber Finch.' This landing page catalogs the controversy and links to tools and alternatives. If you use Claude Code daily, this is mandatory reading — the trust implications are severe."
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "hn_link": "https://news.ycombinator.com/item?id=51093851",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by prototo3 · 1082 points · 361 comments",
+      "blurb": "A practical open-source tool that inspects your machine to determine whether Anthropic's undisclosed 'Umber Finch' device-check module ever executed. Run this now if you have Claude Desktop installed. The 361-comment HN thread is packed with forensic findings."
+    },
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "hn_link": "https://news.ycombinator.com/item?id=51097445",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by matthieu_bl · 979 points · 686 comments",
+      "blurb": "Anthropic's official acknowledgment and removal notice for the Umber Finch module — framed as 'fraud prevention,' which users found unconvincing given zero disclosure. The 686-comment thread is the richest debate on AI company trust and consent you'll read today."
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "hn_link": "https://news.ycombinator.com/item?id=51093501",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by LawnGnome · 958 points · 423 comments",
+      "blurb": "Michael Kerrisk has stepped down as Linux man-pages maintainer after decades, citing unsustainable funding. These are the canonical reference docs every developer reaches for daily. The HN thread is a sobering look at critical open-source infrastructure held together by one person's volunteer effort."
+    },
+    {
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "hn_link": "https://news.ycombinator.com/item?id=51090336",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "by _doctor_love · 940 points · 155 comments",
+      "blurb": "A Three.js technique that gives 3D objects a chunky, hand-sculpted claymation aesthetic in real time — squash, stretch, and all. The demos are genuinely delightful. Perfect inspiration if you're building any kind of creative or game-adjacent web experience."
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "hn_link": "https://news.ycombinator.com/item?id=51093131",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by airhangerf15 · 806 points · 383 comments",
+      "blurb": "A rare firsthand account of the culture and engineering philosophy inside DeepSeek, the Chinese lab punching well above its weight class. Understanding how the competition thinks is essential context for anyone building with or against frontier AI. Dense with practical insight."
+    },
+    {
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "hn_link": "https://news.ycombinator.com/item?id=51104011",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by acossta · 548 points · 300 comments",
+      "blurb": "Google confirms an insider or external attacker exfiltrated source code for Gemini 4 variants from a testing environment. The scale and sensitivity of what was taken makes this one of the most significant AI IP theft incidents on record. Raises hard questions about how frontier labs secure their most valuable assets."
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "hn_link": "https://news.ycombinator.com/item?id=51102198",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by g0xA52A2A · 438 points · 235 comments",
+      "blurb": "Sony is now training AI on PlayStation user data — gameplay, voice chat, and more — with no opt-out mechanism. The pattern of consumer platforms quietly enrolling users as AI training data continues. Watch for similar moves from other platform holders."
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "hn_link": "https://news.ycombinator.com/item?id=51092981",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "by ChrisArchitect · 554 points · 211 comments",
+      "blurb": "The Public Domain Review's annual roundup of works whose copyright expires on January 1st — this year's haul includes major 1931 films, literary works, and recordings. For anyone building creative tools or training datasets, knowing what's newly free matters. Always a great read regardless."
+    },
+    {
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "hn_link": "https://news.ycombinator.com/item?id=51104907",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by isoprophlex · 36 points · 6 comments",
+      "blurb": "The Umber Finch saga may not be over: community researchers have identified references to a second mysterious module called 'Glistening Summit' in Claude's binaries. If you use Claude Code, this thread tracks the ongoing reverse-engineering effort. The story is still developing."
+    },
+    {
+      "title": "T3 Code",
+      "url": "https://t3.codes/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: t3, app, macos",
+      "blurb": "T3 Code is a macOS-native AI coding assistant built for speed and local privacy — a direct Claude Code competitor (or complement) that keeps models on-device when possible. With today's Claude trust controversy in full swing, the timing of this surfacing on Pinboard is pointed. Worth benchmarking against your current workflow."
+    },
+    {
+      "title": "Everyone is building something and no one is using anything | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: hn, ai",
+      "blurb": "An HN thread wrestling with the AI tool proliferation paradox: an explosion of AI-powered products that see very little actual sustained usage. The discussion cuts through the hype to ask which AI tools are genuinely sticky versus which are demo-ware. Directly relevant if you're deciding what to build or adopt."
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs Part 1: maps, monoids, and prefix scans",
+      "url": "https://chunkofcoal.com/posts/gpu-json/",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: clanker",
+      "blurb": "A deep-dive into parsing JSON in parallel on the GPU using prefix scan algorithms — genuinely novel systems programming content. If you're processing large JSON payloads in AI pipelines or analytics, this is the kind of technique that unlocks order-of-magnitude speedups. Part 1 of a series worth following."
+    },
+    {
+      "title": "fsend: Private file transfer, straight between two computers. One command to send, one to receive. End-to-end encrypted. No account, nothing to configure.",
+      "url": "https://github.com/polius/fsend",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: golang, shell, p2p, opensource, simplicity, minimalism, productivity, toolkit, collaboration, privacy, windows, linux",
+      "blurb": "Dead-simple, end-to-end encrypted P2P file transfer with zero infrastructure — no server, no account, one command each side. Built in Go, works on macOS/Linux/Windows. The kind of frictionless privacy-respecting tool you'll reach for the moment you first need it."
+    },
+    {
+      "title": "Noto Sans Markdown: a font that styles Markdown as you type",
+      "url": "https://krzyzanowskim.com/notosans-markdown/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: font, md, markdown",
+      "blurb": "A custom variant of Noto Sans that renders Markdown syntax characters with visual weight adjustments — making raw `.md` files feel like formatted documents as you type. Obsidian users take note: drop this into your vault's font settings for a subtle but meaningful editing experience upgrade."
+    },
+    {
+      "title": "Simpler, Faster, Alternative to Nix | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51060641",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: Linux, macOS, package, dotfile, environment, system, manager, nami, Nix, alternative",
+      "blurb": "Nami is a lightweight alternative to Nix for managing dev environments and dotfiles on macOS and Linux — same reproducibility goals, far less conceptual overhead. For .NET/TypeScript devs juggling multiple runtimes, a faster Nix-like setup is immediately actionable. The HN thread benchmarks it against Nix and Homebrew."
+    },
+    {
+      "title": "You are not Google · Michael Thiesen",
+      "url": "https://thiesen.dev/posts/you-are-not-google/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, software-factory, tips, agentic",
+      "blurb": "Sharp practical guidance for working with AI coding agents without over-engineering: start with one trusted agent, write specs before drafts, turn repeated corrections into persistent rules. The 'verification over volume' framing is worth internalizing if you're running Claude Code or similar tools heavily. Short, dense, worth bookmarking."
+    },
+    {
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, loop",
+      "blurb": "A principled framework for designing reliable AI agent loops — covering retry logic, state management, and failure modes that compound in agentic workflows. As Claude Code and similar tools move toward multi-step autonomous execution, getting loop engineering right is the difference between a useful agent and an expensive infinite loop."
+    },
+    {
+      "title": "Book of Shapes",
+      "url": "https://bookofshapes.com/",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: svg, shapes, art, generative",
+      "blurb": "A beautifully curated library of SVG geometric forms organized as an interactive reference — part design tool, part generative art inspiration. The kind of resource you stumble into and lose an hour to. Useful for anyone building UI components, data visualizations, or generative artwork."
+    },
+    {
+      "title": "One flipped bit on a 1979 Soviet interface sent a Russian missile into Finland",
+      "url": "https://100toolkit.com/blog/kh101-finland/",
+      "category": "Weird Science",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: fpga, hacker, cruisemissile, russia, ukraine, finland, aviation, xilinx, arinc",
+      "blurb": "A forensic reconstruction of how a single bit flip in a Cold War-era ARINC 429 implementation — combined with denied GPS — caused a Kh-101 cruise missile to deviate catastrophically into Finnish territory. Riveting hardware failure analysis with real geopolitical stakes. The FPGA sourcing theory at the end is wild."
+    }
+  ]
+}
