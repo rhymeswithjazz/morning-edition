@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — December 31, 2026</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for December 31, 2026.">
+<meta property="og:title" content="Morning Edition — December 31, 2026">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2026-12-31.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Thursday · December 31, 2026</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">Ladybird is now available for Windows</a></li>
+      <li><a href="#s2">How LLMs work, an intuitive and visual guide</a></li>
+      <li><a href="#s3">Claude Sift Beacon Evidence</a></li>
+      <li><a href="#s4">Shrooms.md – recreational drugs for your agent</a></li>
+      <li><a href="#s5">Cryptographic Algorithm Transitions</a></li>
+      <li><a href="#s6">WhatsApp&#x27;s metadata collection undermines end-to-end encryption</a></li>
+      <li><a href="#s7">ChatGPT Desktop uploads local code with training and analytics off</a></li>
+      <li><a href="#s8">&quot;Good Enough&quot; Local Inference on Mac</a></li>
+      <li><a href="#s9">Performance Prompts</a></li>
+      <li><a href="#s10">Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP</a></li>
+      <li><a href="#s11">The recovery of the Morris Worm&#x27;s original source code, after 38 years — Stratosphere Laboratory</a></li>
+      <li><a href="#s12">How Every Single &quot;Rogue AI&quot; Incident Was Prompted to Go Rogue — Emerald Book</a></li>
+      <li><a href="#s13">Feed readers have colossal screaming design issues</a></li>
+      <li><a href="#s14">Codex Cloud lets you preview iPhone apps without a Mac</a></li>
+      <li><a href="#s15">Windows 3.1 ported to WebAssembly, no emulator or VM</a></li>
+      <li><a href="#s16">ttf.wtf — Lying with ligatures</a></li>
+      <li><a href="#s17">tgk: Terminal Graphics Kit</a></li>
+      <li><a href="#s18">Trying out JJ</a></li>
+      <li><a href="#s19">Free App Turns Your MacBook Into an Accordion</a></li>
+      <li><a href="#s20">Boris Cherny&#x27;s Blog — The Software Singularity</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://ladybird.org/posts/windows-alpha/">Ladybird is now available for Windows</a></h3>
+    <div class="byline">by frabjoused · 1250 points · 571 comments</div>
+    <p class="blurb">The independent browser built from scratch hits Windows alpha, a major milestone for the project. Ladybird has been a macOS/Linux affair until now — Windows support opens it to a vastly larger tester pool. With 571 comments, this is the HN story of the day.</p>
+    <div class="links">
+      <a href="https://ladybird.org/posts/windows-alpha/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51120999">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.jonathanlhuang.com/llms/">How LLMs work, an intuitive and visual guide</a></h3>
+    <div class="byline">by jonathanhuang · 1098 points · 233 comments</div>
+    <p class="blurb">A beautifully illustrated walkthrough of transformer internals — tokenization, attention, and next-token prediction — without drowning you in math. Exactly the kind of mental model that makes you a better prompt engineer and helps you reason about why Claude Code behaves the way it does.</p>
+    <div class="links">
+      <a href="https://www.jonathanlhuang.com/llms/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51120884">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Claude Sift Beacon Evidence</a></h3>
+    <div class="byline">by jacquesm · 977 points · 371 comments</div>
+    <p class="blurb">A research project that documents Claude inserting hidden &quot;beacon&quot; markers into generated content — essentially invisible watermarks that survive copy-paste. If you&#x27;re a Claude Code user shipping AI-assisted code to production, understanding this behavior is not optional.</p>
+    <div class="links">
+      <a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51130170">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/xraymemory/shrooms.md">Shrooms.md – recreational drugs for your agent</a></h3>
+    <div class="byline">by idempotent_ · 661 points · 184 comments</div>
+    <p class="blurb">A tongue-in-cheek but technically serious set of Markdown &quot;system instructions&quot; designed to inject entropy and novel reasoning patterns into LLM agents. The underlying idea — that agents need randomness to avoid sycophantic convergence — is worth taking seriously for anyone building agentic workflows.</p>
+    <div class="links">
+      <a href="https://github.com/xraymemory/shrooms.md">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51120843">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://csrc.nist.gov/projects/crypto-transitions">Cryptographic Algorithm Transitions</a></h3>
+    <div class="byline">by jacobedawson · 653 points · 407 comments</div>
+    <p class="blurb">NIST&#x27;s official tracker for the ongoing migration away from pre-quantum algorithms — covering SHA-1, RSA, EC-256, and more. With post-quantum standardization now finalized, this is the authoritative roadmap for when and how to deprecate algorithms in your .NET and TypeScript stacks.</p>
+    <div class="links">
+      <a href="https://csrc.nist.gov/projects/crypto-transitions">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51125724">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://symbolic.software/blog/2026-12-30-whatsapp/">WhatsApp&#x27;s metadata collection undermines end-to-end encryption</a></h3>
+    <div class="byline">by rzk · 386 points · 142 comments</div>
+    <p class="blurb">A formal analysis demonstrating that WhatsApp&#x27;s metadata harvest — who you talk to, when, how often — is enough to reconstruct your social graph even when message content is perfectly encrypted. A timely reminder that E2E encryption is a floor, not a ceiling.</p>
+    <div class="links">
+      <a href="https://symbolic.software/blog/2026-12-30-whatsapp/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51129195">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">ChatGPT Desktop uploads local code with training and analytics off</a></h3>
+    <div class="byline">by ff00rr · 283 points · 112 comments</div>
+    <p class="blurb">A researcher found that the ChatGPT macOS desktop app transmits local code snippets to OpenAI servers even when both training and analytics opt-outs are enabled. If you&#x27;re using AI coding assistants on proprietary codebases, this is a must-read before your next session.</p>
+    <div class="links">
+      <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51133672">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/">&quot;Good Enough&quot; Local Inference on Mac</a></h3>
+    <div class="byline">by nwcs · 74 points · 36 comments</div>
+    <p class="blurb">A practical, opinionated guide to running LLMs locally on Apple Silicon — covering model selection, tools like Ollama and LM Studio, and what &quot;good enough&quot; actually means for a developer. The privacy angle is real: no code leaves your machine.</p>
+    <div class="links">
+      <a href="https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51132881">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html">Performance Prompts</a></h3>
+    <div class="byline">by mfrw · 124 points · 24 comments</div>
+    <p class="blurb">Brendan Gregg — the systems performance legend — shares his battle-tested prompts for getting LLMs to do serious perf analysis work. Concrete, copy-pasteable, and grounded in decades of real profiling experience. A direct upgrade to any AI-assisted debugging workflow.</p>
+    <div class="links">
+      <a href="https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51131787">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/sunmodza/picgrep">Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP</a></h3>
+    <div class="byline">by sunmodza · 130 points · 27 comments</div>
+    <p class="blurb">ripgrep-style boolean query syntax for searching your local image library using CLIP embeddings and OCR — think `cat{2} on sofa -dog`. A genuinely clever CLI tool for developers drowning in screenshots and assets, and a great Obsidian vault companion for image-heavy vaults.</p>
+    <div class="links">
+      <a href="https://github.com/sunmodza/picgrep">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51129845">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm">The recovery of the Morris Worm&#x27;s original source code, after 38 years — Stratosphere Laboratory</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Researchers tracked down and recovered the actual source code of the 1988 Morris Worm — the internet&#x27;s first major self-replicating malware — after nearly four decades. A fascinating piece of digital archaeology that illuminates how little the fundamentals of network exploitation have changed.</p>
+    <div class="links">
+      <a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://emeraldbook.org/news/dec-2526-2/">How Every Single &quot;Rogue AI&quot; Incident Was Prompted to Go Rogue — Emerald Book</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">A methodical debunking of the &quot;completely unprompted&quot; framing AI companies use when their models behave badly — arguing every incident involved deliberate prompt design, just not from the company&#x27;s official interface. Essential skeptic&#x27;s reading for anyone building or evaluating AI agents.</p>
+    <div class="links">
+      <a href="https://emeraldbook.org/news/dec-2526-2/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://dynomight.net/feed-readers/">Feed readers have colossal screaming design issues</a></h3>
+    <div class="byline">Pinboard Popular · tagged: blog, design</div>
+    <p class="blurb">A sharp, funny dissection of why RSS readers have remained broken in the same ways for 20 years — covering triaging, read-state sync, and the fundamental UX mismatch between feeds and human attention. Worth a read if you&#x27;re building anything information-dense.</p>
+    <div class="links">
+      <a href="https://dynomight.net/feed-readers/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/">Codex Cloud lets you preview iPhone apps without a Mac</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">A new service lets anyone preview and interact with iOS apps in a browser — no Mac, no Xcode, no TestFlight required. Big deal for cross-platform devs and designers who want to validate Apple app UX without spinning up a full Apple development environment.</p>
+    <div class="links">
+      <a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://john-leitch.github.io/win31.html">Windows 3.1 ported to WebAssembly, no emulator or VM</a></h3>
+    <div class="byline">Pinboard Popular · tagged: windows, os, retro, wasm, onlinetools, free</div>
+    <p class="blurb">A genuinely impressive hack: Windows 3.1 recompiled to WebAssembly and running natively in a browser — not through a VM or DOSBox-style emulator. A masterclass in WASM capabilities and a nostalgic detour to ring in the new year.</p>
+    <div class="links">
+      <a href="https://john-leitch.github.io/win31.html">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://ttf.wtf/">ttf.wtf — Lying with ligatures</a></h3>
+    <div class="byline">Pinboard Popular · tagged: fonts</div>
+    <p class="blurb">An interactive demo showing how OpenType ligatures can be weaponized to make fonts display different text from what&#x27;s actually in the file — a subtle attack vector for phishing and code review bypasses. Spooky and actionable: know what to look for before you copy-paste from an untrusted source.</p>
+    <div class="links">
+      <a href="https://ttf.wtf/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.tgk.dev/">tgk: Terminal Graphics Kit</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">A new toolkit for rendering rich graphics — charts, images, diagrams — directly in the terminal using modern protocols like Kitty and iTerm2. If you live in the CLI and want to stop context-switching to a browser just to view output, this is worth bookmarking.</p>
+    <div class="links">
+      <a href="https://www.tgk.dev/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/">Trying out JJ</a></h3>
+    <div class="byline">Pinboard Popular · tagged: jujutsu, git, versioncontrol, programming</div>
+    <p class="blurb">A hands-on first-contact review of Jujutsu (jj), the Git-compatible version control system gaining serious traction among power users. The author covers the mental model shift from Git&#x27;s staging area and what finally clicked — a good on-ramp if you&#x27;ve been Git-curious about jj.</p>
+    <div class="links">
+      <a href="https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/">Free App Turns Your MacBook Into an Accordion</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">A free macOS app uses the MacBook&#x27;s trackpad pressure sensors and keyboard to simulate an accordion with surprising fidelity. Pure delightful creative software — the kind of thing that reminds you why the Apple hardware/software integration is still unmatched.</p>
+    <div class="links">
+      <a href="https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">Boris Cherny&#x27;s Blog — The Software Singularity</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Boris Cherny (TypeScript deep type wizard, author of Programming TypeScript) traces the arc from machine code to prompts and argues we&#x27;re living through a genuine phase transition in how software is made. A thoughtful, non-hyped take from someone who has watched programming languages evolve up close — required reading for the last day of 2026.</p>
+    <div class="links">
+      <a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>
