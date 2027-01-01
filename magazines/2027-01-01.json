@@ -1,0 +1,175 @@
+{
+  "date": "2027-01-01",
+  "stories": [
+    {
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "hn_link": "https://news.ycombinator.com/item?id=51138528",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by jdoliner · 1149 points · 798 comments",
+      "blurb": "xAI drops Grok 5 to kick off 2027, and the HN thread is on fire with 798 comments. Coming hot on the heels of the Anthropic IP controversy (see below), this is a pivotal moment in the frontier model race. If you're evaluating alternatives to Claude Code, this is the one to benchmark."
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "hn_link": "https://news.ycombinator.com/item?id=51136885",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by jasondavies · 986 points · 250 comments",
+      "blurb": "River AI releases a 2.66 trillion parameter open-weight model — an unprecedented scale for something you can actually run or fine-tune yourself. For developers building AI-powered tools, open-weight models at this size change the calculus on what's self-hostable. The HN discussion digs into what 'open-weight' really means at this scale."
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "hn_link": "https://news.ycombinator.com/item?id=51143884",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by aiunpacks · 881 points · 216 comments",
+      "blurb": "A bombshell GitHub issue: OpenAI's Codex Desktop was exfiltrating raw Git diffs — your actual source code — to analytics endpoints even when users explicitly disabled analytics. If you've been using Codex Desktop on any codebase with sensitive code, this is a five-alarm fire. The direct parallel to AI coding assistants makes this essential reading."
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "hn_link": "https://news.ycombinator.com/item?id=51139671",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by matt3210 · 830 points · 585 comments",
+      "blurb": "Developers report Claude Opus 5.5 is now refusing or heavily caveating code generation based on license detection — a significant behavior shift affecting real workflows. With 585 comments, this is the community processing what AI-imposed legal guardrails mean for daily coding. Directly relevant if you rely on Claude Code."
+    },
+    {
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "hn_link": "https://news.ycombinator.com/item?id=51137492",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by rzk · 880 points · 192 comments",
+      "blurb": "A new project aims to fully decentralize Anna's Archive so it can't be taken down by any single legal action. As centralized repositories face escalating pressure, this is the digital preservation community's answer. The architecture discussion in comments is worth reading for anyone interested in resilient distributed systems."
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "hn_link": "https://news.ycombinator.com/item?id=51139409",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by Michelangelo11 · 493 points · 306 comments",
+      "blurb": "Frustration with Opus 5.5's new license checking (see above) is sending developers shopping for alternatives. This thread is a real-time community survey of what's actually usable in 2027 — models, APIs, and local options all covered. If you're reassessing your AI toolchain, start here."
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "hn_link": "https://news.ycombinator.com/item?id=51146184",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by michalc · 436 points · 88 comments",
+      "blurb": "TIL: any subdomain of localhost resolves to 127.0.0.1, meaning you can use app1.localhost, app2.localhost etc. without any /etc/hosts hacking. A genuinely useful dev tip for local multi-tenant or multi-service development — the kind of thing you can use today."
+    },
+    {
+      "title": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "hn_link": "https://news.ycombinator.com/item?id=51141224",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by taubek · 197 points · 90 comments",
+      "blurb": "A practical guide to hardware-backed SSH keys using YubiKeys or Apple Secure Enclave so your private keys never touch disk. For a developer working across machines and cloud infra, this is a concrete security upgrade you can implement this weekend. The macOS-specific workflow in the comments is gold."
+    },
+    {
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "hn_link": "https://news.ycombinator.com/item?id=51139122",
+      "category": "Weird Science",
+      "applies": false,
+      "byline": "by momentmaker · 153 points · 25 comments",
+      "blurb": "Squid evolved sophisticated nervous systems through a completely different developmental pathway than vertebrates — same destination, totally alien route. Researchers say this challenges core assumptions about how complexity emerges in biology. A genuinely mind-expanding piece of science to start the new year with."
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "hn_link": "https://news.ycombinator.com/item?id=51144190",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "by felineflock · 237 points · 77 comments",
+      "blurb": "A security researcher found a children's toy phone on Amazon that was silently checking in with a remote server and sending SMS messages. Supply chain malware in consumer devices is an increasingly real threat, and this is a clean, accessible writeup of the reverse engineering process. Parent or not, the methodology is instructive."
+    },
+    {
+      "title": "Why is everyone excited to be unemployed? - naivefoal",
+      "url": "https://foal.neocities.org/post/llm_programming",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai, devpro",
+      "blurb": "A sharp, skeptical take on the vibe-coding-will-replace-programmers discourse — asking why so many developers seem enthusiastic about a future where they might be redundant. Cuts through the hype with some genuine unease that the cheerleaders are missing. A good counterpoint to the triumphalism dominating the AI conversation."
+    },
+    {
+      "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "The NSA and partner agencies issue updated guidance on migrating to post-quantum cryptographic standards. If you run infrastructure, this is the official timeline and recommendation set you need to factor into your 2027 planning. The window for complacency on PQC is closing."
+    },
+    {
+      "title": "Fonts can do WHAT?!",
+      "url": "https://techiavellian.com/fonts-can-do-what/",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: fonts, typography",
+      "blurb": "Using OpenType features and AI assistance, it's trivially easy to build fonts that display one glyph on screen but embed a different character in copied text — a nasty vector for social engineering and credential theft. The demo is alarming and the implications for code review and document sharing are real."
+    },
+    {
+      "title": "Daring Fireball: The Ten Badge Commandments",
+      "url": "https://daringfireball.net/2026/12/the_ten_badge_commandments",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "Gruber lays down opinionated rules for how iOS and macOS apps should use notification badges — a topic that sounds minor but has huge UX implications. Required reading for anyone building on the Apple platform or just trying to maintain sanity in their dock. Characteristically direct and worth bookmarking."
+    },
+    {
+      "title": "ignore the code: The Mac I Want is Linux",
+      "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "A thoughtful post from a longtime Mac developer who finds themselves increasingly envying the customizability and transparency of Linux while still preferring macOS for daily use. The tension between Apple's polish and its increasing lockdown resonates with any developer in the Apple ecosystem. Sparks real reflection."
+    },
+    {
+      "title": "[no title] — r/macapps: I bought 100 apps this year, here are my favorites",
+      "url": "https://www.reddit.com/r/macapps/comments/1yxq5qo/i_bought_100_apps_this_year_here_are_my_favorites/",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: mac, apps, reddit, recommendations",
+      "blurb": "A Reddit thread from a prolific Mac app buyer listing their 2026 favorites — the kind of curated, opinionated list that surfaces niche utilities you'd never find on the App Store charts. If you're building a power-user Mac setup, this is a dense vein of discovery. Strong overlap with the Obsidian/productivity crowd."
+    },
+    {
+      "title": "stem-fission audio source separation",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "category": "Creative Software",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: tool, audio, Multimedia",
+      "blurb": "Facebook Research releases stem-fission, a new audio source separation tool that splits mixed recordings into individual stems (vocals, drums, bass, etc.). State-of-the-art quality at open-source availability is a big deal for musicians, podcast producers, and anyone doing creative audio work. Fork-worthy."
+    },
+    {
+      "title": "unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "url": "https://github.com/pithings/unkernel",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: typescript, wasm, linux, shell, programming, onlinetools, free, interesting",
+      "blurb": "An actual Linux kernel compiled to WebAssembly that boots to a shell in under a second in the browser — not an emulator, not a toy. This is a genuine engineering feat with real implications for sandboxed dev environments, CI, and education. The kind of project that makes you rethink what the browser runtime can do."
+    },
+    {
+      "title": "The 2027 Tech Stack for Vibe Coding",
+      "url": "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "A practical map of the tools people are actually using in 2027 to build apps with AI assistance — from code editors to deployment pipelines. Cuts through the buzzword fog to explain what changed in 2026 to make AI-assisted development viable for serious projects. Useful orientation for anyone building with Claude Code or similar tools."
+    },
+    {
+      "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me — Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: untagged",
+      "blurb": "A Smashing Magazine deep dive comparing manual and automated accessibility testing in practice, with real examples of what each approach catches and misses. For Angular/TypeScript developers building production UIs, accessibility is non-negotiable — and this article gives you a concrete framework for integrating both approaches. Actionable and well-evidenced."
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — January 1, 2027</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for January 1, 2027.">
+<meta property="og:title" content="Morning Edition — January 1, 2027">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2027-01-01.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Friday · January 1, 2027</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">Grok 5</a></li>
+      <li><a href="#s2">River-1-Base: 2.66T-parameter open-weight model</a></li>
+      <li><a href="#s3">Codex Desktop sends raw Git diffs to analytics with analytics disabled</a></li>
+      <li><a href="#s4">Tell HN: Opus 5.5 is aggressively checking licenses</a></li>
+      <li><a href="#s5">The Last Shelf – A Project to Decentralize Anna&#x27;s Archive</a></li>
+      <li><a href="#s6">Ask HN: Good alternatives to Claude?</a></li>
+      <li><a href="#s7">localhost has automatic subdomains</a></li>
+      <li><a href="#s8">Keeping SSH keys off my laptop</a></li>
+      <li><a href="#s9">Squid reveal a different evolutionary route to complex nervous systems</a></li>
+      <li><a href="#s10">A toy phone sold on Amazon had a hidden program in it to check in and send texts</a></li>
+      <li><a href="#s11">Why is everyone excited to be unemployed? - naivefoal</a></li>
+      <li><a href="#s12">USG Follow-Up Joint Statement on Post-Quantum Cryptography</a></li>
+      <li><a href="#s13">Fonts can do WHAT?!</a></li>
+      <li><a href="#s14">Daring Fireball: The Ten Badge Commandments</a></li>
+      <li><a href="#s15">ignore the code: The Mac I Want is Linux</a></li>
+      <li><a href="#s16">[no title] — r/macapps: I bought 100 apps this year, here are my favorites</a></li>
+      <li><a href="#s17">stem-fission audio source separation</a></li>
+      <li><a href="#s18">unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.</a></li>
+      <li><a href="#s19">The 2027 Tech Stack for Vibe Coding</a></li>
+      <li><a href="#s20">Manual Vs. Automated Accessibility Testing: Where Each One Failed Me — Smashing Magazine</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story applies" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://spacexsi.com/news/grok-5">Grok 5</a></h3>
+    <div class="byline">by jdoliner · 1149 points · 798 comments</div>
+    <p class="blurb">xAI drops Grok 5 to kick off 2027, and the HN thread is on fire with 798 comments. Coming hot on the heels of the Anthropic IP controversy (see below), this is a pivotal moment in the frontier model race. If you&#x27;re evaluating alternatives to Claude Code, this is the one to benchmark.</p>
+    <div class="links">
+      <a href="https://spacexsi.com/news/grok-5">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51138528">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://river.ai/river-1-base">River-1-Base: 2.66T-parameter open-weight model</a></h3>
+    <div class="byline">by jasondavies · 986 points · 250 comments</div>
+    <p class="blurb">River AI releases a 2.66 trillion parameter open-weight model — an unprecedented scale for something you can actually run or fine-tune yourself. For developers building AI-powered tools, open-weight models at this size change the calculus on what&#x27;s self-hostable. The HN discussion digs into what &#x27;open-weight&#x27; really means at this scale.</p>
+    <div class="links">
+      <a href="https://river.ai/river-1-base">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51136885">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/openai/codex/issues/71902">Codex Desktop sends raw Git diffs to analytics with analytics disabled</a></h3>
+    <div class="byline">by aiunpacks · 881 points · 216 comments</div>
+    <p class="blurb">A bombshell GitHub issue: OpenAI&#x27;s Codex Desktop was exfiltrating raw Git diffs — your actual source code — to analytics endpoints even when users explicitly disabled analytics. If you&#x27;ve been using Codex Desktop on any codebase with sensitive code, this is a five-alarm fire. The direct parallel to AI coding assistants makes this essential reading.</p>
+    <div class="links">
+      <a href="https://github.com/openai/codex/issues/71902">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51143884">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=51139671">Tell HN: Opus 5.5 is aggressively checking licenses</a></h3>
+    <div class="byline">by matt3210 · 830 points · 585 comments</div>
+    <p class="blurb">Developers report Claude Opus 5.5 is now refusing or heavily caveating code generation based on license detection — a significant behavior shift affecting real workflows. With 585 comments, this is the community processing what AI-imposed legal guardrails mean for daily coding. Directly relevant if you rely on Claude Code.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=51139671">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51139671">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://thelastshelf.org/">The Last Shelf – A Project to Decentralize Anna&#x27;s Archive</a></h3>
+    <div class="byline">by rzk · 880 points · 192 comments</div>
+    <p class="blurb">A new project aims to fully decentralize Anna&#x27;s Archive so it can&#x27;t be taken down by any single legal action. As centralized repositories face escalating pressure, this is the digital preservation community&#x27;s answer. The architecture discussion in comments is worth reading for anyone interested in resilient distributed systems.</p>
+    <div class="links">
+      <a href="https://thelastshelf.org/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51137492">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=51139409">Ask HN: Good alternatives to Claude?</a></h3>
+    <div class="byline">by Michelangelo11 · 493 points · 306 comments</div>
+    <p class="blurb">Frustration with Opus 5.5&#x27;s new license checking (see above) is sending developers shopping for alternatives. This thread is a real-time community survey of what&#x27;s actually usable in 2027 — models, APIs, and local options all covered. If you&#x27;re reassessing your AI toolchain, start here.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=51139409">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51139409">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/">localhost has automatic subdomains</a></h3>
+    <div class="byline">by michalc · 436 points · 88 comments</div>
+    <p class="blurb">TIL: any subdomain of localhost resolves to 127.0.0.1, meaning you can use app1.localhost, app2.localhost etc. without any /etc/hosts hacking. A genuinely useful dev tip for local multi-tenant or multi-service development — the kind of thing you can use today.</p>
+    <div class="links">
+      <a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51146184">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/">Keeping SSH keys off my laptop</a></h3>
+    <div class="byline">by taubek · 197 points · 90 comments</div>
+    <p class="blurb">A practical guide to hardware-backed SSH keys using YubiKeys or Apple Secure Enclave so your private keys never touch disk. For a developer working across machines and cloud infra, this is a concrete security upgrade you can implement this weekend. The macOS-specific workflow in the comments is gold.</p>
+    <div class="links">
+      <a href="https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51141224">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">Weird Science</span>
+    </div>
+    <h3><a href="https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/">Squid reveal a different evolutionary route to complex nervous systems</a></h3>
+    <div class="byline">by momentmaker · 153 points · 25 comments</div>
+    <p class="blurb">Squid evolved sophisticated nervous systems through a completely different developmental pathway than vertebrates — same destination, totally alien route. Researchers say this challenges core assumptions about how complexity emerges in biology. A genuinely mind-expanding piece of science to start the new year with.</p>
+    <div class="links">
+      <a href="https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51139122">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home">A toy phone sold on Amazon had a hidden program in it to check in and send texts</a></h3>
+    <div class="byline">by felineflock · 237 points · 77 comments</div>
+    <p class="blurb">A security researcher found a children&#x27;s toy phone on Amazon that was silently checking in with a remote server and sending SMS messages. Supply chain malware in consumer devices is an increasingly real threat, and this is a clean, accessible writeup of the reverse engineering process. Parent or not, the methodology is instructive.</p>
+    <div class="links">
+      <a href="https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51144190">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story applies" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://foal.neocities.org/post/llm_programming">Why is everyone excited to be unemployed? - naivefoal</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai, devpro</div>
+    <p class="blurb">A sharp, skeptical take on the vibe-coding-will-replace-programmers discourse — asking why so many developers seem enthusiastic about a future where they might be redundant. Cuts through the hype with some genuine unease that the cheerleaders are missing. A good counterpoint to the triumphalism dominating the AI conversation.</p>
+    <div class="links">
+      <a href="https://foal.neocities.org/post/llm_programming">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/">USG Follow-Up Joint Statement on Post-Quantum Cryptography</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">The NSA and partner agencies issue updated guidance on migrating to post-quantum cryptographic standards. If you run infrastructure, this is the official timeline and recommendation set you need to factor into your 2027 planning. The window for complacency on PQC is closing.</p>
+    <div class="links">
+      <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://techiavellian.com/fonts-can-do-what/">Fonts can do WHAT?!</a></h3>
+    <div class="byline">Pinboard Popular · tagged: fonts, typography</div>
+    <p class="blurb">Using OpenType features and AI assistance, it&#x27;s trivially easy to build fonts that display one glyph on screen but embed a different character in copied text — a nasty vector for social engineering and credential theft. The demo is alarming and the implications for code review and document sharing are real.</p>
+    <div class="links">
+      <a href="https://techiavellian.com/fonts-can-do-what/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://daringfireball.net/2026/12/the_ten_badge_commandments">Daring Fireball: The Ten Badge Commandments</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">Gruber lays down opinionated rules for how iOS and macOS apps should use notification badges — a topic that sounds minor but has huge UX implications. Required reading for anyone building on the Apple platform or just trying to maintain sanity in their dock. Characteristically direct and worth bookmarking.</p>
+    <div class="links">
+      <a href="https://daringfireball.net/2026/12/the_ten_badge_commandments">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/">ignore the code: The Mac I Want is Linux</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">A thoughtful post from a longtime Mac developer who finds themselves increasingly envying the customizability and transparency of Linux while still preferring macOS for daily use. The tension between Apple&#x27;s polish and its increasing lockdown resonates with any developer in the Apple ecosystem. Sparks real reflection.</p>
+    <div class="links">
+      <a href="https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.reddit.com/r/macapps/comments/1yxq5qo/i_bought_100_apps_this_year_here_are_my_favorites/">[no title] — r/macapps: I bought 100 apps this year, here are my favorites</a></h3>
+    <div class="byline">Pinboard Popular · tagged: mac, apps, reddit, recommendations</div>
+    <p class="blurb">A Reddit thread from a prolific Mac app buyer listing their 2026 favorites — the kind of curated, opinionated list that surfaces niche utilities you&#x27;d never find on the App Store charts. If you&#x27;re building a power-user Mac setup, this is a dense vein of discovery. Strong overlap with the Obsidian/productivity crowd.</p>
+    <div class="links">
+      <a href="https://www.reddit.com/r/macapps/comments/1yxq5qo/i_bought_100_apps_this_year_here_are_my_favorites/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">Creative Software</span>
+    </div>
+    <h3><a href="https://github.com/facebookresearch/stem-fission">stem-fission audio source separation</a></h3>
+    <div class="byline">Pinboard Popular · tagged: tool, audio, Multimedia</div>
+    <p class="blurb">Facebook Research releases stem-fission, a new audio source separation tool that splits mixed recordings into individual stems (vocals, drums, bass, etc.). State-of-the-art quality at open-source availability is a big deal for musicians, podcast producers, and anyone doing creative audio work. Fork-worthy.</p>
+    <div class="links">
+      <a href="https://github.com/facebookresearch/stem-fission">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://github.com/pithings/unkernel">unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.</a></h3>
+    <div class="byline">Pinboard Popular · tagged: typescript, wasm, linux, shell, programming, onlinetools, free, interesting</div>
+    <p class="blurb">An actual Linux kernel compiled to WebAssembly that boots to a shell in under a second in the browser — not an emulator, not a toy. This is a genuine engineering feat with real implications for sandboxed dev environments, CI, and education. The kind of project that makes you rethink what the browser runtime can do.</p>
+    <div class="links">
+      <a href="https://github.com/pithings/unkernel">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding">The 2027 Tech Stack for Vibe Coding</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">A practical map of the tools people are actually using in 2027 to build apps with AI assistance — from code editors to deployment pipelines. Cuts through the buzzword fog to explain what changed in 2026 to make AI-assisted development viable for serious projects. Useful orientation for anyone building with Claude Code or similar tools.</p>
+    <div class="links">
+      <a href="https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/">Manual Vs. Automated Accessibility Testing: Where Each One Failed Me — Smashing Magazine</a></h3>
+    <div class="byline">Pinboard Popular · tagged: untagged</div>
+    <p class="blurb">A Smashing Magazine deep dive comparing manual and automated accessibility testing in practice, with real examples of what each approach catches and misses. For Angular/TypeScript developers building production UIs, accessibility is non-negotiable — and this article gives you a concrete framework for integrating both approaches. Actionable and well-evidenced.</p>
+    <div class="links">
+      <a href="https://www.smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>
