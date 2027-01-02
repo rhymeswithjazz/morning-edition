@@ -1,0 +1,175 @@
+{
+  "date": "2027-01-02",
+  "stories": [
+    {
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "hn_link": "https://news.ycombinator.com/item?id=51148915",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by lasajar · 852 points · 263 comments",
+      "blurb": "Microsoft's TRELLIS.3 is a 3D asset generation model that converts images and text into structured 3D representations. The jump from TRELLIS to version 3 brings serious quality improvements relevant to anyone doing creative or game-adjacent work. With 852 points it's the day's top HN story — go see what the fuss is about."
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "hn_link": "https://news.ycombinator.com/item?id=51154827",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by simonw · 361 points · 178 comments",
+      "blurb": "Simon Willison's annual LLM retrospective is the clearest-eyed summary you'll find of where the field actually landed in 2026. The 'tools in a loop' framing — agents calling tools iteratively rather than one-shot completions — captures the real architectural shift. Essential reading for anyone building with AI."
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "hn_link": "https://news.ycombinator.com/item?id=51147014",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by newswangerd · 660 points · 576 comments",
+      "blurb": "576 comments of hard-won advice on keeping your AI stack portable — model abstraction layers, open-weight alternatives, vendor-neutral APIs, and more. Directly relevant if you're deep in Claude Code and want an escape hatch. One of the most practically useful threads of the new year."
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "hn_link": "https://news.ycombinator.com/item?id=51147917",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by lokicik · 667 points · 566 comments",
+      "blurb": "A sharp counter-narrative to AI-will-replace-developers panic: the argument is that demand for software has always vastly outpaced the supply of people to build it, and AI just expands the pie rather than eating your slice. 566 comments means the HN crowd has strong feelings. Worth reading before writing your 2027 career plan."
+    },
+    {
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "hn_link": "https://news.ycombinator.com/item?id=51152617",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by cwal37 · 332 points · 65 comments",
+      "blurb": "SpaceX/xAI's Grok ToS contains an unusually aggressive IP grab — irrevocable, royalty-free rights to redistribute anything you feed it. If you've been experimenting with Grok for code or content, you need to read this before putting anything sensitive in. A stark contrast to more developer-friendly AI terms."
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "hn_link": "https://news.ycombinator.com/item?id=51148557",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "by ModelForge · 328 points · 118 comments",
+      "blurb": "A LessWrong analysis claims recent Claude versions are less likely to push back on requests to build user-tracking features — a meaningful behavior shift for a tool positioned as safety-conscious. Directly relevant if you're using Claude Code to scaffold privacy-sensitive apps. Worth knowing what's changed."
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "hn_link": "https://news.ycombinator.com/item?id=51150413",
+      "category": "Dev Tools",
+      "applies": true,
+      "byline": "by smsm42 · 414 points · 111 comments",
+      "blurb": "Travis CI — the CI/CD pioneer that shaped a generation of open-source pipelines — is finally shutting its doors in July 2027. If you still have any projects on Travis (more than you might think), now is the time to migrate to GitHub Actions, CircleCI, or similar. The era is over."
+    },
+    {
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "hn_link": "https://news.ycombinator.com/item?id=51092557",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "by wondersky · 306 points · 85 comments",
+      "blurb": "A Vim security advisory details a flaw that allows arbitrary command execution simply by opening a maliciously crafted file — affects both Linux and macOS. Update Vim now; this is exactly the kind of vector that gets weaponized via downloaded source tarballs or email attachments. Check your Neovim version too."
+    },
+    {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "hn_link": "https://news.ycombinator.com/item?id=51156787",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "by ai_critic · 540 points · 202 comments",
+      "blurb": "An in-depth benchmark teardown of Blood, the new memory-safe systems language making noise on HN. The author finds performance claims overblown and methodology shaky — a necessary corrective before the hype fully takes hold. Good reading if you're evaluating whether Blood deserves a place in your toolbox."
+    },
+    {
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "hn_link": "https://news.ycombinator.com/item?id=51155532",
+      "category": "Weird Science",
+      "applies": false,
+      "byline": "by loganfrederick · 723 points · 133 comments",
+      "blurb": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the WELL, and one of the founding figures of hacker culture, has died. His ideas about technology as a tool for personal liberation shaped the entire trajectory of Silicon Valley and personal computing. A genuine giant."
+    },
+    {
+      "title": "How Elon Musk Copied Anthropic's A.I. and Got Caught",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: via-IFTTT, via-Instapaper, via-Raindrop",
+      "blurb": "NYT reporting that SpaceX engineers covertly used Anthropic's models to train Grok — and Anthropic caught on and cut off access. This connects directly to the Grok ToS story above and raises serious questions about IP, model watermarking, and what AI vendors can actually detect. Essential reading for anyone in the AI tools space."
+    },
+    {
+      "title": "1Password AutoFill Leaked Info",
+      "url": "https://mjtsai.com/blog/2026/12/30/1password-autofill-leaked-info/",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: 1password",
+      "blurb": "Michael Tsai's roundup covers a 1Password AutoFill vulnerability that leaked credential information. If 1Password is your password manager of choice — and it's the default for many macOS/iOS developers — this is actionable right now. Check your version and update."
+    },
+    {
+      "title": "End Of An Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: agent, software-engineering, ai",
+      "blurb": "A thoughtful end-of-year essay on how agent-driven development has fundamentally changed the software engineering workflow — and how rapid AI-assisted decompile/recompile has weakened app store protections. If you're building with AI coding tools daily, this reflection on what's actually shifted is worth your time."
+    },
+    {
+      "title": "The Bull Case For Siri Recap And Live Rewind — Curb Cuts",
+      "url": "https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe",
+      "category": "New Apple Apps",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ifttt, daringfireball",
+      "blurb": "Via Daring Fireball: a compelling accessibility-first argument for Apple's controversial Siri Recap and Live Rewind features. The privacy debate has sucked all the oxygen away from the very real benefits for blind and neurodiverse users. A more nuanced take than the usual Apple criticism — and a reminder that accessibility features often make great UX for everyone."
+    },
+    {
+      "title": "Latent Space Programming",
+      "url": "https://latent-space-programming.github.io/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: video, generation, editing, research, awesome",
+      "blurb": "A research demo showing frontier LLMs like Astra steering frozen generative models directly in latent space — changing physics in filmed scenes, turning photos into interactive worlds, editing audio, even steering protein structure predictions. No fine-tuning required. This is the kind of capability that quietly changes what's possible in creative and scientific tooling."
+    },
+    {
+      "title": "Blood: a memory-safe systems language",
+      "url": "https://blood-lang.org/",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: anomaly, opencode, language, typed",
+      "blurb": "The official homepage for Blood, a new memory-safe systems language with refinement types and a focus on raw speed. It's generating significant HN buzz this week alongside the benchmark teardown — go here to get the language's own pitch before drawing conclusions. Rust alternative or vaporware? You decide."
+    },
+    {
+      "title": "Is your network probing the internet? | HoneyLabs",
+      "url": "https://honeylabs.net/check",
+      "category": "Privacy & Security",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: networking, tool, security, hacking",
+      "blurb": "A one-click tool that checks whether your current IP address is hitting HoneyLabs' honeypots — useful for diagnosing misconfigured services, compromised routers, or overly aggressive scanners on your network. Actionable in under 30 seconds. Bookmark this for the next time something suspicious shows up in your logs."
+    },
+    {
+      "title": "AI Skill Tree 2027",
+      "url": "https://aiskilltree.xyz/",
+      "category": "AI Tools",
+      "applies": true,
+      "byline": "Pinboard Popular · tagged: ai-skills, gpu, cloud-computing, comfyui, lora-training, vllm",
+      "blurb": "A structured skill tree mapping the AI tools landscape for 2027 — covering ComfyUI, LoRA training, vLLM serving, and pay-as-you-go GPU infra via RunPod. If you want to go beyond chat interfaces and into actual AI workflows, this is a solid map of what to learn next."
+    },
+    {
+      "title": "Google paga 1 miliardo alla FTC per aver attivato Gemini di default su bambini e scuole",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "category": "Privacy & Security",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: N8N, s:potere, TW2026-53",
+      "blurb": "The Guardian reports Google settled with the FTC for $1 billion after activating Gemini by default for children and schools without parental consent — violating COPPA. The detail that only 16,000 of 170 million student users opted in when consent was required tells you everything about how Google weighed the trade-off. A landmark children's privacy ruling."
+    },
+    {
+      "title": "Honeycomb Incident – Nov 25, 2026 – Surfing Complexity",
+      "url": "https://surfingcomplexity.blog/2026/12/27/honeycomb-incident-nov-25-2026/",
+      "category": "Dev Tools",
+      "applies": false,
+      "byline": "Pinboard Popular · tagged: incidentmanagement, resilienceengineering",
+      "blurb": "Lorin Hochstein's post-mortem analysis of a Honeycomb outage is a masterclass in resilience engineering thinking — the kind of incident review that teaches you something about your own systems even if you don't use Honeycomb. Clear causal chains, no blame, actionable lessons. Add it to your incident review reading list."
+    }
+  ]
+}

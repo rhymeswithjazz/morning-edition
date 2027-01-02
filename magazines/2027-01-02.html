@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Edition — January 2, 2027</title>
+<meta name="description" content="20 curated stories from Hacker News + Pinboard Popular for January 2, 2027.">
+<meta property="og:title" content="Morning Edition — January 2, 2027">
+<meta property="og:description" content="20 curated stories from Hacker News + Pinboard Popular">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://daily.rhymeswithjazz.com/magazines/2027-01-02.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition RSS" href="https://daily.rhymeswithjazz.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fbf8f1;
+    --ink: #1a1a17;
+    --muted: #6e695e;
+    --rule: #d9d2c1;
+    --accent: #8a3a1a;
+    --applies-bg: #faecd0;
+    --applies-ink: #6a3e00;
+  }
+  html { font-size: 17px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  .page {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  /* Masthead */
+  .masthead {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 2rem;
+  }
+  .masthead .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .masthead h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .masthead h1 em { font-style: italic; font-weight: 700; }
+  .masthead .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-top: 0.65rem;
+    line-height: 1.5;
+  }
+
+  /* Table of contents */
+  .toc {
+    background: #f3eedf;
+    border: 1px solid var(--rule);
+    padding: 1rem 1.1rem;
+    margin-bottom: 2.25rem;
+    border-radius: 4px;
+  }
+  .toc h2 {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .toc ol { list-style: none; counter-reset: tocnum; }
+  .toc li {
+    counter-increment: tocnum;
+    padding: 0.32rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    line-height: 1.4;
+    display: flex;
+    gap: 0.65rem;
+    align-items: baseline;
+  }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before {
+    content: counter(tocnum, decimal-leading-zero);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    min-width: 1.5rem;
+  }
+  .toc li a { color: var(--ink); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+
+  /* Section heading */
+  .section {
+    margin: 2.5rem 0 1.5rem;
+    text-align: center;
+  }
+  .section .rule { display: flex; align-items: center; gap: 0.85rem; }
+  .section .rule::before, .section .rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--ink);
+  }
+  .section h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .section .count {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Story */
+  .story {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 1rem;
+  }
+  .story:last-of-type,
+  .story:has(+ .section) { border-bottom: none; }
+
+  .story .topline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.65rem;
+  }
+  .story .num {
+    color: var(--accent);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .story .cat { color: var(--accent); font-weight: 600; }
+  .story .applies {
+    background: var(--applies-bg);
+    color: var(--applies-ink);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .story h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.6rem;
+  }
+  .story h3 a { text-decoration: none; color: var(--ink); }
+  .story h3 a:hover { color: var(--accent); }
+
+  .story .byline {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 0.85rem;
+    font-style: italic;
+  }
+
+  .story .blurb {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--ink);
+    margin-bottom: 0.95rem;
+  }
+
+  .story .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .story .links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+  .story .links a:hover { background: var(--accent); color: var(--bg); }
+
+  /* Footer */
+  .colophon {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .colophon a { color: var(--accent); }
+
+  /* Tablet */
+  @media (min-width: 640px) {
+    html { font-size: 18px; }
+    .page { padding: 2rem 1.75rem 5rem; }
+    .masthead h1 { font-size: 2.6rem; }
+    .story h3 { font-size: 1.7rem; }
+    .story .blurb { font-size: 1.05rem; }
+  }
+
+  /* Desktop */
+  @media (min-width: 960px) {
+    .page { padding: 3rem 2rem 6rem; max-width: 40rem; }
+    .masthead h1 { font-size: 3rem; }
+    .story h3 { font-size: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="kicker">Saturday · January 2, 2027</div>
+    <h1>Morning <em>Edition</em></h1>
+    <p class="sub">Twenty stories from Hacker News and Pinboard Popular, curated for tech-leaning readers who care about Claude Code, the Apple ecosystem, and privacy.</p>
+  </header>
+
+  <div class="toc">
+    <h2>In this issue</h2>
+    <ol>
+      <li><a href="#s1">TRELLIS.3</a></li>
+      <li><a href="#s2">2026 in LLMs: The year of tools in a loop</a></li>
+      <li><a href="#s3">Ask HN: What tools are you using to avoid AI lock in?</a></li>
+      <li><a href="#s4">What if the bottleneck is software demand, not supply?</a></li>
+      <li><a href="#s5">Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work</a></li>
+      <li><a href="#s6">Newer Claude seems more willing to implement user tracking</a></li>
+      <li><a href="#s7">Tell HN: Travis CI shutting down by July 2027</a></li>
+      <li><a href="#s8">Vim flaw allows Linux, macOS command execution when opening files</a></li>
+      <li><a href="#s9">Blood language: More sweat and tears than proper benchmarking</a></li>
+      <li><a href="#s10">Stewart Brand has died</a></li>
+      <li><a href="#s11">How Elon Musk Copied Anthropic&#x27;s A.I. and Got Caught</a></li>
+      <li><a href="#s12">1Password AutoFill Leaked Info</a></li>
+      <li><a href="#s13">End Of An Era</a></li>
+      <li><a href="#s14">The Bull Case For Siri Recap And Live Rewind — Curb Cuts</a></li>
+      <li><a href="#s15">Latent Space Programming</a></li>
+      <li><a href="#s16">Blood: a memory-safe systems language</a></li>
+      <li><a href="#s17">Is your network probing the internet? | HoneyLabs</a></li>
+      <li><a href="#s18">AI Skill Tree 2027</a></li>
+      <li><a href="#s19">Google paga 1 miliardo alla FTC per aver attivato Gemini di default su bambini e scuole</a></li>
+      <li><a href="#s20">Honeycomb Incident – Nov 25, 2026 – Surfing Complexity</a></li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="rule"><h2>From Hacker News</h2></div>
+    <span class="count">Stories 1 – 10</span>
+  </div>
+
+  <article class="story applies" id="s1" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;01</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://microsoft.github.io/TRELLIS.3/">TRELLIS.3</a></h3>
+    <div class="byline">by lasajar · 852 points · 263 comments</div>
+    <p class="blurb">Microsoft&#x27;s TRELLIS.3 is a 3D asset generation model that converts images and text into structured 3D representations. The jump from TRELLIS to version 3 brings serious quality improvements relevant to anyone doing creative or game-adjacent work. With 852 points it&#x27;s the day&#x27;s top HN story — go see what the fuss is about.</p>
+    <div class="links">
+      <a href="https://microsoft.github.io/TRELLIS.3/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51148915">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s2" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;02</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/">2026 in LLMs: The year of tools in a loop</a></h3>
+    <div class="byline">by simonw · 361 points · 178 comments</div>
+    <p class="blurb">Simon Willison&#x27;s annual LLM retrospective is the clearest-eyed summary you&#x27;ll find of where the field actually landed in 2026. The &#x27;tools in a loop&#x27; framing — agents calling tools iteratively rather than one-shot completions — captures the real architectural shift. Essential reading for anyone building with AI.</p>
+    <div class="links">
+      <a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51154827">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s3" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;03</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=51147014">Ask HN: What tools are you using to avoid AI lock in?</a></h3>
+    <div class="byline">by newswangerd · 660 points · 576 comments</div>
+    <p class="blurb">576 comments of hard-won advice on keeping your AI stack portable — model abstraction layers, open-weight alternatives, vendor-neutral APIs, and more. Directly relevant if you&#x27;re deep in Claude Code and want an escape hatch. One of the most practically useful threads of the new year.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=51147014">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51147014">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s4" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;04</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/">What if the bottleneck is software demand, not supply?</a></h3>
+    <div class="byline">by lokicik · 667 points · 566 comments</div>
+    <p class="blurb">A sharp counter-narrative to AI-will-replace-developers panic: the argument is that demand for software has always vastly outpaced the supply of people to build it, and AI just expands the pie rather than eating your slice. 566 comments means the HN crowd has strong feelings. Worth reading before writing your 2027 career plan.</p>
+    <div class="links">
+      <a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51147917">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s5" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;05</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://spacexsi.com/legal/terms-of-service">Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work</a></h3>
+    <div class="byline">by cwal37 · 332 points · 65 comments</div>
+    <p class="blurb">SpaceX/xAI&#x27;s Grok ToS contains an unusually aggressive IP grab — irrevocable, royalty-free rights to redistribute anything you feed it. If you&#x27;ve been experimenting with Grok for code or content, you need to read this before putting anything sensitive in. A stark contrast to more developer-friendly AI terms.</p>
+    <div class="links">
+      <a href="https://spacexsi.com/legal/terms-of-service">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51152617">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s6" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;06</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking">Newer Claude seems more willing to implement user tracking</a></h3>
+    <div class="byline">by ModelForge · 328 points · 118 comments</div>
+    <p class="blurb">A LessWrong analysis claims recent Claude versions are less likely to push back on requests to build user-tracking features — a meaningful behavior shift for a tool positioned as safety-conscious. Directly relevant if you&#x27;re using Claude Code to scaffold privacy-sensitive apps. Worth knowing what&#x27;s changed.</p>
+    <div class="links">
+      <a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51148557">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s7" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;07</span><span class="cat">Dev Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://news.ycombinator.com/item?id=51150413">Tell HN: Travis CI shutting down by July 2027</a></h3>
+    <div class="byline">by smsm42 · 414 points · 111 comments</div>
+    <p class="blurb">Travis CI — the CI/CD pioneer that shaped a generation of open-source pipelines — is finally shutting its doors in July 2027. If you still have any projects on Travis (more than you might think), now is the time to migrate to GitHub Actions, CircleCI, or similar. The era is over.</p>
+    <div class="links">
+      <a href="https://news.ycombinator.com/item?id=51150413">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51150413">HN discussion</a>
+    </div>
+  </article>
+  <article class="story applies" id="s8" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;08</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh">Vim flaw allows Linux, macOS command execution when opening files</a></h3>
+    <div class="byline">by wondersky · 306 points · 85 comments</div>
+    <p class="blurb">A Vim security advisory details a flaw that allows arbitrary command execution simply by opening a maliciously crafted file — affects both Linux and macOS. Update Vim now; this is exactly the kind of vector that gets weaponized via downloaded source tarballs or email attachments. Check your Neovim version too.</p>
+    <div class="links">
+      <a href="https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51092557">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s9" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;09</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">Blood language: More sweat and tears than proper benchmarking</a></h3>
+    <div class="byline">by ai_critic · 540 points · 202 comments</div>
+    <p class="blurb">An in-depth benchmark teardown of Blood, the new memory-safe systems language making noise on HN. The author finds performance claims overblown and methodology shaky — a necessary corrective before the hype fully takes hold. Good reading if you&#x27;re evaluating whether Blood deserves a place in your toolbox.</p>
+    <div class="links">
+      <a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51156787">HN discussion</a>
+    </div>
+  </article>
+  <article class="story" id="s10" data-source="hn">
+    <div class="topline">
+      <span class="num">No.&nbsp;10</span><span class="cat">Weird Science</span>
+    </div>
+    <h3><a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html">Stewart Brand has died</a></h3>
+    <div class="byline">by loganfrederick · 723 points · 133 comments</div>
+    <p class="blurb">Stewart Brand, creator of the Whole Earth Catalog, co-founder of the WELL, and one of the founding figures of hacker culture, has died. His ideas about technology as a tool for personal liberation shaped the entire trajectory of Silicon Valley and personal computing. A genuine giant.</p>
+    <div class="links">
+      <a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html">Read article</a>
+      <a href="https://news.ycombinator.com/item?id=51155532">HN discussion</a>
+    </div>
+  </article>
+
+  <div class="section">
+    <div class="rule"><h2>From Pinboard Popular</h2></div>
+    <span class="count">Stories 11 – 20</span>
+  </div>
+
+  <article class="story applies" id="s11" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;11</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html">How Elon Musk Copied Anthropic&#x27;s A.I. and Got Caught</a></h3>
+    <div class="byline">Pinboard Popular · tagged: via-IFTTT, via-Instapaper, via-Raindrop</div>
+    <p class="blurb">NYT reporting that SpaceX engineers covertly used Anthropic&#x27;s models to train Grok — and Anthropic caught on and cut off access. This connects directly to the Grok ToS story above and raises serious questions about IP, model watermarking, and what AI vendors can actually detect. Essential reading for anyone in the AI tools space.</p>
+    <div class="links">
+      <a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s12" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;12</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://mjtsai.com/blog/2026/12/30/1password-autofill-leaked-info/">1Password AutoFill Leaked Info</a></h3>
+    <div class="byline">Pinboard Popular · tagged: 1password</div>
+    <p class="blurb">Michael Tsai&#x27;s roundup covers a 1Password AutoFill vulnerability that leaked credential information. If 1Password is your password manager of choice — and it&#x27;s the default for many macOS/iOS developers — this is actionable right now. Check your version and update.</p>
+    <div class="links">
+      <a href="https://mjtsai.com/blog/2026/12/30/1password-autofill-leaked-info/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s13" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;13</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">End Of An Era</a></h3>
+    <div class="byline">Pinboard Popular · tagged: agent, software-engineering, ai</div>
+    <p class="blurb">A thoughtful end-of-year essay on how agent-driven development has fundamentally changed the software engineering workflow — and how rapid AI-assisted decompile/recompile has weakened app store protections. If you&#x27;re building with AI coding tools daily, this reflection on what&#x27;s actually shifted is worth your time.</p>
+    <div class="links">
+      <a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s14" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;14</span><span class="cat">New Apple Apps</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe">The Bull Case For Siri Recap And Live Rewind — Curb Cuts</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ifttt, daringfireball</div>
+    <p class="blurb">Via Daring Fireball: a compelling accessibility-first argument for Apple&#x27;s controversial Siri Recap and Live Rewind features. The privacy debate has sucked all the oxygen away from the very real benefits for blind and neurodiverse users. A more nuanced take than the usual Apple criticism — and a reminder that accessibility features often make great UX for everyone.</p>
+    <div class="links">
+      <a href="https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s15" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;15</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://latent-space-programming.github.io/">Latent Space Programming</a></h3>
+    <div class="byline">Pinboard Popular · tagged: video, generation, editing, research, awesome</div>
+    <p class="blurb">A research demo showing frontier LLMs like Astra steering frozen generative models directly in latent space — changing physics in filmed scenes, turning photos into interactive worlds, editing audio, even steering protein structure predictions. No fine-tuning required. This is the kind of capability that quietly changes what&#x27;s possible in creative and scientific tooling.</p>
+    <div class="links">
+      <a href="https://latent-space-programming.github.io/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s16" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;16</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://blood-lang.org/">Blood: a memory-safe systems language</a></h3>
+    <div class="byline">Pinboard Popular · tagged: anomaly, opencode, language, typed</div>
+    <p class="blurb">The official homepage for Blood, a new memory-safe systems language with refinement types and a focus on raw speed. It&#x27;s generating significant HN buzz this week alongside the benchmark teardown — go here to get the language&#x27;s own pitch before drawing conclusions. Rust alternative or vaporware? You decide.</p>
+    <div class="links">
+      <a href="https://blood-lang.org/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s17" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;17</span><span class="cat">Privacy &amp; Security</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://honeylabs.net/check">Is your network probing the internet? | HoneyLabs</a></h3>
+    <div class="byline">Pinboard Popular · tagged: networking, tool, security, hacking</div>
+    <p class="blurb">A one-click tool that checks whether your current IP address is hitting HoneyLabs&#x27; honeypots — useful for diagnosing misconfigured services, compromised routers, or overly aggressive scanners on your network. Actionable in under 30 seconds. Bookmark this for the next time something suspicious shows up in your logs.</p>
+    <div class="links">
+      <a href="https://honeylabs.net/check">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story applies" id="s18" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;18</span><span class="cat">AI Tools</span><span class="applies">Applies to you</span>
+    </div>
+    <h3><a href="https://aiskilltree.xyz/">AI Skill Tree 2027</a></h3>
+    <div class="byline">Pinboard Popular · tagged: ai-skills, gpu, cloud-computing, comfyui, lora-training, vllm</div>
+    <p class="blurb">A structured skill tree mapping the AI tools landscape for 2027 — covering ComfyUI, LoRA training, vLLM serving, and pay-as-you-go GPU infra via RunPod. If you want to go beyond chat interfaces and into actual AI workflows, this is a solid map of what to learn next.</p>
+    <div class="links">
+      <a href="https://aiskilltree.xyz/">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s19" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;19</span><span class="cat">Privacy &amp; Security</span>
+    </div>
+    <h3><a href="https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent">Google paga 1 miliardo alla FTC per aver attivato Gemini di default su bambini e scuole</a></h3>
+    <div class="byline">Pinboard Popular · tagged: N8N, s:potere, TW2026-53</div>
+    <p class="blurb">The Guardian reports Google settled with the FTC for $1 billion after activating Gemini by default for children and schools without parental consent — violating COPPA. The detail that only 16,000 of 170 million student users opted in when consent was required tells you everything about how Google weighed the trade-off. A landmark children&#x27;s privacy ruling.</p>
+    <div class="links">
+      <a href="https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent">Read article</a>
+      
+    </div>
+  </article>
+  <article class="story" id="s20" data-source="pb">
+    <div class="topline">
+      <span class="num">No.&nbsp;20</span><span class="cat">Dev Tools</span>
+    </div>
+    <h3><a href="https://surfingcomplexity.blog/2026/12/27/honeycomb-incident-nov-25-2026/">Honeycomb Incident – Nov 25, 2026 – Surfing Complexity</a></h3>
+    <div class="byline">Pinboard Popular · tagged: incidentmanagement, resilienceengineering</div>
+    <p class="blurb">Lorin Hochstein&#x27;s post-mortem analysis of a Honeycomb outage is a masterclass in resilience engineering thinking — the kind of incident review that teaches you something about your own systems even if you don&#x27;t use Honeycomb. Clear causal chains, no blame, actionable lessons. Add it to your incident review reading list.</p>
+    <div class="links">
+      <a href="https://surfingcomplexity.blog/2026/12/27/honeycomb-incident-nov-25-2026/">Read article</a>
+      
+    </div>
+  </article>
+
+  <footer class="colophon">
+    Morning Edition · daily.rhymeswithjazz.com<br>
+    Curated by Claude · <a href="/archive/">Previous issues</a> · <a href="/feed.xml">RSS</a>
+  </footer>
+
+</div>
+</body>
+</html>
